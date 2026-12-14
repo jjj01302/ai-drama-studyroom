@@ -1,33 +1,11 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>스토리북 — 하이소이 스튜디오</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0c0e12;--panel:#151922;--line:#262c39;--ink:#eceff4;--mute:#9aa3b2;--red:#d6334a;--teal:#3fc7b4;--gold:#e8b960}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
-a{color:var(--teal)}.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:5;background:rgba(12,14,18,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:4px;align-items:center;padding:0 12px;overflow-x:auto}
-nav a{color:var(--mute);text-decoration:none;padding:12px;white-space:nowrap;font-size:14px}nav a.on{color:var(--ink)}
-nav .brand{font:900 17px "Noto Serif KR",serif;color:var(--ink);padding-right:14px}nav .brand i{font-style:normal;color:var(--red)}
-h1,h2{font-family:"Noto Serif KR",serif;font-weight:900;line-height:1.3}h1{font-size:clamp(28px,6vw,46px);margin:0 0 10px}h2{font-size:26px;margin:0 0 6px}
-.sub{color:var(--mute);margin:0 0 22px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-3px);border-color:#3a4256}.card h3{margin:6px 0 4px;font-size:18px;line-height:1.4}.card p{margin:0;color:#cfd5df;font-size:14px}
-.pill{display:inline-block;font-size:12px;border-radius:99px;padding:1px 10px;background:#222a3a;color:var(--teal)}.pill.g{color:var(--gold)}
-.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px}
-.cta.sec{background:transparent;border:1px solid var(--red);color:#ff7388;margin-left:10px}
-footer{padding:48px 0 70px;color:var(--mute);font-size:13px}
-</style>
-<style>.ch{border-left:3px solid var(--line);padding:2px 0 2px 18px;margin:0 0 20px;position:relative}.ch:before{content:"";position:absolute;left:-7px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--red)}
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>제작일지 — Creed AI Studio</title><link rel="icon" href="img/mark.svg" type="image/svg+xml"><link rel="icon" href="img/mark-32.png" sizes="32x32"><link rel="apple-touch-icon" href="img/mark-180.png"><meta property="og:site_name" content="Creed AI Studio"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="nav.css"><style>.ch{border-left:3px solid var(--line);padding:2px 0 2px 18px;margin:0 0 20px;position:relative}.ch:before{content:"";position:absolute;left:-7px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--red)}
 .ch h3{margin:0 0 4px;color:var(--gold);font-size:15px;letter-spacing:.04em}.ch p{margin:0}
 .les{background:#10181a;border:1px solid #1f4a45;border-radius:14px;padding:14px 18px}.les b{color:var(--teal)}.les ul{margin:6px 0 0;padding-left:18px}
-.back{display:block;margin:24px 0 12px;color:var(--mute);text-decoration:none}section{padding:28px 0 0}.ti{margin:6px 0 24px}</style></head><body><nav><div class="wrap"><a class="brand" href="./">하이소이 <i>스튜디오</i></a><a href="./">홈</a><a href="storybook.html" class=on>스토리북</a><a href="studyroom.html">공부방</a></div></nav>
-<main class="wrap" id="app"></main><footer><div class="wrap">실제 작업 기록입니다. 도구·요금·정책은 바뀔 수 있고, 결과와 수익은 보장하지 않습니다. 영상·이미지는 AI로 제작했습니다.</div></footer>
-<script>
+.back{display:block;margin:28px 0 12px;color:var(--mute);text-decoration:none}.ti{margin:6px 0 24px}</style></head><body><header class="gnb" id="gnb"><div class="wrap"><a class="brand" href="./" aria-label="Creed AI Studio 홈"><img src="img/logo.svg" alt="Creed AI Studio"></a><nav class="menu"><a href="works.html">작품</a><a href="storybook.html" class=on>제작일지</a><a href="scripts.html">시나리오</a><a href="studyroom.html">공부방</a><a href="index.html#about">소개</a><a class="go-m" href="studyroom.html#checklist">무료 체크리스트</a></nav><a class="go" href="studyroom.html#checklist">무료 체크리스트</a><button class="burger" aria-label="메뉴 열기" onclick="gnb.classList.toggle('open')">☰</button></div></header><main class="wrap" id="app"></main><footer><div class="wrap"><div class="cols"><div class="brand"><img src="img/logo.svg" alt="Creed AI Studio" style="height:64px;width:auto"></div><nav><a href="works.html">작품</a><a href="storybook.html">제작일지</a><a href="scripts.html">시나리오</a><a href="studyroom.html">공부방</a></nav></div>실제 작업 기록입니다. 도구·요금·정책은 바뀔 수 있고, 결과와 수익은 보장하지 않습니다. 영상·이미지는 AI로 제작했으며 모든 인물과 사건은 허구입니다. © 2026 Creed AI Studio</div></footer><script>
 let D=[];const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-function list(){app.innerHTML='<section><h1>스토리북</h1><p class="sub">우리가 진행한 프로젝트에서 왜 문제가 생겼고, 어떻게 고쳤고, 무엇이 나왔는지 기록합니다. 새 이야기는 계속 추가됩니다.</p><div class="grid">'+D.map(s=>`<a class="card" href="#${s.id}"><span class="pill g">${esc(s.tag)}</span> <span class="pill">${esc(s.status)}</span><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p></a>`).join('')+'</div></section>';document.title='스토리북 — 하이소이 스튜디오'}
-function one(s){app.innerHTML=`<a class="back" href="#">← 스토리북 목록</a><span class="pill g">${esc(s.tag)}</span> <span class="pill">${esc(s.status)}</span> <span class="pill">${esc(s.date)}</span><h1 class="ti">${esc(s.title)}</h1><p class="sub">${esc(s.summary)}</p>`+s.chapters.map(c=>`<div class="ch"><h3>${esc(c.h)}</h3><p>${esc(c.t)}</p></div>`).join('')+(s.lessons&&s.lessons.length?`<div class="les"><b>교훈</b><ul>${s.lessons.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`:'');document.title=s.title+' — 스토리북';scrollTo(0,0)}
+function list(){app.innerHTML='<section><p class="eyebrow">Making-of</p><h1>제작일지</h1><p class="sub">우리가 진행한 프로젝트에서 왜 문제가 생겼고, 어떻게 고쳤고, 무엇이 나왔는지 기록합니다. 새 이야기는 계속 추가됩니다.</p><div class="grid">'+D.map(s=>`<a class="card" href="#${s.id}"><span class="pill g">${esc(s.tag)}</span> <span class="pill">${esc(s.status)}</span><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p></a>`).join('')+'</div></section>';document.title='스토리북 — Creed AI Studio'}
+function one(s){app.innerHTML=`<a class="back" href="#">← 제작일지 목록</a><span class="pill g">${esc(s.tag)}</span> <span class="pill">${esc(s.status)}</span> <span class="pill">${esc(s.date)}</span><h1 class="ti">${esc(s.title)}</h1><p class="sub">${esc(s.summary)}</p>`+s.chapters.map(c=>`<div class="ch"><h3>${esc(c.h)}</h3><p>${esc(c.t)}</p></div>`).join('')+(s.lessons&&s.lessons.length?`<div class="les"><b>교훈</b><ul>${s.lessons.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`:'');document.title=s.title+' — 제작일지';scrollTo(0,0)}
 function route(){const id=location.hash.slice(1),s=D.find(x=>x.id===id);s?one(s):list()}
 fetch('stories.json').then(r=>r.json()).then(d=>{D=d.stories;route();addEventListener('hashchange',route)});
 </script></body></html>

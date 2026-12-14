@@ -1,0 +1,21 @@
+:root{--bg:#0b0d11;--panel:#151922;--line:#262c39;--ink:#f3f5f8;--mute:#a3acbb;--red:#e0364f;--teal:#3fc7b4;--gold:#e8b960}
+*{box-sizing:border-box}html{scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+a{color:var(--teal)}img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:"Noto Serif KR",serif;font-weight:900;line-height:1.3}
+h1{font-size:clamp(30px,5.4vw,54px);margin:0 0 12px}h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 26px}
+.eyebrow{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
+section{padding:72px 0 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#46506a}.card h3{margin:6px 0 4px;font-size:18px;line-height:1.4}.card p{margin:0;color:#cfd5df;font-size:14px}
+.pill{display:inline-block;font-size:12px;border-radius:99px;padding:1px 10px;background:#222a3a;color:var(--teal)}.pill.g{color:var(--gold)}
+.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:999px}
+.cta.sec{background:rgba(0,0,0,.35);border:1px solid #fff;color:#fff;margin-left:10px}
+.cta:hover{filter:brightness(1.1)}
+footer{margin-top:90px;border-top:1px solid var(--line);padding:40px 0 70px;color:var(--mute);font-size:13px}
+footer .cols{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;margin-bottom:20px}
+footer .brand{font:900 20px "Noto Serif KR",serif;color:#fff}footer .brand i{font-style:normal;color:var(--red)}
+footer nav a{color:#cfd5df;text-decoration:none;margin-right:16px}

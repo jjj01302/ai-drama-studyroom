@@ -1,0 +1,10 @@
+{"works":[
+{"id":"geomryeong","title":"검령(劍靈)","en":"SWORD SPIRIT","genre":"판타지 액션 · 슬픈 사랑","format":"장편 영화 기획 · 108분","status":"시나리오 심사 중","img":"img/work_geomryeong.jpg",
+ "logline":"칼을 뽑아야만 나타나는 검의 영 서리. 그녀를 처음 이름으로 불러 준 장수 무진이 전쟁을 끝내려 할수록, 적장의 칼 속 쌍둥이 동생 이슬이 그녀를 부른다.",
+ "notes":["400년 동안 아홉 주인의 죽음을 본 검의 영과 열 번째 주인의 이야기","칼이 뽑혀 있을 때만 모습이 보인다는 규칙 하나에서 비극이 시작됩니다","예고편 애니매틱 완성, 제작 과정은 제작일지에 이어서 공개"],
+ "scripts":[{"name":"기획안","ver":"v2","date":"2026-12-12"},{"name":"장편 시나리오","ver":"v1","date":"2026-12"},{"name":"촬영대본 (31씬 · 771컷)","ver":"v2","date":"2026-12-13"},{"name":"예고편 30초 콘티","ver":"v1","date":"2026-12"}]},
+{"id":"unsheathed","title":"UNSHEATHED — A Thousand Lives","en":"UNSHEATHED","genre":"판타지 로맨스 · 영어 시리즈","format":"앱드라마 시리즈 · 회차 연재","status":"1화 제작 준비","img":"img/work_unsheathed.jpg",
+ "logline":"She is reborn a thousand times and forgets every life. The blade always finds its way back to her hand. And the man bound inside it always dies first.",
+ "notes":["천 번 다시 태어나며 매번 잊는 여자와, 칼 속에 묶인 남자","동아시아와 유럽이 함께 사는 가상의 항구 대륙이 무대","전 세계 시청자를 위한 영어 대사, 자막은 여러 언어로"],
+ "scripts":[{"name":"세계관","ver":"v2","date":"2026-12-14"},{"name":"EP01 영어 대사","ver":"v2","date":"2026-12-14"},{"name":"EP01 영상 프롬프트 (12구간)","ver":"v2","date":"2026-12-14"}]}
+]}
