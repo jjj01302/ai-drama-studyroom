@@ -1,1 +1,4 @@
-# ai-drama-studyroom
+# AI 드라마 공부방
+AI로 45초 드라마를 만들며 겪은 실수와 고친 방법을 공개하는 공부방 홈페이지입니다.
+- `index.html` 메인 화면 (회차·실수 데이터는 파일 안 JSON 블록에 추가)
+- GitHub Pages로 게시됩니다.
