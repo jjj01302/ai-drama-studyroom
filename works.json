@@ -16,8 +16,8 @@
     "en": "Feature film · 108 min"
    },
    "status": {
-    "ko": "시나리오 심사 중",
-    "en": "Script in review"
+    "ko": "제작 보류 · 홍보 공개",
+    "en": "On hold · Open showcase"
    },
    "img": "img/work_geomryeong.jpg",
    "logline": {
@@ -34,8 +34,8 @@
      "en": "The tragedy starts from one rule: she can only be seen while the blade is drawn"
     },
     {
-     "ko": "예고편 애니매틱 완성, 제작 과정은 제작일지에 이어서 공개",
-     "en": "Trailer animatic done; the making-of continues in our logs"
+     "ko": "제작은 보류. 30초 예고편과 설명회 자료(세계 규칙·인물·스틸 6장)를 전용 페이지에 공개",
+     "en": "Production is on hold. The 30-sec trailer and pitch material (world rules, characters, six stills) are open on a dedicated page"
     }
    ],
    "scripts": [
@@ -71,7 +71,8 @@
      "ver": "v1",
      "date": "2026-12"
     }
-   ]
+   ],
+   "page": "geomryeong.html"
   }
  ]
 }
