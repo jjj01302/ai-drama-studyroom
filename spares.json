@@ -137,7 +137,8 @@
    },
    "hasScript": false,
    "imgs": [
-    "img/spare_ashen-wings_1.jpg"
+    "img/spare_ashen-wings_1.jpg",
+    "img/spare_ashen-wings_2.jpg"
    ]
   },
   {
@@ -162,7 +163,11 @@
     "ko": "<h3>규칙</h3><ol><li>바다는 누군가에게 사랑받는 신부만 받는다.</li><li>신부는 스스로 걸어 들어가야 한다.</li><li>거부하면 해일이 도시를 덮는다.</li></ol><h3>줄거리</h3><p>폭풍이 잦은 해안의 등대 도시. 7년 전 언니가 바다로 들어갔고, 올해는 그녀의 차례입니다. 호송을 맡은 기사는 길을 함께하며 그녀를 사랑하게 되고, 그 사랑이 그녀를 제물로 만든다는 걸 알게 됩니다.</p><h3>결말</h3><p>기사는 그녀가 제물이 되지 않게 일부러 그녀를 미워하는 척합니다. 하지만 그녀는 그가 거짓말하고 있다는 걸 알고, 웃으며 바다로 걸어갑니다.</p><h3>첫 장면</h3><p>흰 드레스의 소녀가 폭풍 바다로 걸어 들어가고 종이 울린다. “Seven years ago, my sister walked into the sea. Tonight, it’s me.”</p>",
     "en": "<h3>Rules</h3><ol><li>The sea only accepts a bride who is loved by someone.</li><li>The bride must walk in of her own will.</li><li>If she refuses, the wave swallows the city.</li></ol><h3>Story</h3><p>A lighthouse city on a stormy coast. Seven years ago her sister walked into the sea; this year it is her turn. The knight assigned to escort her falls in love on the way, then learns that his love is what makes her a worthy offering.</p><h3>Ending</h3><p>To save her, the knight pretends to hate her. She knows he is lying, smiles, and walks into the sea.</p><h3>Opening</h3><p>A girl in a white dress walks into a stormy sea as a bell tolls. “Seven years ago, my sister walked into the sea. Tonight, it’s me.”</p>"
    },
-   "hasScript": false
+   "hasScript": false,
+   "imgs": [
+    "img/spare_tide-bride_1.jpg",
+    "img/spare_tide-bride_2.jpg"
+   ]
   },
   {
    "id": "unsheathed",
