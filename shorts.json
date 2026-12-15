@@ -1,8 +1,248 @@
-{"shorts":[
-{"id":"AI-01","date":"2026-12-15","series":{"ko":"AI 정보 쇼츠","en":"AI Info Shorts"},
- "title":{"ko":"아직 Claude 반만 쓰는 중? '스킬' 한 번에 정리","en":"Still using half of Claude? Skills in 40 seconds"},
- "desc":{"ko":"같은 설명을 매번 반복한다면, 스킬로 한 번만 써 두세요. 폴더 1개와 SKILL.md 파일 하나면 됩니다.","en":"Tired of explaining the same workflow again and again? Write it once as a Skill: one folder, one SKILL.md file."},
- "video":{"ko":"media/AI-01_KO.mp4","en":"media/AI-01_EN.mp4"},
- "poster":{"ko":"media/AI-01_KO_cover.jpg","en":"media/AI-01_EN_cover.jpg"},
- "extra":{"ko":"📌 SKILL.md 기본 틀\n---\nname: my-skill\ndescription: 언제 이 스킬을 쓰는지 한 줄\n---\n1. 첫 단계\n2. 둘째 단계\n3. 셋째 단계","en":"📌 SKILL.md template\n---\nname: my-skill\ndescription: One line on when to use this skill\n---\n1. First step\n2. Second step\n3. Third step"}}
-]}
+{
+ "shorts": [
+  {
+   "id": "AI-10",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "챗GPT 질문 하나에 전기가 얼마나 들까?",
+    "en": "How Much Power Does One ChatGPT Question Use?"
+   },
+   "desc": {
+    "ko": "오픈AI가 공개한 숫자 (2026년 7월 자료)",
+    "en": "OpenAI published per-query numbers (July 2026 data):"
+   },
+   "video": {
+    "ko": "media/AI-10_KO.mp4",
+    "en": "media/AI-10_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-10_KO_cover.jpg",
+    "en": "media/AI-10_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-09",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "시키기도 전에 먼저 일하는 AI '클로드 듀엣'",
+    "en": "Claude Duet: The AI That Works Before You Ask"
+   },
+   "desc": {
+    "ko": "12월 10일부터 대기 명단 없이 사용 가능!",
+    "en": "Claude Duet left research preview on Dec 10, 2026 — no more waitlist."
+   },
+   "video": {
+    "ko": "media/AI-09_KO.mp4",
+    "en": "media/AI-09_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-09_KO_cover.jpg",
+    "en": "media/AI-09_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-08",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "클로드가 이해도 전에 코딩부터 한다면?",
+    "en": "Claude Codes Too Fast? This Plugin Fixes It"
+   },
+   "desc": {
+    "ko": "설치 100만 번 넘은 오픈소스 플러그인 '슈퍼파워'",
+    "en": "Superpowers is an open-source Claude Code plugin with over 1,000,000 installs."
+   },
+   "video": {
+    "ko": "media/AI-08_KO.mp4",
+    "en": "media/AI-08_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-08_KO_cover.jpg",
+    "en": "media/AI-08_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-07",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "이번 주 AI 큰 소식 3가지 (12/8~11)",
+    "en": "3 AI Moves You Missed This Week (Dec 8–11)"
+   },
+   "desc": {
+    "ko": "① 구글 나노 바나나 3 – 물체 하나만 골라 수정, 사진을 레이어로 분리, 업스케일로 8K",
+    "en": "Three big AI moves this week, in 30 seconds:"
+   },
+   "video": {
+    "ko": "media/AI-07_KO.mp4",
+    "en": "media/AI-07_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-07_KO_cover.jpg",
+    "en": "media/AI-07_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-06",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "3D 진행자 만들다 PC가 멈췄어요 그래서 코드로 그렸어요!",
+    "en": "We Gave Up 3D Hosts and Drew Them in Code"
+   },
+   "desc": {
+    "ko": "둥근 상자 + 눈 두 개, 입은 목소리 크기를 따라 움직이고 3.3초마다 깜빡. 크레딧 0.",
+    "en": "We tried building realistic 3D hosts in Blender. The PC froze. Lip sync would cost credits on every line."
+   },
+   "video": {
+    "ko": "media/AI-06_KO.mp4",
+    "en": "media/AI-06_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-06_KO_cover.jpg",
+    "en": "media/AI-06_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-05",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "우리 쇼츠 자막이 프로필 줄 밑에 숨어 있었어요",
+    "en": "Your Shorts Subtitles Might Be Hidden"
+   },
+   "desc": {
+    "ko": "해결: 자막 상자 아래끝을 1790 → 1560픽셀로 올림(1080×1920 기준), 로봇도 같이 위로.",
+    "en": "Our subtitles were hiding behind the Shorts profile bar."
+   },
+   "video": {
+    "ko": "media/AI-05_KO.mp4",
+    "en": "media/AI-05_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-05_KO_cover.jpg",
+    "en": "media/AI-05_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-04",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "쇼츠 AI 목소리 비용, 오늘부터 0원",
+    "en": "Our AI Voice Bill Hit $0 (Here's How)"
+   },
+   "desc": {
+    "ko": "영어 = 코코로(Kokoro-82M, 아파치 라이선스) / 한국어 = 슈퍼토닉(상업용 허용)",
+    "en": "We stopped paying for AI voices on our Shorts."
+   },
+   "video": {
+    "ko": "media/AI-04_KO.mp4",
+    "en": "media/AI-04_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-04_KO_cover.jpg",
+    "en": "media/AI-04_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-03",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "이번 달 깃허브에서 폭발한 AI 저장소 TOP 3",
+    "en": "3 AI Repos That Exploded on GitHub This Month"
+   },
+   "desc": {
+    "ko": "🥇 스컬타 — AI 에이전트용 3D 모델링 엔진, 약 1.7MB",
+    "en": "GitHub's fastest-rising new AI repos (Dec 2026, by stars):"
+   },
+   "video": {
+    "ko": "media/AI-03_KO.mp4",
+    "en": "media/AI-03_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-03_KO_cover.jpg",
+    "en": "media/AI-03_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-02",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "Claude 메모, 매번 전부 다 읽고 있나요?",
+    "en": "Give Claude a Brain: 8-Layer Memory for Your Notes"
+   },
+   "desc": {
+    "ko": "사람 기억처럼 8단계로 나누는 '뇌정리 메모리' 스킬",
+    "en": "200 notes, read every single time? Our brain-model memory skill sorts Claude project notes into 8 layers like human memory:"
+   },
+   "video": {
+    "ko": "media/AI-02_KO.mp4",
+    "en": "media/AI-02_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-02_KO_cover.jpg",
+    "en": "media/AI-02_EN_cover.jpg"
+   }
+  },
+  {
+   "id": "AI-01",
+   "date": "2026-12-15",
+   "series": {
+    "ko": "AI 정보 쇼츠",
+    "en": "AI Info Shorts"
+   },
+   "title": {
+    "ko": "아직 Claude 반만 쓰는 중? '스킬' 한 번에 정리",
+    "en": "Still using half of Claude? Skills in 40 seconds"
+   },
+   "desc": {
+    "ko": "같은 설명을 매번 반복한다면, 스킬로 한 번만 써 두세요. 폴더 1개와 SKILL.md 파일 하나면 됩니다.",
+    "en": "Tired of explaining the same workflow again and again? Write it once as a Skill: one folder, one SKILL.md file."
+   },
+   "video": {
+    "ko": "media/AI-01_KO.mp4",
+    "en": "media/AI-01_EN.mp4"
+   },
+   "poster": {
+    "ko": "media/AI-01_KO_cover.jpg",
+    "en": "media/AI-01_EN_cover.jpg"
+   },
+   "extra": {
+    "ko": "📌 SKILL.md 기본 틀\n---\nname: my-skill\ndescription: 언제 이 스킬을 쓰는지 한 줄\n---\n1. 첫 단계\n2. 둘째 단계\n3. 셋째 단계",
+    "en": "📌 SKILL.md template\n---\nname: my-skill\ndescription: One line on when to use this skill\n---\n1. First step\n2. Second step\n3. Third step"
+   }
+  }
+ ]
+}
