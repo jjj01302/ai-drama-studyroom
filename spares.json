@@ -106,7 +106,11 @@
     "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><p>1900년 한강철교 개통일에 맺은 ‘다리 조약’. 31개 다리마다 문지기가 있고, 자정이 넘으면 통행패가 있어야 건널 수 있습니다.</p><h3>규칙</h3><ol><li>자정 뒤 통행패 없이 다리를 건너면 그 다리에서 영원히 벗어나지 못한다.</li><li>북쪽 피와 남쪽 피가 섞이면(입맞춤이든 상처든) 다리 하나가 무너진다.</li><li>구미호는 누군가 100일 동안 본모습을 보지 않고 사랑해 주어야 사람이 된다.</li></ol><h3>인물</h3><ul><li><b>여우</b>: 23세, 아홉 꼬리 그림자를 가진 마지막 구미호 공주. 한복 코트.</li><li><b>루시안</b>: 28세, 남쪽 기사단의 은검 기사.</li><li><b>강경파</b>: 다리를 모두 무너뜨려 전쟁을 바라는 남북 양쪽 세력.</li></ul><h3>시리즈 줄기</h3><p>시즌마다 다리 하나가 무대가 되고, 시즌 끝마다 둘의 사랑 때문에 다리가 하나씩 무너집니다. 마지막 선택: 그녀가 사람이 되면 북쪽 요괴들이 조약의 보호를 잃는다. 그녀는 여우로 남고 그를 남쪽으로 돌려보냅니다.</p><h3>첫 장면</h3><p>자정의 반포대교. 아홉 꼬리 그림자를 드리운 여인과 은검의 기사가 마주 선다. 시계가 12시를 친다.</p>",
     "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><p>The Bridge Pact was signed on the day the first Han River railway bridge opened in 1900. Each of the 31 bridges has a gatekeeper, and after midnight you need a pass to cross.</p><h3>Rules</h3><ol><li>Cross a bridge after midnight without a pass, and you can never leave that bridge.</li><li>When northern and southern blood mix, by a kiss or a wound, one bridge collapses.</li><li>A gumiho becomes human only if someone loves her for 100 days without seeing her true form.</li></ol><h3>Characters</h3><ul><li><b>Yeo-u</b>: 23, the last gumiho princess with a nine-tailed shadow, in a hanbok coat.</li><li><b>Lucian</b>: 28, a knight of the southern order with a silver sword.</li><li><b>The hardliners</b>: factions on both banks who want every bridge down and a war.</li></ul><h3>Series arc</h3><p>Each season centers on one bridge, and each season ends with a bridge falling because of their love. The final choice: if she becomes human, the northern spirits lose the pact’s protection. She stays a fox and sends him back south.</p><h3>Opening</h3><p>Banpo Bridge at midnight. A woman casting a nine-tailed shadow faces a knight with a silver sword. The clock strikes twelve.</p>"
    },
-   "hasScript": false
+   "hasScript": false,
+   "imgs": [
+    "img/spare_bridge-pact_1.jpg",
+    "img/spare_bridge-pact_2.jpg"
+   ]
   },
   {
    "id": "ashen-wings",
@@ -130,7 +134,10 @@
     "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><h3>규칙</h3><ol><li>이름을 숨기는 동안만 인간의 모습이다.</li><li>변신 한 번에 인간의 기억 1년이 사라진다.</li><li>혼혈 용의 심장은 두 종족을 모두 다스린다. 그래서 모두가 그녀를 노린다.</li></ol><h3>줄거리</h3><p>기사단의 신참으로 숨어든 그녀는 같은 부대의 기사를 사랑하게 됩니다. 서울 하늘에서 용과의 싸움이 벌어질 때마다 그를 구하려 날개를 펴고, 그때마다 그와 함께한 날들이 한 해씩 지워집니다. 기사는 그녀가 자기를 조금씩 잊어 가는 걸 곁에서 지켜봅니다.</p><h3>첫 장면</h3><p>서울 초고층 빌딩 꼭대기에서 떨어지는 여인. 등에서 잿빛 날개가 터져 나온다.</p>",
     "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><h3>Rules</h3><ol><li>She stays human only while she hides her name.</li><li>Each transformation erases one year of her human memory.</li><li>A half-blood dragon’s heart can rule both kinds, which is why everyone hunts her.</li></ol><h3>Story</h3><p>Disguised as a new recruit, she falls for a knight in her unit. Each time a dragon battle breaks out over Seoul she spreads her wings to save him, and each time a year of their days together is erased. The knight watches her forget him, little by little.</p><h3>Opening</h3><p>A woman falls from the top of a Seoul skyscraper, and ash-grey wings burst from her back.</p>"
    },
-   "hasScript": false
+   "hasScript": false,
+   "imgs": [
+    "img/spare_ashen-wings_1.jpg"
+   ]
   },
   {
    "id": "tide-bride",
