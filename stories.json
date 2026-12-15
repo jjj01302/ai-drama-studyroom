@@ -84,7 +84,8 @@
      "ko": "검수 기준은 탈락 사례에서 만든다",
      "en": "Build review standards from the failures"
     }
-   ]
+   ],
+   "kind": "tool"
   },
   {
    "id": "talk-talk",
@@ -170,7 +171,8 @@
      "ko": "가사는 짧을수록 정확하게 들린다",
      "en": "Shorter lyrics are heard more clearly"
     }
-   ]
+   ],
+   "kind": "mistake"
   },
   {
    "id": "cutout",
@@ -242,7 +244,8 @@
      "ko": "크기와 기준선은 한 번 정하면 고정한다",
      "en": "Once you set scale and baseline, lock them"
     }
-   ]
+   ],
+   "kind": "mistake"
   },
   {
    "id": "growth",
@@ -324,7 +327,8 @@
      "ko": "실험은 충분히 적용된 뒤 판정한다",
      "en": "Judge an experiment only after it's applied enough"
     }
-   ]
+   ],
+   "kind": "growth"
   },
   {
    "id": "ai-cost",
@@ -396,7 +400,8 @@
      "ko": "일의 난이도에 맞는 모델을 고른다",
      "en": "Pick the model that fits the difficulty"
     }
-   ]
+   ],
+   "kind": "tool"
   },
   {
    "id": "film-wip",
@@ -429,7 +434,8 @@
      }
     }
    ],
-   "lessons": []
+   "lessons": [],
+   "kind": "script"
   }
  ]
 }
