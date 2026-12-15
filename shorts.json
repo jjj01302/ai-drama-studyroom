@@ -1,0 +1,8 @@
+{"shorts":[
+{"id":"AI-01","date":"2026-12-15","series":{"ko":"AI 정보 쇼츠","en":"AI Info Shorts"},
+ "title":{"ko":"아직 Claude 반만 쓰는 중? '스킬' 한 번에 정리","en":"Still using half of Claude? Skills in 40 seconds"},
+ "desc":{"ko":"같은 설명을 매번 반복한다면, 스킬로 한 번만 써 두세요. 폴더 1개와 SKILL.md 파일 하나면 됩니다.","en":"Tired of explaining the same workflow again and again? Write it once as a Skill: one folder, one SKILL.md file."},
+ "video":{"ko":"media/AI-01_KO.mp4","en":"media/AI-01_EN.mp4"},
+ "poster":{"ko":"media/AI-01_KO_cover.jpg","en":"media/AI-01_EN_cover.jpg"},
+ "extra":{"ko":"📌 SKILL.md 기본 틀\n---\nname: my-skill\ndescription: 언제 이 스킬을 쓰는지 한 줄\n---\n1. 첫 단계\n2. 둘째 단계\n3. 셋째 단계","en":"📌 SKILL.md template\n---\nname: my-skill\ndescription: One line on when to use this skill\n---\n1. First step\n2. Second step\n3. Third step"}}
+]}
