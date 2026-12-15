@@ -1,5 +1,5 @@
 :root{--bg:#0b0d11;--panel:#151922;--line:#262c39;--ink:#f3f5f8;--mute:#a3acbb;--red:#e0364f;--teal:#3fc7b4;--gold:#e8b960}
-*{box-sizing:border-box}html{scroll-padding-top:96px}
+*{box-sizing:border-box}html{scroll-padding-top:108px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
 a{color:var(--teal)}img{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
@@ -19,3 +19,13 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:40px 0 70px;colo
 footer .cols{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;margin-bottom:20px}
 footer .brand{font:900 20px "Noto Serif KR",serif;color:#fff}footer .brand i{font-style:normal;color:var(--red)}
 footer nav a{color:#cfd5df;text-decoration:none;margin-right:16px}
+/* PHEAD 페이지 이름 강화 */
+.phead{position:relative;overflow:hidden;padding:70px 0 46px;border-bottom:1px solid #2e3546;background:radial-gradient(90% 140% at 100% 0%,rgba(224,54,79,.28) 0%,rgba(224,54,79,0) 55%),linear-gradient(180deg,#10131a,#0b0d11)}
+.phead:after{content:"";position:absolute;right:-60px;top:-40px;width:420px;height:420px;background:url(img/mark.svg) center/contain no-repeat;opacity:.07;pointer-events:none}
+.phead .eyebrow{font-family:Marcellus,serif;font-size:15px;letter-spacing:.32em;color:var(--red)}
+.ptitle{font:900 clamp(46px,8vw,92px)/1.05 "Noto Serif KR",serif;margin:6px 0 14px;letter-spacing:-.01em;text-shadow:0 6px 40px rgba(224,54,79,.25)}
+html.en .ptitle{font-family:Marcellus,serif;font-weight:400;letter-spacing:.02em}
+.ptitle:after{content:"";display:block;width:96px;height:6px;border-radius:6px;background:var(--red);margin-top:18px}
+.psub{color:#cfd5df;font-size:18px;max-width:40em;margin:0}
+.hero .logoBig{height:clamp(90px,14vw,150px);width:auto;margin:0 0 18px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.7))}
+html.en h1,html.en h2{font-family:"Noto Serif KR",serif}
