@@ -2,6 +2,161 @@
  "note": "실제 제작하지 않는 예비 시나리오. 전체 공개.",
  "spares": [
   {
+   "id": "ninth-bell",
+   "title": {
+    "ko": "아홉 번째 종",
+    "en": "THE NINTH BELL"
+   },
+   "genre": {
+    "ko": "판타지 · 슬픈 사랑 · 동서양 공존 서울",
+    "en": "Fantasy · Tragic romance · East-meets-West Seoul"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 시즌당 2.5분 × 12화",
+    "en": "Series concept · 12 × 2.5-min episodes per season"
+   },
+   "logline": {
+    "ko": "서울에는 저승이 두 개다. 서양 저승의 종지기 세이라를 볼 수 있는 단 한 남자는 동양 저승의 사냥꾼이고, 그가 그녀를 본다는 건 9일 뒤 그가 죽는다는 뜻이다.",
+    "en": "Seoul has two underworlds. The only man who can see Seyra, a bell maiden of the Western underworld, is a hunter of the Eastern one, and seeing her means he will die in nine days."
+   },
+   "html": {
+    "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><p>한강 북쪽 사대문 안은 동양 저승(저승차사와 명부)이, 정동 성당 종탑부터 강남까지는 서양 저승(종지기와 종)이 맡습니다. 1897년 ‘두 저승 조약’으로 죽은 자를 나눠 거두고, 거두지 못한 영혼은 ‘할로우’가 되어 산 사람을 먹습니다.</p><h3>규칙</h3><ol><li>산 사람은 종지기를 보지 못한다. 9일 안에 죽을 사람만 본다.</li><li>종지기가 산 사람에게 닿으면 그 사람은 즉시 죽는다.</li><li>두 저승은 서로의 망자를 거둘 수 없다.</li></ol><h3>인물</h3><ul><li><b>세이라</b>: 영원한 열아홉, 흰 베일과 검은 종. 서양 저승의 종지기.</li><li><b>한태오</b>: 27세, 동양 저승의 할로우 사냥꾼. 검은 코트에 갓 모양 챙.</li><li><b>언벨드</b>: 9일을 넘기고도 살아남은 자들.</li></ul><h3>다섯 시즌의 줄기</h3><ul><li><b>S1 아홉 날</b>: 태오의 Day 1~9. 세이라가 자기 종 하나를 깨서 그의 죽음을 미루고, 조약 위반자가 된다.</li><li><b>S2 두 저승</b>: 어느 명부에도 없는 사람이 된 태오. 동양 저승이 그를 거두러 온다.</li><li><b>S3 언벨드</b>: 서울 지하에 숨은 도시. 그 우두머리는 100년 전 세이라가 사랑했던 남자.</li><li><b>S4 조약 전쟁</b>: 두 저승이 서울을 걸고 싸운다.</li><li><b>S5 마지막 종</b>: 두 저승을 하나로 합치려면 종지기 하나가 영원히 사라져야 한다. 세이라는 처음이자 마지막으로 그를 안고 사라지고, 태오는 그녀를 본 기억까지 잃는다.</li></ul><h3>첫 장면</h3><p>명동 인파 속, 아무도 보지 못하는 베일 쓴 소녀. 한 남자만 고개를 돌린다. “You can see me? …I’m sorry.” 화면 구석에는 매화 Day 카운트가 흐릅니다.</p>",
+    "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><p>North of the river, inside the old gates, the Eastern underworld of reapers and ledgers holds sway. From the Jeongdong cathedral bell tower to Gangnam, the Western underworld of bell maidens rules. Under the 1897 Pact of Two Underworlds they divide the dead between them; souls left uncollected become Hollows that feed on the living.</p><h3>Rules</h3><ol><li>The living cannot see a bell maiden. Only those who will die within nine days can.</li><li>If a bell maiden touches a living person, they die at once.</li><li>Neither underworld may collect the other’s dead.</li></ol><h3>Characters</h3><ul><li><b>Seyra</b>: forever nineteen, white veil and black bell, a bell maiden of the West.</li><li><b>Taeo Han</b>: 27, a Hollow hunter for the Eastern underworld, black coat and a brim shaped like a Joseon gat.</li><li><b>The Unbelled</b>: those who lived past their ninth day.</li></ul><h3>Five-season arc</h3><ul><li><b>S1 Nine Days</b>: Taeo’s countdown, Day 1 to 9. Seyra breaks one of her own bells to delay his death and becomes a pact-breaker.</li><li><b>S2 Two Underworlds</b>: Taeo is now in no ledger at all, and the East comes to collect him.</li><li><b>S3 The Unbelled</b>: a hidden city beneath Seoul, led by the man Seyra loved a hundred years ago.</li><li><b>S4 The Pact War</b>: both underworlds fight over Seoul.</li><li><b>S5 The Last Bell</b>: to make the two underworlds one, a bell maiden must vanish forever. Seyra holds him for the first and last time and disappears, and Taeo loses even the memory of having seen her.</li></ul><h3>Opening</h3><p>In the Myeongdong crowd, a veiled girl no one can see. One man turns his head. “You can see me? …I’m sorry.” A Day counter ticks in the corner of every episode.</p>"
+   },
+   "imgs": [
+    "img/spare_ninth-bell_1.jpg",
+    "img/spare_ninth-bell_2.jpg"
+   ],
+   "hasScript": false
+  },
+  {
+   "id": "last-lantern",
+   "title": {
+    "ko": "마지막 등불",
+    "en": "THE LAST LANTERN"
+   },
+   "genre": {
+    "ko": "판타지 · 슬픈 사랑 · 동서양 공존 서울",
+    "en": "Fantasy · Tragic romance · East-meets-West Seoul"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 시즌당 2.5분 × 12화",
+    "en": "Series concept · 12 × 2.5-min episodes per season"
+   },
+   "logline": {
+    "ko": "해가 사라진 서울에서 자기 기억을 태워 도시를 밝히는 여인이, 서울을 지키려면 사랑하는 남자의 기억부터 태워야 한다.",
+    "en": "In a Seoul where the sun no longer rises, a woman lights the city by burning her own memories, and to save it she must burn her memories of the man she loves first."
+   },
+   "html": {
+    "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><p>300년 전 일식 이후 해가 뜨지 않는 서울. 사대문마다 연등과 서양 가스등을 함께 켜는 등불지기 13명(동양 ‘등화원’과 서양 ‘램프라이터 길드’)이 도시를 지킵니다. 빛 밖에는 그림자 짐승이 삽니다.</p><h3>규칙</h3><ol><li>기억 하나를 태우면 등불 하나가 하룻밤 탄다. 태운 기억은 돌아오지 않는다.</li><li>사랑이 깊은 기억일수록 더 밝고 오래 탄다.</li><li>자기 기억만 태울 수 있다.</li></ol><h3>인물</h3><ul><li><b>엘린 서</b>: 24세, 한국과 서양 혼혈의 등불지기. 은회색 머리, 검은 망토.</li><li><b>카엘</b>: 27세, 성벽 밖 사냥대장. 그녀가 잊은 첫사랑인데, 그는 모든 걸 기억한다.</li><li><b>모르드</b>: 남의 기억을 강제로 태우려는 대등불지기.</li></ul><h3>네 시즌의 줄기</h3><ul><li><b>S1 숭례문</b>: 다시 사랑에 빠지고, 시즌 끝에 그를 한 번 더 잊는다.</li><li><b>S2 흥인지문</b>: 남의 기억을 태우는 금지된 술법.</li><li><b>S3 돈의문·숙정문</b>: 일식의 원인은 300년 전 한 등불지기의 사랑이었다.</li><li><b>S4 한강</b>: 모든 기억을 태워 해를 되돌린다. 아침 햇살 속에서 그가 이름을 부르고, 그녀는 정중하게 묻는다. “Have we met?”</li></ul><h3>첫 장면</h3><p>어둠 속 등불 안에서 남자의 얼굴이 타오른다. “Tonight, I forget your name.”</p>",
+    "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><p>Since an eclipse 300 years ago, the sun has never risen over Seoul. Thirteen lanternkeepers, from the Eastern Lantern Court and the Western Lamplighters’ Guild, light lotus lanterns and gas lamps at every city gate. Beyond the light live shadow beasts.</p><h3>Rules</h3><ol><li>One memory burns one lantern for one night. A burned memory never returns.</li><li>The deeper the love in a memory, the brighter and longer it burns.</li><li>You can only burn your own memories.</li></ol><h3>Characters</h3><ul><li><b>Elin Seo</b>: 24, a half-Korean lanternkeeper with silver-grey hair and a black cloak.</li><li><b>Kael</b>: 27, captain of the hunters beyond the wall. Her first love, whom she has forgotten; he remembers everything.</li><li><b>Mord</b>: a grand lanternkeeper seeking a way to burn other people’s memories.</li></ul><h3>Four-season arc</h3><ul><li><b>S1 Sungnyemun</b>: she falls in love again, and at season’s end forgets him once more.</li><li><b>S2 Heunginjimun</b>: a forbidden art of burning other people’s memories.</li><li><b>S3 Donuimun and Sukjeongmun</b>: the eclipse was caused by one lanternkeeper’s love, 300 years ago.</li><li><b>S4 The Han River</b>: she burns every memory to bring back the sun. In the morning light he calls her name, and she politely asks, “Have we met?”</li></ul><h3>Opening</h3><p>In the dark, a man’s face burns inside a lantern. “Tonight, I forget your name.”</p>"
+   },
+   "imgs": [
+    "img/spare_last-lantern_1.jpg",
+    "img/spare_last-lantern_2.jpg"
+   ],
+   "hasScript": false
+  },
+  {
+   "id": "starfall",
+   "title": {
+    "ko": "스타폴",
+    "en": "STARFALL"
+   },
+   "genre": {
+    "ko": "판타지 · 슬픈 사랑 · 동서양 공존 서울",
+    "en": "Fantasy · Tragic romance · East-meets-West Seoul"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 시즌당 2.5분 × 12화",
+    "en": "Series concept · 12 × 2.5-min episodes per season"
+   },
+   "logline": {
+    "ko": "동양 별 28개와 서양 별 12개가 서울에 떨어졌다. 소원을 들어줄수록 꺼져 가는 별 소녀와, 그녀를 팔려고 붙잡은 사냥꾼.",
+    "en": "Twenty-eight Eastern stars and twelve Western ones have fallen on Seoul. A star girl who fades with every wish she grants, and the hunter who caught her to sell her."
+   },
+   "html": {
+    "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><p>남산타워는 떨어진 별을 붙잡는 ‘별 그물탑’. 별을 사고파는 동양 도사회와 서양 연금술 길드가 함께 있습니다.</p><h3>규칙</h3><ol><li>별을 손에 쥔 사람만 소원을 빌 수 있다.</li><li>소원 하나에 별빛 하루가 꺼진다.</li><li>별은 자신을 위해 빌 수 없다.</li><li>빛이 다하면 재가 된다. 단, 누군가 “집으로”를 빌어 주면 하늘로 돌아간다.</li></ol><h3>인물</h3><ul><li><b>리라</b>: 서양 거문고자리의 별. 은빛 피부, 흰 머리.</li><li><b>강렌</b>: 빚에 몰린 별 사냥꾼.</li><li><b>회장</b>: 별 40개를 모아 영생하려는 재벌.</li></ul><h3>시리즈 줄기</h3><p>시즌마다 다른 별 소녀·소년과 다른 소원의 비극을 다루고, 리라와 렌의 사랑이 전체를 꿰뚫습니다. 마지막에 렌은 “Go home.”을 빌고, 매일 밤 같은 별을 올려다봅니다.</p><h3>첫 장면</h3><p>한강 다리 위로 소녀가 떨어지고 김이 오른다. 빛의 그물이 덮친다. “Make a wish.”</p>",
+    "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><p>Namsan Tower is a star-net tower that catches falling stars. An Eastern order of Taoist adepts and a Western alchemists’ guild both trade in them.</p><h3>Rules</h3><ol><li>Only someone holding a star may make a wish.</li><li>Each wish costs the star one day of light.</li><li>A star cannot wish for itself.</li><li>When the light runs out, the star turns to ash, unless someone wishes for it to “go home.”</li></ol><h3>Characters</h3><ul><li><b>Lyra</b>: a star from the Western constellation Lyra, silver skin and white hair.</li><li><b>Ren Kang</b>: a star hunter drowning in debt.</li><li><b>The Chairman</b>: a tycoon collecting all forty stars to live forever.</li></ul><h3>Series arc</h3><p>Each season follows a different fallen star and a different tragic wish, while Lyra and Ren’s love runs through it all. In the end Ren wishes, “Go home,” and looks up at the same star every night.</p><h3>Opening</h3><p>A girl falls onto a Han River bridge in a cloud of steam, and a net of light comes down. “Make a wish.”</p>"
+   },
+   "imgs": [
+    "img/spare_starfall_1.jpg"
+   ],
+   "hasScript": false
+  },
+  {
+   "id": "bridge-pact",
+   "title": {
+    "ko": "다리 조약",
+    "en": "THE BRIDGE PACT"
+   },
+   "genre": {
+    "ko": "판타지 · 슬픈 사랑 · 동서양 공존 서울",
+    "en": "Fantasy · Tragic romance · East-meets-West Seoul"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 시즌당 2.5분 × 12화",
+    "en": "Series concept · 12 × 2.5-min episodes per season"
+   },
+   "logline": {
+    "ko": "한강 북쪽은 구미호와 도깨비의 땅, 남쪽은 뱀파이어와 마녀의 땅. 다리 위에서 만난 마지막 구미호 공주와 뱀파이어 사냥 기사. 둘의 피가 섞이는 순간 서울의 다리가 무너진다.",
+    "en": "North of the Han is the land of gumiho and dokkaebi; the south belongs to vampires and witches. The last gumiho princess and a vampire-hunting knight meet on a bridge, and the moment their blood mixes, one of Seoul’s bridges falls."
+   },
+   "html": {
+    "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><p>1900년 한강철교 개통일에 맺은 ‘다리 조약’. 31개 다리마다 문지기가 있고, 자정이 넘으면 통행패가 있어야 건널 수 있습니다.</p><h3>규칙</h3><ol><li>자정 뒤 통행패 없이 다리를 건너면 그 다리에서 영원히 벗어나지 못한다.</li><li>북쪽 피와 남쪽 피가 섞이면(입맞춤이든 상처든) 다리 하나가 무너진다.</li><li>구미호는 누군가 100일 동안 본모습을 보지 않고 사랑해 주어야 사람이 된다.</li></ol><h3>인물</h3><ul><li><b>여우</b>: 23세, 아홉 꼬리 그림자를 가진 마지막 구미호 공주. 한복 코트.</li><li><b>루시안</b>: 28세, 남쪽 기사단의 은검 기사.</li><li><b>강경파</b>: 다리를 모두 무너뜨려 전쟁을 바라는 남북 양쪽 세력.</li></ul><h3>시리즈 줄기</h3><p>시즌마다 다리 하나가 무대가 되고, 시즌 끝마다 둘의 사랑 때문에 다리가 하나씩 무너집니다. 마지막 선택: 그녀가 사람이 되면 북쪽 요괴들이 조약의 보호를 잃는다. 그녀는 여우로 남고 그를 남쪽으로 돌려보냅니다.</p><h3>첫 장면</h3><p>자정의 반포대교. 아홉 꼬리 그림자를 드리운 여인과 은검의 기사가 마주 선다. 시계가 12시를 친다.</p>",
+    "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><p>The Bridge Pact was signed on the day the first Han River railway bridge opened in 1900. Each of the 31 bridges has a gatekeeper, and after midnight you need a pass to cross.</p><h3>Rules</h3><ol><li>Cross a bridge after midnight without a pass, and you can never leave that bridge.</li><li>When northern and southern blood mix, by a kiss or a wound, one bridge collapses.</li><li>A gumiho becomes human only if someone loves her for 100 days without seeing her true form.</li></ol><h3>Characters</h3><ul><li><b>Yeo-u</b>: 23, the last gumiho princess with a nine-tailed shadow, in a hanbok coat.</li><li><b>Lucian</b>: 28, a knight of the southern order with a silver sword.</li><li><b>The hardliners</b>: factions on both banks who want every bridge down and a war.</li></ul><h3>Series arc</h3><p>Each season centers on one bridge, and each season ends with a bridge falling because of their love. The final choice: if she becomes human, the northern spirits lose the pact’s protection. She stays a fox and sends him back south.</p><h3>Opening</h3><p>Banpo Bridge at midnight. A woman casting a nine-tailed shadow faces a knight with a silver sword. The clock strikes twelve.</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "ashen-wings",
+   "title": {
+    "ko": "잿빛 날개",
+    "en": "ASHEN WINGS"
+   },
+   "genre": {
+    "ko": "판타지 액션 · 슬픈 사랑 · 동서양 공존 서울",
+    "en": "Fantasy action · Tragic romance · East-meets-West Seoul"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 시즌당 2.5분 × 12화",
+    "en": "Series concept · 12 × 2.5-min episodes per season"
+   },
+   "logline": {
+    "ko": "동양 용(물)과 서양 드래곤(불)의 피를 함께 이은 유일한 여인. 서울 용사냥 기사단에 숨어 사랑하는 기사를 지키려 변신할 때마다, 인간으로서의 기억이 1년씩 사라진다.",
+    "en": "The only woman with the blood of both an Eastern water dragon and a Western fire dragon hides inside Seoul’s dragon-hunting order. Each time she transforms to protect the knight she loves, she loses a year of her human memories."
+   },
+   "html": {
+    "ko": "<h3>세계</h3><p>1897년 대한제국 시절, 서양 세력과 동양의 신령이 ‘공존 조약’을 맺은 평행 세계의 현대 서울. 경복궁 옆에 고딕 성당이 서 있고, 한강 다리마다 서양 가스등과 청사초롱이 함께 걸려 있습니다.</p><h3>규칙</h3><ol><li>이름을 숨기는 동안만 인간의 모습이다.</li><li>변신 한 번에 인간의 기억 1년이 사라진다.</li><li>혼혈 용의 심장은 두 종족을 모두 다스린다. 그래서 모두가 그녀를 노린다.</li></ol><h3>줄거리</h3><p>기사단의 신참으로 숨어든 그녀는 같은 부대의 기사를 사랑하게 됩니다. 서울 하늘에서 용과의 싸움이 벌어질 때마다 그를 구하려 날개를 펴고, 그때마다 그와 함께한 날들이 한 해씩 지워집니다. 기사는 그녀가 자기를 조금씩 잊어 가는 걸 곁에서 지켜봅니다.</p><h3>첫 장면</h3><p>서울 초고층 빌딩 꼭대기에서 떨어지는 여인. 등에서 잿빛 날개가 터져 나온다.</p>",
+    "en": "<h3>The world</h3><p>A present-day Seoul in a parallel world, where in 1897 Western powers and Eastern spirits signed a pact to coexist. Gothic cathedrals stand beside Joseon palaces, and every Han River bridge hangs both gas lamps and Korean silk lanterns.</p><h3>Rules</h3><ol><li>She stays human only while she hides her name.</li><li>Each transformation erases one year of her human memory.</li><li>A half-blood dragon’s heart can rule both kinds, which is why everyone hunts her.</li></ol><h3>Story</h3><p>Disguised as a new recruit, she falls for a knight in her unit. Each time a dragon battle breaks out over Seoul she spreads her wings to save him, and each time a year of their days together is erased. The knight watches her forget him, little by little.</p><h3>Opening</h3><p>A woman falls from the top of a Seoul skyscraper, and ash-grey wings burst from her back.</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "tide-bride",
+   "title": {
+    "ko": "파도의 신부",
+    "en": "THE TIDE BRIDE"
+   },
+   "genre": {
+    "ko": "판타지 · 슬픈 사랑",
+    "en": "Fantasy · Tragic romance"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획",
+    "en": "Series concept"
+   },
+   "logline": {
+    "ko": "7년마다 바다로 걸어 들어가 해일을 막는 신부. 그녀를 바다까지 호송하는 기사가 사랑에 빠지자, 바로 그 사랑이 그녀를 ‘자격 있는 제물’로 만든다.",
+    "en": "Every seven years a bride walks into the sea to hold back the great wave. When the knight escorting her falls in love with her, that very love makes her a worthy offering."
+   },
+   "html": {
+    "ko": "<h3>규칙</h3><ol><li>바다는 누군가에게 사랑받는 신부만 받는다.</li><li>신부는 스스로 걸어 들어가야 한다.</li><li>거부하면 해일이 도시를 덮는다.</li></ol><h3>줄거리</h3><p>폭풍이 잦은 해안의 등대 도시. 7년 전 언니가 바다로 들어갔고, 올해는 그녀의 차례입니다. 호송을 맡은 기사는 길을 함께하며 그녀를 사랑하게 되고, 그 사랑이 그녀를 제물로 만든다는 걸 알게 됩니다.</p><h3>결말</h3><p>기사는 그녀가 제물이 되지 않게 일부러 그녀를 미워하는 척합니다. 하지만 그녀는 그가 거짓말하고 있다는 걸 알고, 웃으며 바다로 걸어갑니다.</p><h3>첫 장면</h3><p>흰 드레스의 소녀가 폭풍 바다로 걸어 들어가고 종이 울린다. “Seven years ago, my sister walked into the sea. Tonight, it’s me.”</p>",
+    "en": "<h3>Rules</h3><ol><li>The sea only accepts a bride who is loved by someone.</li><li>The bride must walk in of her own will.</li><li>If she refuses, the wave swallows the city.</li></ol><h3>Story</h3><p>A lighthouse city on a stormy coast. Seven years ago her sister walked into the sea; this year it is her turn. The knight assigned to escort her falls in love on the way, then learns that his love is what makes her a worthy offering.</p><h3>Ending</h3><p>To save her, the knight pretends to hate her. She knows he is lying, smiles, and walks into the sea.</p><h3>Opening</h3><p>A girl in a white dress walks into a stormy sea as a bell tolls. “Seven years ago, my sister walked into the sea. Tonight, it’s me.”</p>"
+   },
+   "hasScript": false
+  },
+  {
    "id": "unsheathed",
    "title": {
     "ko": "UNSHEATHED — 천 번의 생",
