@@ -85,7 +85,8 @@
      "en": "Build review standards from the failures"
     }
    ],
-   "kind": "tool"
+   "kind": "tool",
+   "track": "shorts"
   },
   {
    "id": "talk-talk",
@@ -172,7 +173,8 @@
      "en": "Shorter lyrics are heard more clearly"
     }
    ],
-   "kind": "mistake"
+   "kind": "mistake",
+   "track": "shorts"
   },
   {
    "id": "cutout",
@@ -245,7 +247,8 @@
      "en": "Once you set scale and baseline, lock them"
     }
    ],
-   "kind": "mistake"
+   "kind": "mistake",
+   "track": "film"
   },
   {
    "id": "growth",
@@ -328,7 +331,8 @@
      "en": "Judge an experiment only after it's applied enough"
     }
    ],
-   "kind": "growth"
+   "kind": "growth",
+   "track": "shorts"
   },
   {
    "id": "ai-cost",
@@ -401,7 +405,8 @@
      "en": "Pick the model that fits the difficulty"
     }
    ],
-   "kind": "tool"
+   "kind": "tool",
+   "track": "film"
   },
   {
    "id": "film-wip",
@@ -435,7 +440,8 @@
     }
    ],
    "lessons": [],
-   "kind": "script"
+   "kind": "script",
+   "track": "film"
   }
  ]
 }

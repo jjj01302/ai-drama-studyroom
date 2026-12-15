@@ -31,3 +31,4 @@ html.en [data-l="ko"],html:not(.en) [data-l="en"]{display:none!important}
 .langsw button{background:none;border:0;color:#cfd5df;font:700 13px "Noto Sans KR",sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .langsw button.on{background:#fff;color:#0b0d11}
 @media(max-width:860px){.gnb .wrap{height:76px!important}.gnb .brand img{height:58px!important}.gnb .menu{top:76px!important}.langsw{margin-left:auto;margin-right:8px}.gnb .burger{margin-left:0!important}}
+.gnb .brand{flex-shrink:0}@media(max-width:1240px) and (min-width:861px){.gnb .go{display:none!important}.gnb .menu a{font-size:15px!important}}

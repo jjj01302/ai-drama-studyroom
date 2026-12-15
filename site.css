@@ -29,3 +29,4 @@ html.en .ptitle{font-family:Marcellus,serif;font-weight:400;letter-spacing:.02em
 .psub{color:#cfd5df;font-size:18px;max-width:40em;margin:0}
 .hero .logoBig{height:clamp(90px,14vw,150px);width:auto;margin:0 0 18px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.7))}
 html.en h1,html.en h2{font-family:"Noto Serif KR",serif}
+.pill.k{background:var(--red);color:#fff;border-color:var(--red)}.head .hl a{margin-left:14px}
