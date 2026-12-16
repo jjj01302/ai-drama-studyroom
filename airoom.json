@@ -537,7 +537,119 @@
     "link": "scripts.html#black-hairpin"
    },
    "imgs": [
-    "img/spare_black-hairpin_1.jpg"
+    "img/spare_black-hairpin_1.jpg",
+    "img/spare_black-hairpin_2.jpg"
+   ]
+  },
+  {
+   "id": "room5",
+   "no": 6,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "전체 구성: 다섯 시즌과 시즌1 열두 화",
+    "en": "The whole shape: five seasons and season one in twelve episodes"
+   },
+   "brief": {
+    "ko": "제작자: “시대 배경은 이렇게 가고, 구체적인 이야기는 시즌1부터. 전체 구성부터 간단히 토론해 봐.” 같은 질문을 다섯 AI에 보내고 Claude가 종합. 시즌1 엔딩은 제작자가 직접 골랐습니다.",
+    "en": "The director: “Keep the eras, start the real story with season one. First debate the overall shape, briefly.” The same question went to five AIs and Claude merged the answers. The director picked the season-one ending."
+   },
+   "ais": [
+    "Gemini",
+    "ChatGPT",
+    "Grok",
+    "Meta",
+    "Perplexity",
+    "Claude"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "시즌 순서 투표",
+      "en": "Vote on season order"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "현재 → 과거 → 미래 → 현재 → 현재 찬성. 약점: 과거·미래 시즌에서 1940의 긴장이 끊긴다. 해결: 매 화 처음과 끝 15초를 1940 카운트다운으로.",
+        "en": "For present → past → future → present → present. Weakness: the 1940 tension drops in the past and future seasons. Fix: open and close every episode with 15 seconds of the 1940 countdown."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "찬성. 약점: 서하가 끌려다닌다. 해결: 시즌마다 되돌릴 수 없는 결정을 하나씩 내리게.",
+        "en": "For. Weakness: Seoha gets dragged along. Fix: give her one irreversible decision every season."
+       }
+      },
+      {
+       "who": "Grok",
+       "t": {
+        "ko": "찬성. 약점: 과거 시즌은 결말을 아는 이야기. 해결: 서하 시점으로만, 사약을 청한 이유는 후반에.",
+        "en": "For. Weakness: the past season is a story whose ending we know. Fix: tell it only from her side and hold back why he asked for the poison until late."
+       }
+      },
+      {
+       "who": "Meta",
+       "t": {
+        "ko": "찬성. 시즌1 엔딩 제안: 서명을 거부하고 함께 도망.",
+        "en": "For. Proposed ending for season one: she refuses to sign and they run."
+       }
+      },
+      {
+       "who": "Perplexity",
+       "t": {
+        "ko": "반대(4 대 1). “미래를 먼저 보여 주면 1940의 긴장이 풀린다. 미래는 맨 끝에.”",
+        "en": "Against (4 to 1). “Show the future early and the 1940 tension goes slack. Put the future last.”"
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "Claude 종합안",
+      "en": "Claude’s synthesis"
+     },
+     "items": [
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "원칙 셋: 시대 = 시즌(과거·미래 시즌은 1940의 그녀가 비녀로 되찾는 기억이라는 틀), 서하는 시즌마다 되돌릴 수 없는 결정을 하나씩, 과거 시즌도 진실은 후반에. Perplexity에 대한 답: 그녀는 500년 뒤의 이별을 이미 봤기 때문에, 마지막 시즌에 그를 살리려 자신을 버린다. 미래가 결말의 동기가 된다.",
+        "en": "Three principles: one era per season (the past and future seasons framed as memories she recovers through the hairpin in 1940); one irreversible decision for Seoha each season; the truth comes late even in the past season. Answer to Perplexity: because she has already seen their parting five hundred years on, in the last season she gives herself up to save him. The future becomes the motive for the ending."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "제작자 결정과 대본",
+      "en": "The director’s call and the script"
+     },
+     "items": [
+      {
+       "who": "Director",
+       "t": {
+        "ko": "시즌1 엔딩 확정: 서명장에서 아드리안이 렌의 총에 쓰러진다(Grok 안). 같은 날 시즌1 12화 대본 v1(3분 × 12화, 영어 대사·한글 자막)이 완성됐습니다.",
+        "en": "Season-one ending chosen: at the signing, Adrian falls to Ren’s gun (Grok’s proposal). The same day the season-one script v1 was finished: twelve 3-minute episodes, English dialogue with Korean subtitles."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 다섯 시즌 지도와 시즌1 「THE FIRST TRIGGER」",
+     "en": "Result: a five-season map and season one, THE FIRST TRIGGER"
+    },
+    "text": {
+     "ko": "S1 1940 THE FIRST TRIGGER → S2 1440 THE POISON → S3 2440 THE MUSEUM → S4 1940 FIVE FLAGS → S5 1940 THE LAST LIFE. 시즌1은 분할 조약까지 남은 12일을 하루 한 화로 세며, 마지막 화에서 그가 그녀 앞을 막아서다 쓰러집니다.",
+     "en": "S1 1940 THE FIRST TRIGGER → S2 1440 THE POISON → S3 2440 THE MUSEUM → S4 1940 FIVE FLAGS → S5 1940 THE LAST LIFE. Season one counts down the twelve days to the partition treaty, one day per episode, and ends with him stepping in front of her and falling."
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": [
+    "img/spare_black-hairpin_1.jpg",
+    "img/spare_black-hairpin_2.jpg"
    ]
   }
  ]
