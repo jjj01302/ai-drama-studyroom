@@ -869,8 +869,8 @@
       {
        "who": "Claude",
        "t": {
-        "ko": "여덟 인물 중 일곱(서하·아드리안·렌·한씨·준·수아·카이)은 아홉 각도 완성. 오를로프는 정면 클로즈업까지, 나머지 각도는 만드는 중.",
-        "en": "Seven of the eight characters (Seoha, Adrian, Ren, Lady Han, Jun, Sua, Kai) have all nine angles. Orlov has a front close-up so far; the rest are in progress."
+        "ko": "여덟 인물 모두 아홉 각도 완성(서하·아드리안은 제작자 요청으로 다시 뽑은 v2).",
+        "en": "All eight characters have nine angles (Seoha and Adrian are v2, redone at the director’s request)."
        }
       },
       {
@@ -889,15 +889,15 @@
      "en": "Result: cast reference stills"
     },
     "text": {
-     "ko": "왼쪽부터 서하, 아드리안, 렌, 한씨, 준, 수아, 카이, 오를로프. 아래는 인물별 아홉 각도(서하·아드리안·렌·한씨 / 준·수아·카이).",
-     "en": "From left: Seoha, Adrian, Ren, Lady Han, Jun, Sua, Kai, Orlov. Below, nine angles per character (Seoha, Adrian, Ren, Lady Han / Jun, Sua, Kai)."
+     "ko": "왼쪽부터 서하, 아드리안, 렌, 한씨, 준, 수아, 카이, 오를로프. 아래는 인물별 아홉 각도(서하·아드리안·렌·한씨 / 준·수아·카이·오를로프).",
+     "en": "From left: Seoha, Adrian, Ren, Lady Han, Jun, Sua, Kai, Orlov. Below, nine angles per character (Seoha, Adrian, Ren, Lady Han / Jun, Sua, Kai, Orlov)."
     },
     "link": "scripts.html#black-hairpin"
    },
    "imgs": [
     "img/air_bh_cast_faces8.jpg",
     "img/air_bh_cast_9a_1.jpg",
-    "img/air_bh_cast_9a_2.jpg"
+    "img/air_bh_cast_9a_2b.jpg"
    ]
   }
  ]
