@@ -18,7 +18,7 @@ details.rd{border-top:1px solid var(--line);padding:14px 0}details.rd summary{cu
 const L=(k,e)=>LANG=='ko'?k:e;let D=[];
 function draw(){const S=[...D].sort((a,b)=>b.no-a.no);
 toc.innerHTML=S.map(s=>`<a href="#${s.id}">${s.no}. ${esc(T(s.title))}</a>`).join('');
-list.innerHTML=S.map(s=>`<section class="ses" id="${s.id}"><span class="no">SESSION ${String(s.no).padStart(2,'0')} · ${esc(s.date)}</span><h2>${esc(T(s.title))}</h2><div class="ais">${s.ais.map(a=>`<span class="ai ${esc(a)}">${esc(a)}</span>`).join('')}</div><p class="brief"><b>${L('조건','Brief')}</b> · ${esc(T(s.brief))}</p>`+
+list.innerHTML=S.map(s=>`<section class="ses" id="${s.id}"><span class="no">SESSION ${String(s.no).padStart(2,'0')} · ${esc(s.date)}</span><h2>${esc(T(s.title))}</h2><div class="ais">${s.ais.map(a=>`<span class="ai ${esc(a)}">${esc(a=='Director'?T({ko:'제작자',en:'Director'}):a)}</span>`).join('')}</div><p class="brief"><b>${L('조건','Brief')}</b> · ${esc(T(s.brief))}</p>`+
 s.rounds.map((r,i)=>`<details class="rd"${i==s.rounds.length-1?' open':''}><summary>${esc(T(r.name))}</summary>${r.items.map(x=>`<div class="say"><span><span class="ai ${esc(x.who)}">${esc(x.who=='Director'?T({ko:'제작자',en:'Director'}):x.who)}</span></span><p>${esc(T(x.t))}</p></div>`).join('')}</details>`).join('')+
 `<div class="res"><h3>${esc(T(s.result.title))}</h3><p>${esc(T(s.result.text))}</p>${s.result.link?`<a class="cta" href="${esc(s.result.link)}">${L('결과 이야기 읽기 →','Read the story →')}</a>`:''}</div>`+
 (s.imgs&&s.imgs.length?`<div class="gal">${s.imgs.map(i=>`<img src="${esc(i)}" alt="" loading="lazy">`).join('')}</div>${s.imgcap?`<p class="cap">${esc(T(s.imgcap))}</p>`:''}`:'')+`</section>`).join('');
