@@ -1,0 +1,409 @@
+{
+ "sessions": [
+  {
+   "id": "room1",
+   "no": 1,
+   "date": "2026-12-15",
+   "title": {
+    "ko": "새 영화 이야기, 세 AI가 겨루다",
+    "en": "Three AIs compete for a new film story"
+   },
+   "brief": {
+    "ko": "판타지 액션, 아름다운 여주인공, 슬픈 사랑. 서양과 동양이 함께 사는 서울을 배경으로, 여러 시즌 이어 갈 수 있는 이야기를 각자 내놓고 서로 비판한 뒤 결선 투표.",
+    "en": "Fantasy action, a striking heroine, a tragic love. Set in a Seoul where East and West live side by side, built to run for several seasons. Each AI pitched, then critiqued the others, then voted in a final."
+   },
+   "ais": [
+    "Claude",
+    "Gemini",
+    "ChatGPT"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "1라운드 · 각자 안",
+      "en": "Round 1 · Pitches"
+     },
+     "items": [
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "5안: 늑대와 학(죽이면 저주가 옮겨 가는 여검객과 늑대 기사), 붉은 실, 두 개의 태양, 신들의 대리전, 무녀와 사제.",
+        "en": "Five pitches: The Wolf and the Crane (a swordswoman and a wolf knight; whoever kills inherits the curse), Red Thread, Crown of Two Suns, Tournament of Gods, The Shaman and the Priest."
+       }
+      },
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "3안: 성물 유리를 깰 때마다 감정을 잃는 퇴마사, 체온을 바쳐 얼어붙은 네온 서울을 데우는 발키리의 후예(추천), 노래로 마법을 쓰는 1920년대 경성의 디바.",
+        "en": "Three pitches: an exorcist who loses an emotion with every relic she breaks, a Valkyrie descendant who gives her body heat to warm a frozen neon Seoul (its pick), and a 1920s diva whose songs are magic."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "3안: 검은 태양이 뜬 서울(추천), 지도에 없는 제13구역, 음악이 흐르는 동안만 시간이 가는 밤의 서울.",
+        "en": "Three pitches: a Seoul under a black sun (its pick), a 13th District missing from every map, and a night city where time moves only while music plays."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "2라운드 · 서로 비판하고 섞기",
+      "en": "Round 2 · Critique and merge"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "11안 모두 약점을 한 줄씩 짚음. 자기 안도 “체온을 바치는 희생은 동화 같다”고 비판. 늑대와 학 + 발키리 + 무녀를 섞은 「네온 설원 위의 피」 제안.",
+        "en": "Named a weakness in all eleven, including its own (“giving up body heat is a fairy tale”). Merged three pitches into Blood on Neon Snow."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "“거의 모든 안이 사랑하면 대가를 치른다는 규칙에 기댄다. 비극의 원인을 사람의 신념, 권력, 배신으로 옮겨야 한다.” 마법 대가를 전부 뺀 「검은 왕관」 제안.",
+        "en": "“Almost every pitch leans on a rule that love must be paid for. Move the tragedy into belief, power and betrayal.” Proposed The Black Crown, with every magical price removed."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "두 AI의 지적을 받아 「비단과 강철」 제안: 평화조약까지 12일, 무도회장 가수이자 비밀 문파의 살수.",
+        "en": "Took both critiques and pitched Silk and Steel: twelve days to a peace treaty, a ballroom singer who is secretly an assassin."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "3라운드 · 결선",
+      "en": "Round 3 · Final"
+     },
+     "items": [
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "네온 설원 85 · 검은 왕관 86 · 비단과 강철 93. 자기 안 대신 비단과 강철을 1위로. “결말의 선택은 끝까지 여주인공의 것이어야 한다.”",
+        "en": "Neon Snow 85, Black Crown 86, Silk and Steel 93. Ranked another AI’s pitch above its own. “The final choice must stay with the heroine.”"
+       }
+      },
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "네온 설원 86 · 검은 왕관 81 · 비단과 강철 91. 역시 자기 안 대신 비단과 강철. “근접 칼싸움은 AI가 가장 자주 틀린다. 부채로 날리는 기공 칼날 대 룬 총탄의 원거리 충돌로.”",
+        "en": "Neon Snow 86, Black Crown 81, Silk and Steel 91. It too ranked another pitch first. “Close sword fights are where AI fails most. Make it fan-thrown energy blades against rune bullets, at range.”"
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 비단과 강철 (SILK AND STEEL)",
+     "en": "Winner: SILK AND STEEL"
+    },
+    "text": {
+     "ko": "두 AI 모두 자기 안이 아닌 안을 1위로 뽑았습니다. 합의된 방향은 “비극은 마법 규칙이 아니라 사람의 선택에서 나온다”.",
+     "en": "Both AIs ranked a pitch other than their own first. The agreed direction: tragedy should come from people’s choices, not magic rules."
+    },
+    "link": "scripts.html#silk-and-steel"
+   },
+   "imgs": []
+  },
+  {
+   "id": "room1b",
+   "no": 2,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "같은 이야기, 세 AI가 각자 쓰다: THE BLACK CROWN",
+    "en": "One story, three writers: THE BLACK CROWN"
+   },
+   "brief": {
+    "ko": "결선 2위 「검은 왕관」을 같은 조건으로 세 AI가 각자 시즌1 12화 줄거리와 1화 대본으로 썼습니다. ChatGPT와 Gemini는 인물 스틸도 직접 그렸습니다.",
+    "en": "The runner-up, The Black Crown, was written three times under the same brief: a 12-episode season outline and a pilot script from each AI. ChatGPT and Gemini also drew character stills."
+   },
+   "ais": [
+    "Claude",
+    "Gemini",
+    "ChatGPT"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "세 버전 비교",
+      "en": "Three versions"
+     },
+     "items": [
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "시즌 제목 THE FALLEN EMPEROR. 첫 3초: 권총 든 황녀 “The man I love has come to kill me.” 훅과 회차 끝 질문이 가장 짧고 강함. 약점: 액션 규모가 작음.",
+        "en": "Season title The Fallen Emperor. Opening: the princess with a pistol, “The man I love has come to kill me.” Sharpest hooks and cliffhangers; smallest action scale."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "시즌 제목 THE FALL OF THE EMPIRE. 정치극이 가장 깊음: 황제 스스로 휴전을 깨려 했다는 문서, 남주인공 부대의 옛 학살. 약점: 1화가 설명 위주.",
+        "en": "Season title The Fall of the Empire. The deepest politics: proof the emperor himself meant to break the truce, and the hero’s unit’s past massacre. Weakness: a talky pilot."
+       }
+      },
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "시즌 제목 ASHES OF TRUCE. 액션이 가장 많고 구체적: 열차, 지붕, 성채, 부채로 마력탄을 튕기는 황녀. 약점: 최종 적을 시즌1에서 너무 빨리 써 버림.",
+        "en": "Season title Ashes of Truce. The most, and most concrete, action: trains, rooftops, a fortress, a princess deflecting rune shots with a fan. Weakness: spends the main villain in season one."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "합치기 → 통합판",
+      "en": "Merge"
+     },
+     "items": [
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "훅·끝 질문은 Claude, 정치 반전은 ChatGPT, 액션 장면은 Gemini, 비주얼은 ChatGPT 스틸 방향으로 합친 통합판을 씀. 3분 연재로 쓰고 이어 붙이면 한 편의 드라마가 되는 구조.",
+        "en": "Wrote a merged version: Claude’s hooks, ChatGPT’s political twists, Gemini’s action set pieces, ChatGPT’s visual look. Built as 3-minute episodes that join into one continuous drama."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "제작자 피드백 → 새 이야기 3안",
+      "en": "Feedback → three new stories"
+     },
+     "items": [
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "“인물과 배경은 좋은데 이야기가 마음에 안 든다”는 피드백에 같은 인물·배경으로 새 이야기 3안을 씀: 검은 부채(낮엔 황녀, 밤엔 가면 자객), 인질 신부, 겨울 소년의 귀환.",
+        "en": "After the feedback “love the characters and world, not the story,” wrote three new stories with the same cast and setting: The Black Fan (princess by day, masked assassin by night), The Hostage Bride, and The Return of the Winter Boy."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 이야기 4편",
+     "en": "Result: four stories"
+    },
+    "text": {
+     "ko": "통합판과 새 이야기 3안을 모두 시나리오 저장소에 공개합니다.",
+     "en": "The merged version and all three new stories are open in the script library."
+    },
+    "link": "scripts.html#black-crown"
+   },
+   "imgs": [
+    "img/air_bc_chatgpt.jpg",
+    "img/air_bc_gemini.jpg"
+   ],
+   "imgcap": {
+    "ko": "왼쪽 ChatGPT, 오른쪽 Gemini가 그린 인물 스틸",
+    "en": "Character stills drawn by ChatGPT (left) and Gemini (right)"
+   }
+  },
+  {
+   "id": "room2",
+   "no": 3,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "그리스 제국이 서울에 왔다: 다섯 세력의 세계",
+    "en": "A Greek empire comes to Seoul: a world of five powers"
+   },
+   "brief": {
+    "ko": "제작자 원안: 세계를 정복하던 그리스 절대왕국이 서울에 오고, 다섯 나라 세력이 서울을 두고 싸운다. 시대는 고증 없이 섞어도 되는 판타지.",
+    "en": "The brief: a Greek absolute empire conquering the world reaches Seoul, and five powers fight over the city. Eras can be mixed freely; it is fantasy."
+   },
+   "ais": [
+    "Claude",
+    "Gemini",
+    "ChatGPT"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "1라운드 · 세력 설계",
+      "en": "Round 1 · Designing the powers"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "다섯 세력과 인물, 무기까지 설계. “실제 국가명은 논란과 플랫폼 퇴출 위험, 판타지 국가명으로.” 시즌마다 세력을 나눠 투입.",
+        "en": "Designed five powers with leaders and weapons. “Real country names risk backlash and removal; use fantasy names.” Bring the powers in season by season."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "서울 지하의 고대 유적을 모두가 노리는 구도. 판타지 국가명 찬성.",
+        "en": "Everyone wants an ancient ruin beneath Seoul. Agreed on fantasy names."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "제국은 세력 하나가 아니라 하늘을 덮은 폭풍. “서울을 바치는 자에게 동방 총독권” 미끼로 열강이 서로 서울을 팔려 다툰다. 지하 유적은 마법 맥거핀이라 반대.",
+        "en": "The empire is a storm, not a faction. It offers “governorship of the East to whoever hands over Seoul,” so the powers race to sell the city. Argued against the ruin as a magic MacGuffin."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "2라운드 · 합의",
+      "en": "Round 2 · Agreement"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "지하 유적 폐기에 동의. “회담 정치극은 액션이 약하다”며 12일간의 피의 연회로 바꾸자고 제안.",
+        "en": "Agreed to drop the ruin. Said a summit drama lacks action and proposed “twelve days of a blood-soaked banquet.”"
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "자기 안(유적)을 스스로 철회. 시즌1 엔딩 “서로를 살렸지만 서로를 버렸다”.",
+        "en": "Withdrew its own ruin idea. Season one ending: “They saved each other, and abandoned each other.”"
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 다음 라운드로 넘어감",
+     "en": "Outcome: replaced by a new brief"
+    },
+    "text": {
+     "ko": "제작자가 새 구상(세 시대의 환생)을 내 이 토론은 여기서 멈췄습니다. 같은 세계로 쓴 시즌1 「THE LANDING」은 시나리오 저장소에 공개합니다.",
+     "en": "The director brought a new idea (one love across three eras), so this debate stopped here. A season-one outline in this world, The Landing, is open in the script library."
+    },
+    "link": "scripts.html#the-landing"
+   },
+   "imgs": []
+  },
+  {
+   "id": "room3",
+   "no": 4,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "1440 · 1940 · 2440, 세 번 태어난 사랑",
+    "en": "1440 · 1940 · 2440: a love born three times"
+   },
+   "brief": {
+    "ko": "제작자 원안: 다섯 세력이 얽힌 드라마, 중심은 2차대전 무렵. 500년 전 전생과 500년 뒤의 생이 겹치고, 전생의 기억이 되살아나는 아픔.",
+    "en": "The brief: a drama of five powers, centered on a WWII-like era, overlapping a past life 500 years earlier and a future one 500 years later, and the pain of remembering past lives."
+   },
+   "ais": [
+    "Claude",
+    "Gemini",
+    "ChatGPT"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "1라운드 · 세 시대 연결법",
+      "en": "Round 1 · Linking three eras"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "같은 흉터와 모양만 바뀌는 같은 무기(칼 → 권총 → 빛 칼날)로 연결. 3분 끝에 세 시대 동작 매치컷.",
+        "en": "Link the eras with the same scar and one weapon that changes form (sword, pistol, light blade). End each episode on a three-era match cut."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "마법이 아니라 500년마다 반복되는 권력 투쟁. 매화 2~3개 시대만 교차.",
+        "en": "Not magic but a power struggle that repeats every 500 years. Cross two or three eras per episode."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "같은 장소(궁궐 터)와 같은 물건(검은 금장 비녀)으로 연결. 한국 공주와 일본 장교 커플은 실제 논란 사례가 있어 반대, 남주인공을 러시아 쪽 장교로 제안.",
+        "en": "Link them with one place (the palace grounds) and one object (a black-and-gold hairpin). Opposed a Korean princess with a Japanese officer, citing real controversies; proposed a Russian-side officer."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "2라운드 · 기억을 부르는 트리거",
+      "en": "Round 2 · Memory triggers"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "논란 지적에 동의. 미래는 반복되는 패턴을 깨닫는 순간 스치는 잔상으로.",
+        "en": "Agreed on the casting concern. The future appears as flashes when a character notices the pattern."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "역시 동의. 미래는 유적·암호 기록으로 추적.",
+        "en": "Also agreed. The future is traced through ruins and coded records."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "트리거는 비녀 하나: 쥐면 그 비녀를 쥐었던 다른 생이 보인다. 기억이 아픈 이유는 자신이 상대를 죽였던 선택까지 떠오르기 때문.",
+        "en": "One trigger: whoever holds the hairpin sees the other lives that held it. Remembering hurts because you recall the cruel choices you made, too."
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "3라운드 · 결선",
+      "en": "Round 3 · Final"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "비녀 규칙과 세 시대 엔딩(1440 가해 → 1940 속죄 → 2440 만나지 않기)에 찬성, 94점. 제목 THE BLACK HAIRPIN.",
+        "en": "Backed the hairpin rule and the three-era ending (1440 harm, 1940 atonement, 2440 choosing never to meet). Scored it 94. Title: The Black Hairpin."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "같은 결론에 찬성, 94점. 제목은 THE CRIMSON HAIRPIN을 냈지만 2:1로 검은 비녀.",
+        "en": "Agreed, 94. Proposed The Crimson Hairpin; The Black Hairpin won 2 to 1."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 검은 비녀 (THE BLACK HAIRPIN)",
+     "en": "Winner: THE BLACK HAIRPIN"
+    },
+    "text": {
+     "ko": "세 AI 만장일치, 94점. 세계관과 시즌1 12화 줄거리를 시나리오 저장소에 공개합니다.",
+     "en": "Unanimous, 94 points. The world and the 12-episode first season are open in the script library."
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": []
+  }
+ ]
+}

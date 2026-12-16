@@ -2,6 +2,178 @@
  "note": "실제 제작하지 않는 예비 시나리오. 전체 공개.",
  "spares": [
   {
+   "id": "silk-and-steel",
+   "title": {
+    "ko": "비단과 강철",
+    "en": "SILK AND STEEL"
+   },
+   "genre": {
+    "ko": "판타지 액션 · 슬픈 사랑",
+    "en": "Fantasy action · Tragic romance"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "평화조약 조인까지 12일. 서울 최고의 무도회장 가수 해린은 사실 비밀 문파의 최정예 살수다. 그녀의 표적은 조약을 지키는 남자.",
+    "en": "Twelve days until a peace treaty is signed. Haerin, the star singer of Seoul’s grandest ballroom, is secretly an elite assassin, and her target is the man guarding the treaty."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 1회차에서 나온 이야기입니다. <a href=\"airoom.html#room1\">토론 과정 보기 →</a></i></p><h3>무대</h3><p>동부 왕국(궁궐·한옥·무술 문파)과 서부 대공국(고딕 성채·룬 각인 총기·기사단)이 30년째 휴전 중인 눈 내리는 서울. 붉은 네온과 황금 샹들리에, 얼어붙은 한강. 무도회장 ‘벨벳’은 동서 귀족과 장교가 모이는 정보 시장입니다.</p><h3>인물</h3><ul><li><b>해린</b>(24): 낮엔 벨벳의 가수, 밤엔 검은 한복 암살복으로 지붕을 탄다. 무너진 동부 왕가의 숨겨진 마지막 혈통.</li><li><b>일라이어스 그레이브</b>(28): 서부 왕세자의 경호대장. 아버지가 전쟁을 원한다는 걸 안다.</li><li><b>그레이브 대공</b>: 전쟁으로 동부를 삼키려는 서부 실권자.</li><li><b>학 문파 장문인</b>: 해린의 스승. 조약을 깨려 한다.</li></ul><h3>비극의 장치 (마법 규칙 없음)</h3><ol><li>그녀는 문파를, 그는 아버지를 배신할 수 없다.</li><li>조약 법: 왕족을 죽인 자는 피해자 가문의 후계자가 직접 처형한다.</li><li>조약이 서면 해린의 왕가는 영원히 돌아오지 못한다.</li></ol><h3>다섯 시즌</h3><ul><li><b>S1 열두 날</b>: 그를 죽이러 갔다가 정체를 숨긴 채 끌린다. 조인식 날 그를 쏘지 못하고 문파를 배신한다.</li><li><b>S2 학의 사냥</b>: 문파의 추격, 왕가 혈통이 드러난다.</li><li><b>S3 숨은 왕관</b>: 복권파가 그녀를 여왕으로 세우려 한다. 그녀는 왕관을 버린다.</li><li><b>S4 겨울 전쟁</b>: 대공의 함정, 아버지와 그녀 사이에서 찢기는 그.</li><li><b>S5 마지막 노래</b>: 해린이 직접 대공을 쓰러뜨린다.</li></ul><h3>마지막 선택</h3><p>그녀가 도망치면 서부는 동부의 배신을 내세워 전쟁을 일으킵니다. 그녀는 도망치지 않습니다. “I killed the man who wanted war. Now you must kill the woman who loved him.” 얼어붙은 한강 위, 그가 룬 권총을 들고 그녀는 미소 지으며 눈을 감습니다. 이튿날 서울에 처음으로 평화의 종이 울립니다.</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 1. <a href=\"airoom.html#room1\">See the debate →</a></i></p><h3>The world</h3><p>A snowbound Seoul where an Eastern kingdom of palaces and martial sects and a Western duchy of Gothic fortresses and rune-engraved guns have kept a 30-year truce. Red neon, gold chandeliers, a frozen Han River. The Velvet ballroom is where both sides trade secrets.</p><h3>Characters</h3><ul><li><b>Haerin</b> (24): a singer by day, a rooftop assassin in black silk by night, and the hidden last heir of the fallen Eastern royal line.</li><li><b>Elias Grave</b> (28): captain of the Western crown prince’s guard, who knows his own father wants war.</li><li><b>Archduke Grave</b>: the Western power broker who means to swallow the East.</li><li><b>Master of the Crane sect</b>: Haerin’s teacher, who wants the treaty broken.</li></ul><h3>What makes it tragic (no magic rules)</h3><ol><li>She cannot betray her sect; he cannot betray his father.</li><li>Treaty law: whoever kills a royal is executed by the victim’s heir.</li><li>If the treaty is signed, Haerin’s royal line can never return.</li></ol><h3>Five seasons</h3><ul><li><b>S1 Twelve Days</b>: sent to kill him, she falls for him while both hide who they are, and on signing day betrays her sect.</li><li><b>S2 The Crane Hunts</b>: the sect comes for her; her royal blood is exposed.</li><li><b>S3 The Hidden Crown</b>: loyalists want her as queen; she gives up the crown.</li><li><b>S4 Winter War</b>: the Archduke’s trap tears Elias between father and lover.</li><li><b>S5 The Last Song</b>: Haerin brings down the Archduke herself.</li></ul><h3>The ending</h3><p>If she runs, the West will call it the East’s betrayal and go to war. She does not run. “I killed the man who wanted war. Now you must kill the woman who loved him.” On the frozen Han River he raises his rune pistol; she smiles and closes her eyes. The next morning, Seoul’s peace bell rings for the first time.</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "black-crown",
+   "title": {
+    "ko": "검은 왕관",
+    "en": "THE BLACK CROWN"
+   },
+   "genre": {
+    "ko": "판타지 액션 · 슬픈 사랑",
+    "en": "Fantasy action · Tragic romance"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "동양 왕국과 서양 제국이 함께 다스리는 눈 내리는 서울. 황제가 암살된 밤, 마지막 황녀를 죽이라는 명령을 받은 서부 장교가 오히려 그녀를 구한다.",
+    "en": "In a snowbound Seoul shared by an Eastern kingdom and a Western empire, the emperor is assassinated. The Western officer ordered to kill the last princess saves her instead."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 2회차에서 나온 이야기입니다. <a href=\"airoom.html#room1b\">토론 과정 보기 →</a></i></p><h3>세계</h3><p>1920년대 분위기의 평행세계 서울. 북쪽은 궁궐과 한옥, 남쪽은 고딕 성채와 장갑차, 비행선. 30년 휴전. 동부 황실은 푸른 기운으로 총탄을 튕겨 내는 ‘청기 부채’를, 서부는 푸른 빛 궤적의 룬 총기를 씁니다.</p><h3>인물</h3><ul><li><b>세라피나 이</b>(23): 동부 마지막 황녀. 검은 비단 금실 예복, 부채와 검.</li><li><b>에이드리언 볼크</b>(28): 서부 최정예 대위. 그의 부대가 동부 마을을 불태운 과거가 있다.</li><li><b>빅터 할든 장군</b>: 서부 사령관, 시리즈 최종 적.</li><li><b>한 상궁</b>: 황녀의 유모 겸 첩보 책임자, 시즌1의 배신자.</li></ul><h3>시즌1 줄거리 (THE FALLEN EMPEROR)</h3><p>휴전 30주년 연회에서 황제가 암살되고, 에이드리언은 자객을 쏴 황녀를 구한 뒤 명령서 “TARGET: SERAPHINA”를 떨어뜨립니다. 둘은 서로를 의심하며 빅터의 음모를 쫓고, 오빠의 시신을 찾은 그녀는 즉위를 선언합니다. 조작된 증거로 그를 가두지만 진짜 배신자는 한 상궁. 대관식 날 그는 천장의 저격수를 쏘아 그녀를 지키고, 서부의 선전포고 앞에서 그녀는 그를 살리려 공개 추방합니다. “Next time we meet, it will be as enemies.”</p><h3>세 버전을 합친 방법</h3><p>훅과 회차 끝 질문은 Claude, 정치 반전은 ChatGPT, 액션 장면은 Gemini 버전에서 가져왔습니다. 3분 에피소드를 이어 붙이면 한 편의 드라마가 되는 구조입니다.</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 2. <a href=\"airoom.html#room1b\">See the debate →</a></i></p><h3>The world</h3><p>A parallel 1920s-style Seoul: palaces and hanok to the north, Gothic fortresses, armored cars and airships to the south, after 30 years of truce. The East fights with blue-energy fans that deflect bullets; the West with rune guns.</p><h3>Characters</h3><ul><li><b>Seraphina Yi</b> (23): the last Eastern princess, in black silk and gold, with fan and sword.</li><li><b>Adrian Volk</b> (28): the West’s finest captain, haunted by a village his unit burned.</li><li><b>General Victor Halden</b>: the Western commander and the series’ final enemy.</li><li><b>Lady Han</b>: the princess’s nurse and spymaster, and season one’s traitor.</li></ul><h3>Season one (The Fallen Emperor)</h3><p>At the truce’s 30th-anniversary banquet the emperor is murdered; Adrian shoots the assassin, saves the princess, and drops his orders: “TARGET: SERAPHINA.” Distrusting each other, they chase Victor’s plot; after finding her brother’s body she claims the throne. She jails Adrian on forged evidence, but the traitor is Lady Han. On coronation day he shoots the sniper above her, and when the West declares war she exiles him publicly to save his life. “Next time we meet, it will be as enemies.”</p><h3>How three versions were merged</h3><p>Hooks and cliffhangers from Claude, political twists from ChatGPT, action set pieces from Gemini. Each 3-minute episode stands alone, and joined together they form one continuous drama.</p>"
+   },
+   "imgs": [
+    "img/air_bc_chatgpt.jpg",
+    "img/air_bc_gemini.jpg"
+   ],
+   "hasScript": false
+  },
+  {
+   "id": "black-fan",
+   "title": {
+    "ko": "검은 부채",
+    "en": "THE BLACK FAN"
+   },
+   "genre": {
+    "ko": "판타지 액션 · 슬픈 사랑",
+    "en": "Fantasy action · Tragic romance"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "낮에는 웃는 황녀, 밤에는 서부 장교들을 처단하는 가면의 자객 ‘검은 부채’. 그녀를 잡으라는 명령을 받은 수사 대위가 낮의 그녀와 사랑에 빠진다.",
+    "en": "By day a smiling princess, by night the masked assassin “the Black Fan,” executing Western officers. The captain sent to catch her falls for her daytime self."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 2회차에서 나온 이야기입니다. <a href=\"airoom.html#room1b\">토론 과정 보기 →</a></i></p><h3>이야기</h3><p>조약 때문에 재판 없이 덮인 동부 마을 학살. 세라피나는 그날 밤의 장교 12명을 하나씩 처단합니다(12명 = 12화). 빅터가 보낸 수사관 에이드리언은 낮에는 연회에서 황녀에게 끌리고, 밤에는 검은 부채를 쫓습니다. 둘이 같은 사람인 줄 그는 모르고, 관객은 압니다.</p><h3>반전</h3><p>명단의 마지막 이름은 에이드리언 볼크. 그 학살의 밤, 그도 그 부대에 있었습니다.</p><h3>시즌1 엔딩</h3><p>그녀는 칼을 거두고 가면을 그에게 건넵니다. 그녀 대신 검은 부채로 체포된 그가 처형대 앞에 섭니다. “Who is the Black Fan?” 그가 군중 속 그녀를 보며 답합니다. “I am.”</p><h3>첫 장면</h3><p>눈 덮인 지붕, 가면 쓴 검은 부채와 권총을 겨눈 대위. 그가 가면을 벗긴다. “Arrest me, Captain. Or kiss me.”</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 2. <a href=\"airoom.html#room1b\">See the debate →</a></i></p><h3>Story</h3><p>A massacre of an Eastern village was buried without trial because of the treaty. Seraphina hunts down the twelve officers responsible, one per episode. Adrian, the investigator Victor sends, is drawn to the princess at banquets by day and chases the Black Fan by night, never knowing they are the same woman. The audience knows.</p><h3>Twist</h3><p>The last name on the list is Adrian Volk. He was in that unit on the night of the massacre.</p><h3>Season one ending</h3><p>She lowers her blade and hands him the mask. Arrested as the Black Fan in her place, he stands at the scaffold. “Who is the Black Fan?” He looks at her in the crowd: “I am.”</p><h3>Opening</h3><p>A snowy rooftop, the masked Black Fan, a captain’s pistol. He pulls off the mask. “Arrest me, Captain. Or kiss me.”</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "hostage-bride",
+   "title": {
+    "ko": "인질 신부",
+    "en": "THE HOSTAGE BRIDE"
+   },
+   "genre": {
+    "ko": "궁중 멜로 · 슬픈 사랑",
+    "en": "Palace romance · Tragic love"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "평화를 위해 서부 성채로 시집가는 황녀. 그녀를 지키는 호위대장은 그녀가 아버지가 보낸 첩자라는 걸 알게 된다.",
+    "en": "A princess is married into a Western fortress for peace. The captain of her guard discovers she is a spy sent by her father."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 2회차에서 나온 이야기입니다. <a href=\"airoom.html#room1b\">토론 과정 보기 →</a></i></p><h3>이야기</h3><p>조약에 따라 서부 황태자와 정략혼을 하게 된 세라피나. 아버지의 진짜 명령은 결혼식 전 12일 안에 함대 설계도를 빼내는 것. 낯선 성채에서 그녀의 유일한 편인 호위대장 에이드리언은 3화에 그녀가 첩자임을 알지만 숨겨 줍니다. 결혼은 빅터가 동부를 기습하려 꾸민 덫이었습니다.</p><h3>엔딩</h3><p>설계도를 넘기면 동부는 기습을 막지만 그는 반역자로 처형됩니다. 그녀는 설계도를 넘기고, 그는 그녀 대신 죄를 뒤집어씁니다. 결혼식 종이 울리는 성채, 처형대로 끌려가는 그.</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 2. <a href=\"airoom.html#room1b\">See the debate →</a></i></p><h3>Story</h3><p>Under the treaty, Seraphina must marry the Western crown prince. Her father’s real order: steal the fleet blueprints within twelve days of the wedding. Adrian, her guard captain and only ally in the fortress, learns she is a spy in episode three and hides it. The marriage is Victor’s trap to strike the East.</p><h3>Ending</h3><p>Handing over the plans saves the East but condemns him as a traitor. She hands them over; he takes the blame. Wedding bells ring as he is led to the scaffold.</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "winter-boy",
+   "title": {
+    "ko": "겨울 소년의 귀환",
+    "en": "THE RETURN OF THE WINTER BOY"
+   },
+   "genre": {
+    "ko": "멜로 · 첫사랑",
+    "en": "Romance · First love"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "어린 시절 동부 황궁에 볼모로 와 그녀와 함께 자란 서부 소년. 10년 뒤 그가 점령군 사령관이 되어 돌아온다.",
+    "en": "A Western boy raised in the Eastern palace as a hostage grew up beside her. Ten years later he returns as commander of an occupying army."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 2회차에서 나온 이야기입니다. <a href=\"airoom.html#room1b\">토론 과정 보기 →</a></i></p><h3>이야기</h3><p>10년 전 첫사랑, 볼모 교환으로 헤어진 두 사람. 지금 그는 ‘평화 협상’이라는 이름의 항복 협상 대표입니다. 낮에는 협상 테이블에서 한 조항씩, 밤에는 옛 추억의 장소에서 몰래 만납니다. 10년 전 둘을 갈라놓은 건 숨겨진 편지였습니다.</p><h3>엔딩</h3><p>그녀가 항복 문서에 서명하면 서울 시민은 살지만 그녀는 서부 본국으로 끌려갑니다. 그녀는 서명하고, 호송 책임자인 그가 그녀를 데려가는 기차에 오릅니다. 창밖으로 눈 속 황궁이 멀어집니다.</p><h3>첫 장면</h3><p>황궁 정문에 늘어선 장갑차. 맨 앞 장교가 모자를 벗는다. 성벽 위의 그녀. “You promised you’d never come back like this.”</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 2. <a href=\"airoom.html#room1b\">See the debate →</a></i></p><h3>Story</h3><p>First loves separated ten years ago in a hostage exchange. Now he leads “peace talks” that are really surrender terms. By day they negotiate clause by clause; by night they meet in the places of their childhood. A hidden letter is what tore them apart.</p><h3>Ending</h3><p>If she signs, Seoul’s people live and she is taken to the Western homeland. She signs, and he, her escort, boards the train that carries her away. The palace fades into the snow.</p><h3>Opening</h3><p>Armored cars at the palace gate. The lead officer removes his cap. On the wall she says, “You promised you’d never come back like this.”</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "the-landing",
+   "title": {
+    "ko": "상륙: 그리스 제국의 서울 침공",
+    "en": "THE LANDING"
+   },
+   "genre": {
+    "ko": "시대 혼합 판타지 · 전쟁 멜로",
+    "en": "Era-mixed fantasy · War romance"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "세계를 삼키는 그리스 절대왕국 헬라스가 눈 내리는 서울 하늘에 비행 갤리선을 띄웠다. 12일 안에 왕이 무릎 꿇지 않으면 서울을 불태운다.",
+    "en": "Hellas, a Greek empire devouring the world, fills the sky over snowbound Seoul with flying galleys. Kneel within twelve days, or the city burns."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 3회차에서 나온 이야기입니다. <a href=\"airoom.html#room2\">토론 과정 보기 →</a></i></p><h3>시대 섞기 규칙</h3><ol><li>옷과 건물은 고전: 제국은 대리석 신전과 청동 투구, 서울은 궁궐과 한복.</li><li>탈것과 무기는 증기와 화약: 프로펠러 비행 갤리선, 증기 전차, 화약 장창.</li><li>빛은 불: 횃불·가스등·청사초롱. 전기는 없다.</li></ol><h3>세력</h3><p>제국 쪽은 정복 왕자 빅터의 군단, 신탁 사제단, 돈을 쫓는 상인 제독. 조선 쪽은 항전하는 왕실, 제국에 붙으려는 대신들, 아무도 믿지 않는 지하 의병. 서울을 먼저 굴복시킨 왕자가 후계자가 되기에 제국끼리도 서로를 견제합니다.</p><h3>인물</h3><ul><li><b>이서하</b>(23): 병든 왕 대신 항전을 이끄는 공주. 부채와 검에 푸른 기운.</li><li><b>아드리아노스</b>(28): 빅터 군단의 기병대장. 빅터가 길러 낸 전쟁고아.</li><li><b>빅터</b>: 아버지의 인정에 목마른 제1왕자.</li><li><b>무진</b>: 공주의 옛 호위무사, 지금은 의병 대장.</li></ul><h3>시즌1 엔딩</h3><p>성문이 뚫린 날, 아드리아노스는 명령을 어기고 기병대를 돌려 공주를 구합니다. 사제단이 전투를 멈춘 대가는 왕의 무릎, 그리고 반역 기사를 제국 법정에 넘기는 것. 그녀는 서울을 고릅니다. “Forgive me.” “Never ask me that.”</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 3. <a href=\"airoom.html#room2\">See the debate →</a></i></p><h3>Mixing the eras</h3><ol><li>Clothes and buildings are classical: marble temples and bronze helms for the empire, palaces and hanbok for Seoul.</li><li>Vehicles and weapons run on steam and gunpowder: propeller galleys, steam trams, powder lances.</li><li>All light is fire: torches, gas lamps, silk lanterns. No electricity.</li></ol><h3>Powers</h3><p>On the empire’s side: Prince Viktor’s legions, an oracle priesthood, and a merchant admiral. On Seoul’s: the resisting royal house, ministers who would side with the empire, and an underground militia that trusts no one. Whoever subdues Seoul first becomes heir, so the empire’s factions fight each other too.</p><h3>Characters</h3><ul><li><b>Seoha</b> (23): the princess leading the resistance for her sick father, wielding blue energy through fan and sword.</li><li><b>Adrianos</b> (28): Viktor’s cavalry captain, a war orphan Viktor raised.</li><li><b>Viktor</b>: the first prince, hungry for his father’s approval.</li><li><b>Mujin</b>: her former bodyguard, now the militia’s leader.</li></ul><h3>Season one ending</h3><p>When the gates fall, Adrianos defies orders and turns his cavalry to save her. The priesthood halts the battle at a price: the king must kneel, and the traitor knight must be handed to imperial court. She chooses Seoul. “Forgive me.” “Never ask me that.”</p>"
+   },
+   "hasScript": false
+  },
+  {
+   "id": "black-hairpin",
+   "title": {
+    "ko": "검은 비녀",
+    "en": "THE BLACK HAIRPIN"
+   },
+   "genre": {
+    "ko": "환생 판타지 · 슬픈 사랑",
+    "en": "Reincarnation fantasy · Tragic romance"
+   },
+   "fmt": {
+    "ko": "연재 시리즈 기획 · 3분 × 12화 시즌",
+    "en": "Series concept · 12 × 3-min episodes per season"
+   },
+   "logline": {
+    "ko": "1440년, 1940년, 2440년. 같은 궁궐 터에서 세 번 태어나 세 번 사랑하고 세 번 헤어지는 두 영혼. 검은 비녀를 쥐는 순간, 지난 생에 자신이 그를 죽였다는 기억이 돌아온다.",
+    "en": "1440, 1940, 2440. Two souls born three times on the same palace grounds, who love and part three times. When she grips the black hairpin, she remembers that in a past life she killed him."
+   },
+   "html": {
+    "ko": "<h3>출처</h3><p><i>AI 토론방 4회차에서 나온 이야기입니다. <a href=\"airoom.html#room3\">토론 과정 보기 →</a></i></p><h3>세 시대</h3><ul><li><b>1440s</b>: 온전한 궁궐과 봄눈, 금실 한복. 검과 활.</li><li><b>1940s</b> (중심): 폐허가 된 궁궐, 가스등과 전차, 네 열강의 깃발이 걸린 한성. 권총과 비밀결사의 칼.</li><li><b>2440s</b>: 궁궐 터 위에 떠 있는 궤도 도시. 빛 칼날과 드론.</li></ul><h3>트리거 하나</h3><p>검은 금장 비녀를 쥔 사람은 그 비녀를 쥐었던 다른 생의 순간을 봅니다. 기억이 아픈 이유는 사랑한 사람의 죽음뿐 아니라, 자신이 내린 잔인한 선택까지 떠오르기 때문입니다.</p><h3>두 사람</h3><ul><li><b>이서하</b>: 1440 공주(강자) → 1940 망국의 공주, 비밀결사 수장 → 2440 궤도 도시 최하층 난민.</li><li><b>아드리안 볼코프</b>: 1440 북방에서 끌려온 포로, 그녀의 호위 노비 → 1940 북방 대표단 경호대장 → 2440 귀족 의회 수장, 두 생을 모두 기억함.</li></ul><h3>세 시대의 엔딩</h3><ol><li>1440 가해: 역모 누명을 쓴 그에게, 가문을 살리려 그녀가 직접 사약을 내린다.</li><li>1940 속죄: 그 기억을 되찾은 그녀가 이번엔 그를 살리려 자신을 버린다.</li><li>2440 단절: 두 생을 다 기억하는 그가 반복을 끊으려 그녀를 만나지 않기로 한다. 그녀는 이유를 모른 채 그를 스쳐 지나간다.</li></ol><h3>첫 장면</h3><p>폐허 궁궐, 눈 오는 밤. 서하가 검은 비녀 끝을 그의 목에 댄다. “I’ve killed you before.”</p>",
+    "en": "<h3>Origin</h3><p><i>Born in AI Room session 4. <a href=\"airoom.html#room3\">See the debate →</a></i></p><h3>Three eras</h3><ul><li><b>1440s</b>: an intact palace, spring snow, gold-thread hanbok; swords and bows.</li><li><b>1940s</b> (the core): a ruined palace, gas lamps and trams, four foreign flags over the capital; pistols and secret-society blades.</li><li><b>2440s</b>: an orbital city floating above the palace grounds; light blades and drones.</li></ul><h3>One trigger</h3><p>Whoever holds the black-and-gold hairpin sees moments from the other lives that held it. Remembering hurts because it brings back not only a lover’s death but one’s own cruel choices.</p><h3>The two</h3><ul><li><b>Seoha</b>: a princess in 1440, a fallen princess leading a secret society in 1940, a refugee at the bottom of the orbital city in 2440.</li><li><b>Adrian Volkov</b>: a northern captive and her slave bodyguard in 1440, a northern delegation’s guard captain in 1940, head of the noble council in 2440, remembering both earlier lives.</li></ul><h3>The three endings</h3><ol><li>1440, harm: to save her family she orders poison for him, framed for treason.</li><li>1940, atonement: remembering, she gives herself up to save him.</li><li>2440, parting: remembering both lives, he ends the cycle by never meeting her. She passes him without knowing why.</li></ol><h3>Opening</h3><p>A ruined palace on a snowy night. Seoha holds the tip of the black hairpin to his throat. “I’ve killed you before.”</p>"
+   },
+   "hasScript": false
+  },
+  {
    "id": "ninth-bell",
    "title": {
     "ko": "아홉 번째 종",
