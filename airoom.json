@@ -771,6 +771,77 @@
    "imgs": [
     "img/spare_black-hairpin_1.jpg"
    ]
+  },
+  {
+   "id": "room8",
+   "no": 9,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "이야기에서 컷으로: 프롤로그와 1·2화 컷별 대본",
+    "en": "From story to shots: the prologue and episodes 1–2 shot by shot"
+   },
+   "brief": {
+    "ko": "제작자: 2화까지 영상으로 만들 준비. 1·2화 이야기에 집중하고, 영화 시작 전에 인물과 배경을 1분으로 소개하는 프롤로그를 따로 둡니다.",
+    "en": "The director: get the first two episodes ready to film. Focus on episodes 1 and 2, and add a one-minute prologue that introduces the world and the people before the film begins."
+   },
+   "ais": [
+    "Director",
+    "Claude"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "컷 설계",
+      "en": "Shot design"
+     },
+     "items": [
+      {
+       "who": "Director",
+       "t": {
+        "ko": "“영화 시작 전에 인물·배경 소개를 넣어.”",
+        "en": "“Introduce the characters and the world before the film starts.”"
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "설명은 1분 프롤로그에만 모으고, 1화 본편은 설명 없이 사건부터. 프롤로그는 움직이는 영상 대신 스틸을 천천히 밀고 당기며 늙은 여인의 내레이션으로(나중에 유모 한씨의 목소리였음이 드러남).",
+        "en": "All the explaining goes into the one-minute prologue; episode 1 opens straight on the event. The prologue is stills with slow push-ins and an old woman’s narration, later revealed to be the nurse, Lady Han."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "1화의 첫 컷과 클라이맥스 컷을 같은 구도로: 첫 3초가 예고가 아니라 ‘같은 밤’이었다는 쾌감. 인물마다 두 시대의 복선을 대사 한 줄씩만 심었습니다.",
+        "en": "Episode 1’s first shot and its climax share one frame, so the opening three seconds turn out to be the same night, not a flash-forward. Each character’s other life is hinted at in a single line."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "모든 컷에 인물 고정 문장(얼굴·흉터·옷), 180도 규칙(서하는 왼쪽에서 오른쪽, 아드리안은 반대), 금지 목록(렌즈 보기·손 클로즈업·슬로모션)을 붙였습니다.",
+        "en": "Every shot carries fixed character lines (face, scar, costume), the 180-degree rule (Seoha looks left to right, Adrian the other way) and a ban list (no looking into the lens, no hand close-ups, no slow motion)."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 프롤로그 + 1·2화 컷별 대본 v1",
+     "en": "Result: prologue + episodes 1–2 shot list v1"
+    },
+    "text": {
+     "ko": "프롤로그 첫 내레이션 “Every crown needs a key. Ours was a hairpin.” 1화 첫 대사 “I’ve killed you before.”",
+     "en": "The prologue opens: “Every crown needs a key. Ours was a hairpin.” Episode 1 opens: “I’ve killed you before.”"
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": [
+    "img/air_bh_prologue_1.jpg",
+    "img/air_bh_prologue_3.jpg",
+    "img/air_bh_ep01_1.jpg"
+   ]
   }
  ]
 }
