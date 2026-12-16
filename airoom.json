@@ -293,7 +293,9 @@
     },
     "link": "scripts.html#the-landing"
    },
-   "imgs": []
+   "imgs": [
+    "img/spare_the-landing_1.jpg"
+   ]
   },
   {
    "id": "room3",
@@ -650,6 +652,124 @@
    "imgs": [
     "img/spare_black-hairpin_1.jpg",
     "img/spare_black-hairpin_2.jpg"
+   ]
+  },
+  {
+   "id": "room6",
+   "no": 7,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "고쳐 쓰기: 모든 인물이 두 시대를 산다",
+    "en": "Rewrite: every character lives in both eras"
+   },
+   "brief": {
+    "ko": "제작자: “1440년 인물과 1940년 인물은 다 같이 사연이 있고 다 같이 존재해야 해. 같을 수도 있고 운명이 바뀌었을 수도 있고, 그 사이에 슬픔이 생기니까 더 깊게.” 주연 둘만 환생하던 대본을 여덟 인물 모두가 두 시대에 사는 이야기로 고쳤습니다.",
+    "en": "The director: “The 1440 and 1940 characters should all have a story and all exist in both eras. Some fates repeat, some flip, and the sorrow grows in between, so it runs deeper.” The script went from two reincarnated leads to eight characters who all live twice."
+   },
+   "ais": [
+    "Director",
+    "Claude"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "바뀐 것",
+      "en": "What changed"
+     },
+     "items": [
+      {
+       "who": "Director",
+       "t": {
+        "ko": "“모두 같이 존재해야 해. 운명이 같을 수도, 바뀌었을 수도.”",
+        "en": "“They must all exist together. Their fates may repeat, or may flip.”"
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "1440년의 한 사건 ‘봄눈의 변’이 모두의 죄와 상처를 만들고, 1940년에 같은 모양이나 뒤집힌 모양으로 돌아오게 했습니다. 비녀는 쥔 사람의 기억을 열기 때문에, 회상마다 다른 인물의 죄가 하나씩 드러납니다.",
+        "en": "One 1440 event, the Spring Snow Treason, creates everyone’s guilt and wounds, and in 1940 each returns in the same shape or turned upside down. Because the hairpin opens the memory of whoever holds it, each flashback reveals a different character’s sin."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "예: 정혼자 렌은 1440년에 질투로 두 사람을 밀고했고, 1940년 마지막 화의 총이 그 밀고의 반복이 됩니다. 몸종 준은 두 생 모두 여동생 때문에 주인을 팝니다. 왕비였던 어머니는 하인으로 다시 태어나 이번엔 딸을 지키고 죽습니다.",
+        "en": "For example: in 1440 her betrothed Ren betrayed the lovers out of jealousy, and his gunshot in the last episode of 1940 repeats that betrayal. Her servant Jun sells out his mistress in both lives for his sister’s sake. Her mother, once queen, is reborn as a servant and this time dies protecting her daughter."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 시즌1 대본 v2, 여덟 인물의 두 생",
+     "en": "Result: season one script v2, eight characters and two lives"
+    },
+    "text": {
+     "ko": "인물표(같은 운명 / 뒤집힌 운명)와 1440 ‘봄눈의 변’ 연표를 세우고, 12화 대본을 다시 썼습니다.",
+     "en": "A cast table (fates repeated or flipped) and a timeline of the 1440 Spring Snow Treason, with all twelve episodes rewritten."
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": [
+    "img/spare_black-hairpin_2.jpg",
+    "img/spare_black-hairpin_1.jpg"
+   ]
+  },
+  {
+   "id": "room7",
+   "no": 8,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "늘리기: 시즌1을 스물두 화로",
+    "en": "Expanding season one to twenty-two episodes"
+   },
+   "brief": {
+    "ko": "제작자 결정: 시즌1 총 길이를 60분 이상으로. 3분 × 22화(연재 66분, 합본 약 61분)로 늘렸습니다.",
+    "en": "The director’s call: season one should run over an hour. It became twenty-two 3-minute episodes (66 minutes as a series, about 61 as one cut)."
+   },
+   "ais": [
+    "Director",
+    "Claude"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "늘린 방식",
+      "en": "How it grew"
+     },
+     "items": [
+      {
+       "who": "Director",
+       "t": {
+        "ko": "“시즌1은 60분 이상.”",
+        "en": "“Season one runs over sixty minutes.”"
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "하루(DAY) = 두 화. 홀수 화는 사건, 짝수 화는 한 인물의 두 시대 사연을 깊게(경호대장, 유모, 정혼자, 여동생, 부관, 어머니…). 엔딩은 그대로 서명장의 총.",
+        "en": "One day = two episodes. Odd episodes carry the plot; even ones go deep into one character’s two lives (the captain, the nurse, the fiancé, the sister, the aide, the mother…). The ending stays: the gunshot at the signing."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 시즌1 대본 v3, 22화",
+     "en": "Result: season one script v3, 22 episodes"
+    },
+    "text": {
+     "ko": "1 THE FIRST TRIGGER · 3 THE KEY · 9 THE OPERA · 14 THE FIRST KISS · 15 THE BOWL · 17 THE BETRAYER · 21 DON’T KILL ME FOR A CROWN · 22 THE SIGNING 등.",
+     "en": "Including 1 THE FIRST TRIGGER, 3 THE KEY, 9 THE OPERA, 14 THE FIRST KISS, 15 THE BOWL, 17 THE BETRAYER, 21 DON’T KILL ME FOR A CROWN and 22 THE SIGNING."
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": [
+    "img/spare_black-hairpin_1.jpg"
    ]
   }
  ]
