@@ -110,7 +110,9 @@
     },
     "link": "scripts.html#silk-and-steel"
    },
-   "imgs": []
+   "imgs": [
+    "img/spare_silk-and-steel_1.jpg"
+   ]
   },
   {
    "id": "room1b",
@@ -403,7 +405,9 @@
     },
     "link": "scripts.html#black-hairpin"
    },
-   "imgs": []
+   "imgs": [
+    "img/spare_black-hairpin_1.jpg"
+   ]
   },
   {
    "id": "room4",
@@ -532,7 +536,9 @@
     },
     "link": "scripts.html#black-hairpin"
    },
-   "imgs": []
+   "imgs": [
+    "img/spare_black-hairpin_1.jpg"
+   ]
   }
  ]
 }
