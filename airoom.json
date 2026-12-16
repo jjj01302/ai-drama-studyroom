@@ -843,6 +843,61 @@
     "img/air_bh_prologue_3.jpg",
     "img/air_bh_ep01_1.jpg"
    ]
+  },
+  {
+   "id": "room9",
+   "no": 10,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "인물 고정: 아홉 각도 스틸",
+    "en": "Locking the cast: nine-angle stills"
+   },
+   "brief": {
+    "ko": "영상으로 만들기 전에 인물 얼굴을 고정합니다. 컷마다 얼굴이 바뀌지 않도록, 인물마다 같은 얼굴을 아홉 각도(정면·45도·옆얼굴·위·아래·전신)로 만들어 기준으로 씁니다. 모두 힉스필드 무제한(크레딧 0).",
+    "en": "Before filming, the faces get locked. So a face doesn’t drift from shot to shot, each character is generated from nine angles (front, 45°, profile, above, below, full body) as a reference. All on Higgsfield unlimited, zero credits."
+   },
+   "ais": [
+    "Claude"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "만든 것",
+      "en": "What was made"
+     },
+     "items": [
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "서하(v2)·아드리안(v2)·한씨: 아홉 각도 모두 완성. 렌·수아: 정면 클로즈업 완성, 나머지 각도는 만드는 중.",
+        "en": "Seoha (v2), Adrian (v2) and Lady Han: all nine angles done. Ren and Sua: front close-ups done, other angles in progress."
+       }
+      },
+      {
+       "who": "Claude",
+       "t": {
+        "ko": "흉터 위치(서하 왼쪽 눈썹 끝, 아드리안 오른쪽 턱 아래)와 의상을 프롬프트에 고정 문장으로 넣어 각도가 바뀌어도 같은 사람으로 보이게 했습니다.",
+        "en": "Scar positions (Seoha’s left eyebrow tip, Adrian’s right jaw) and costumes are fixed sentences in every prompt, so the person stays the same from every angle."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 인물 기준 스틸",
+     "en": "Result: cast reference stills"
+    },
+    "text": {
+     "ko": "왼쪽부터 서하, 아드리안, 렌, 한씨, 수아. 아래는 서하·아드리안·한씨의 아홉 각도.",
+     "en": "From left: Seoha, Adrian, Ren, Lady Han, Sua. Below, nine angles each of Seoha, Adrian and Lady Han."
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": [
+    "img/air_bh_cast_faces.jpg",
+    "img/air_bh_cast_9angle.jpg"
+   ]
   }
  ]
 }
