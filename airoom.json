@@ -404,6 +404,135 @@
     "link": "scripts.html#black-hairpin"
    },
    "imgs": []
+  },
+  {
+   "id": "room4",
+   "no": 5,
+   "date": "2026-12-16",
+   "title": {
+    "ko": "반대 심문: AI 셋을 더 불러 일부러 공격하다",
+    "en": "Cross-examination: three more AIs brought in to attack"
+   },
+   "brief": {
+    "ko": "제작자: “토론이 너무 쉽게 간다. AI를 더 추가해 봐.” 세 AI가 합의한 「검은 비녀」를 Grok, Meta AI, Perplexity가 일부러 강하게 공격하고, 기존 셋이 반박·수정한 뒤 여섯이 최종 투표.",
+    "en": "The director: “The debate is going too easily. Add more AIs.” Grok, Meta AI and Perplexity were asked to attack the agreed Black Hairpin as hard as they could; the original three answered and revised, then all six voted."
+   },
+   "ais": [
+    "Claude",
+    "Gemini",
+    "ChatGPT",
+    "Grok",
+    "Meta",
+    "Perplexity"
+   ],
+   "rounds": [
+    {
+     "name": {
+      "ko": "반대 심문 · 새 AI 셋",
+      "en": "Cross-examination · three new AIs"
+     },
+     "items": [
+      {
+       "who": "Perplexity",
+       "t": {
+        "ko": "70점. “3분에 세 시대와 다섯 세력은 과밀하다. 비녀는 기억 장치로만 남아 있다. 지금은 멋진 예고편이지 5시즌 드라마는 아니다.”",
+        "en": "70/100. “Three eras and five powers in three minutes is too crowded. The hairpin is only a memory device. Right now it’s a great trailer, not a five-season drama.”"
+       }
+      },
+      {
+       "who": "Grok",
+       "t": {
+        "ko": "59점. “가해, 속죄, 회피가 너무 직선적이고, 비녀가 기억을 강제해 선택이 공허해진다. 그녀가 어떤 가치를 위해 그를 희생시켰는지 도덕적 무게가 빠졌다.”",
+        "en": "59/100. “Harm, atonement, avoidance is too linear, and a hairpin that forces memory hollows out choice. What value did she sacrifice him for? The moral weight is missing.”"
+       }
+      },
+      {
+       "who": "Meta",
+       "t": {
+        "ko": "58점. “비녀가 만능 치트키다. 과거와 미래가 다 보이는데 왜 회의를 못 막나. 보이는 기억이 진실인지 의심하는 장치가 없다. 여주인공의 선택지가 죽이거나, 죽거나, 버려지는 것뿐이다.”",
+        "en": "58/100. “The hairpin is a cheat code: if she sees past and future, why can’t she stop the conference? Nothing makes her doubt what she sees. Her only options are to kill, die or be left.”"
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "반박 · 기존 셋",
+      "en": "Rebuttal · the original three"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "과밀과 비녀의 한계는 인정, 시즌 완전 분리는 반대. 비녀를 왕실 옥새의 열쇠(권력의 증표)로 바꾸고, 시대를 넘어 손에서 손으로 옮겨 가는 경로를 설계.",
+        "en": "Accepted the crowding and the hairpin problem, but rejected splitting the eras completely. Made the hairpin the key to the royal seal, a token of power, and traced how it passes from hand to hand across the centuries."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "설명 피로와 제작 부담은 인정. “제국주의 문제는 이름이 아니라 인물의 선택과 입체성으로 푼다.” 시즌1의 질문: 그녀는 전생에 자신이 죽인 남자를 이번 생에서는 구할 수 있을까?",
+        "en": "Accepted the exposition and production load. “Imperialism is solved by characters’ choices and depth, not by names.” Season one’s question: can she save, in this life, the man she killed in the last?"
+       }
+      }
+     ]
+    },
+    {
+     "name": {
+      "ko": "여섯 AI 최종 투표",
+      "en": "Final vote of six AIs"
+     },
+     "items": [
+      {
+       "who": "Gemini",
+       "t": {
+        "ko": "수정안 찬성, 91점.",
+        "en": "For the revision, 91."
+       }
+      },
+      {
+       "who": "ChatGPT",
+       "t": {
+        "ko": "수정안 찬성, 91점. “비녀의 기능을 정치·기억·서사로 나눠 만능 물건이 되지 않게.”",
+        "en": "For, 91. “Split the hairpin’s roles into politics, memory and story so it isn’t a do-anything object.”"
+       }
+      },
+      {
+       "who": "Grok",
+       "t": {
+        "ko": "수정안 찬성, 72점(처음 59점).",
+        "en": "For, 72 (up from 59)."
+       }
+      },
+      {
+       "who": "Meta",
+       "t": {
+        "ko": "수정안 찬성, 72점(처음 58점). “2440 이별은 둘이 합의한 것이어야 한다.”",
+        "en": "For, 72 (up from 58). “The 2440 parting should be one they agree on together.”"
+       }
+      },
+      {
+       "who": "Perplexity",
+       "t": {
+        "ko": "다른 안에 투표, 74점. 단 수정안의 비녀 장치는 지지.",
+        "en": "Voted for a different option, 74, while backing the revision’s hairpin design."
+       }
+      }
+     ]
+    }
+   ],
+   "result": {
+    "title": {
+     "ko": "결과: 검은 비녀 수정판, 5 대 1로 확정",
+     "en": "Result: the revised Black Hairpin, 5 to 1"
+    },
+    "text": {
+     "ko": "새 AI들의 점수가 58~70점에서 72~74점으로 올랐습니다. 비녀는 나라를 나누는 조약에 서명할 수 있는 단 하나의 증표가 되었고, 기억은 조각만 보여 오해를 낳습니다. 1440년의 진실은 “그가 스스로 사약을 청했다”로 바뀌었습니다.",
+     "en": "The new AIs’ scores rose from 58–70 to 72–74. The hairpin became the one token that can seal the treaty dividing the kingdom, and memories now come only in fragments that breed misunderstanding. The truth of 1440 changed: he asked for the poison himself."
+    },
+    "link": "scripts.html#black-hairpin"
+   },
+   "imgs": []
   }
  ]
 }
