@@ -156,9 +156,9 @@
   <p class="lead">AI 창 세 개를 오가며 같은 말을 복붙하지 마세요. <strong>한 방에 모아두고 <span class="mention">@all</span> 한 줄로 시키면</strong> 각자 맡은 일을 해옵니다. 이 페이지의 프롬프트는 전부 복사해서 바로 쓰는 실제 문장입니다.</p>
 
   <div class="phone" aria-label="AI 단톡방 예시 화면">
-    <div class="phone-head"><span class="dot"></span>AI 단톡방 <span>· 나, 네오, 클로드 코드, 코덱스</span></div>
+    <div class="phone-head"><span class="dot"></span>AI 단톡방 <span>· 나, 뮤즈, 클로드 코드, 코덱스</span></div>
     <div class="msg me"><p class="who">나</p><div class="bubble"><span class="mention">@all</span> 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만, 5줄 이내로 답해줘.</div></div>
-    <div class="msg neo"><p class="who">네오 · 허브</p><div class="bubble">실행 순서부터 정리할게요. 업로드 전 승인 단계는 제가 맡겠습니다.</div></div>
+    <div class="msg neo"><p class="who">뮤즈 · 허브</p><div class="bubble">실행 순서부터 정리할게요. 업로드 전 승인 단계는 제가 맡겠습니다.</div></div>
     <div class="msg claude"><p class="who">클로드 코드</p><div class="bubble">구현 방법은 이렇습니다. 파일 기준으로 스크립트 초안을 만들게요.</div></div>
     <div class="msg codex"><p class="who">코덱스</p><div class="bubble">실패할 수 있는 지점 세 곳을 지적하겠습니다. 중복 업로드부터요.</div></div>
     <p class="phone-note">질문은 한 번, 답은 같은 방에. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
@@ -176,13 +176,13 @@
   <section id="what">
     <p class="kicker">01 · 개념</p>
     <h2>AI 단톡방이 뭔가</h2>
-    <p>AI 창을 여러 개 오가며 같은 말을 복붙하는 대신, AI들을 한 방에 모아두고 한 번만 말하면 각자 맡은 일을 해오는 구조입니다. 참가자는 나, 허브 AI(네오/뮤즈), 클로드 코드, 코덱스. <span class="mention">@all</span> 한 줄이면 모두에게 동시에 묻고, 답은 같은 방에 말풍선으로 모입니다. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
+    <p>AI 창을 여러 개 오가며 같은 말을 복붙하는 대신, AI들을 한 방에 모아두고 한 번만 말하면 각자 맡은 일을 해오는 구조입니다. 참가자는 나, 허브 AI(뮤즈), 클로드 코드, 코덱스. <span class="mention">@all</span> 한 줄이면 모두에게 동시에 묻고, 답은 같은 방에 말풍선으로 모입니다. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
     <p>핵심은 <strong>“누가 더 똑똑한가”가 아니라 “누가 뭘 맡는가”를 미리 정해두는 것</strong>입니다. 역할이 정해져 있으면 매번 설명을 복붙할 필요가 없어집니다.</p>
 
     <div class="roles">
       <div class="role">
-        <span class="tag neo">@neo · 허브</span>
-        <h3>허브 AI (네오)</h3>
+        <span class="tag neo">@muse · 허브</span>
+        <h3>허브 AI (뮤즈)</h3>
         <p>전체 진행, 기억, 채널·메일·캘린더 같은 실제 실행, 결과 취합.</p>
         <p class="say">시키는 말투: <b>“끝까지 해줘”</b>, <b>“결과만 알려줘”</b></p>
       </div>
@@ -216,7 +216,7 @@
       <div class="prompt-head"><span>프롬프트 1 · 단톡방 만들기</span><button class="copy-btn" type="button" data-copy="p1">복사</button></div>
       <pre id="p1">AI 단톡방 공간을 만들어줘.
 - 참가자는 나, 너(허브), 클로드 코드, 코덱스 세 AI야.
-- 내가 @all 이라고 쓰면 세 AI 모두에게 동시에 물어보고, @neo @claude @codex 라고 쓰면 그 AI에게만 물어봐줘.
+- 내가 @all 이라고 쓰면 세 AI 모두에게 동시에 물어보고, @muse @claude @codex 라고 쓰면 그 AI에게만 물어봐줘.
 - 답은 전부 같은 방에 말풍선으로 모아줘. 누가 한 말인지 이름과 색으로 구분해줘.
 - 클로드 코드와 코덱스는 이 컴퓨터에 설치·로그인된 CLI를 실행해서 답하게 해줘.
 - 한 AI가 로그인 문제로 답을 못 하면, 그 이유를 방 안에 그대로 알려줘.
@@ -267,7 +267,7 @@
 
     <div class="mentions">
       <div class="mention-row"><code>@all</code><p><b>세 AI 모두에게 동시에 묻기.</b> 같은 질문 복붙이 사라지는 지점입니다.</p></div>
-      <div class="mention-row"><code>@neo</code><p><b>허브에게만.</b> 실행·취합·결정 정리 담당.</p></div>
+      <div class="mention-row"><code>@muse</code><p><b>허브에게만.</b> 실행·취합·결정 정리 담당.</p></div>
       <div class="mention-row"><code>@claude</code><p><b>클로드 코드에게만.</b> 코드·파일·긴 문서 담당.</p></div>
       <div class="mention-row"><code>@codex</code><p><b>코덱스에게만.</b> 리뷰·지적·대안 담당.</p></div>
       <div class="mention-row"><code>멘션 없음</code><p>그냥 쓰면 <b>허브 AI가 받습니다.</b></p></div>
@@ -278,7 +278,7 @@
     <div class="prompt">
       <div class="prompt-head"><span>프롬프트 2 · @all 동시 질문</span><button class="copy-btn" type="button" data-copy="p2">복사</button></div>
       <pre id="p2">@all [질문]. 각자 자기 역할 기준으로만 답해줘.
-- 네오는 실행 가능성 중심으로,
+- 뮤즈는 실행 가능성 중심으로,
 - 클로드는 구현 방법 중심으로,
 - 코덱스는 틀릴 수 있는 지점 중심으로.
 답은 각각 5줄 이내로.</pre>
@@ -286,7 +286,7 @@
     <p class="sub">예시 — 실제로 이렇게 씁니다.</p>
     <div class="prompt">
       <div class="prompt-head"><span>예시 · 쇼츠 파이프라인</span><button class="copy-btn" type="button" data-copy="p2ex">복사</button></div>
-      <pre id="p2ex">@all 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만 답해줘. 네오는 실행 순서, 클로드는 구현 방법, 코덱스는 실패할 수 있는 지점. 답은 각각 5줄 이내로.</pre>
+      <pre id="p2ex">@all 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만 답해줘. 뮤즈는 실행 순서, 클로드는 구현 방법, 코덱스는 실패할 수 있는 지점. 답은 각각 5줄 이내로.</pre>
     </div>
 
     <h3>프롬프트 3 · 일을 나눠 시키기 — 복붙이 사라지는 지점</h3>
@@ -300,8 +300,8 @@
       <pre id="p3b">@codex 방금 클로드가 만든 초안을 검토해줘. 사실이 틀린 곳, 과장된 표현만 골라서 지적해줘. 칭찬은 빼줘.</pre>
     </div>
     <div class="prompt">
-      <div class="prompt-head"><span>@neo · 결정만 남기고 정리</span><button class="copy-btn" type="button" data-copy="p3c">복사</button></div>
-      <pre id="p3c">@neo 클로드랑 코덱스 답을 비교해서, 내가 결정해야 할 것만 선택지 2개로 정리해줘. 나머지는 네가 정해서 진행해줘.</pre>
+      <div class="prompt-head"><span>@muse · 결정만 남기고 정리</span><button class="copy-btn" type="button" data-copy="p3c">복사</button></div>
+      <pre id="p3c">@muse 클로드랑 코덱스 답을 비교해서, 내가 결정해야 할 것만 선택지 2개로 정리해줘. 나머지는 네가 정해서 진행해줘.</pre>
     </div>
 
     <h3>프롬프트 4 · 허브에게 실행 맡기기</h3>
@@ -328,23 +328,23 @@
     <div class="uses">
       <div class="use">
         <h3>영상 기획</h3>
-        <p>@all로 주제 후보를 받고, 클로드가 대본 초안, 코덱스가 사실 검수, 네오가 제작·업로드 실행.</p>
-        <p class="flow">@all 후보 → 클로드 대본 → 코덱스 검수 → 네오 실행</p>
+        <p>@all로 주제 후보를 받고, 클로드가 대본 초안, 코덱스가 사실 검수, 뮤즈가 제작·업로드 실행.</p>
+        <p class="flow">@all 후보 → 클로드 대본 → 코덱스 검수 → 뮤즈 실행</p>
       </div>
       <div class="use">
         <h3>홈페이지 게시</h3>
-        <p>클로드에게 글 초안, 코덱스에게 과장 표현 지적, 네오에게 게시 실행. 게시 전 승인은 필수입니다.</p>
-        <p class="flow">클로드 초안 → 코덱스 지적 → 사람 승인 → 네오 게시</p>
+        <p>클로드에게 글 초안, 코덱스에게 과장 표현 지적, 뮤즈에게 게시 실행. 게시 전 승인은 필수입니다.</p>
+        <p class="flow">클로드 초안 → 코덱스 지적 → 사람 승인 → 뮤즈 게시</p>
       </div>
       <div class="use">
         <h3>코드 작업</h3>
-        <p>클로드가 구현, 코덱스가 리뷰, 네오가 일정·결과 정리.</p>
-        <p class="flow">클로드 구현 → 코덱스 리뷰 → 네오 정리</p>
+        <p>클로드가 구현, 코덱스가 리뷰, 뮤즈가 일정·결과 정리.</p>
+        <p class="flow">클로드 구현 → 코덱스 리뷰 → 뮤즈 정리</p>
       </div>
       <div class="use">
         <h3>의사결정</h3>
-        <p>@all로 찬반을 받고 네오가 선택지 2개로 압축합니다. 결정은 사람이 합니다.</p>
-        <p class="flow">@all 찬반 → 네오 압축 → 사람 결정</p>
+        <p>@all로 찬반을 받고 뮤즈가 선택지 2개로 압축합니다. 결정은 사람이 합니다.</p>
+        <p class="flow">@all 찬반 → 뮤즈 압축 → 사람 결정</p>
       </div>
     </div>
   </section>
