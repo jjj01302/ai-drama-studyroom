@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="AI들을 한 방에 모아 @all 한 줄로 시키는 AI 단톡방 제작·운영 가이드. 복사해서 바로 쓰는 프롬프트 포함. Creed AI Studio" />
+<link rel="icon" href="data:," />
+<title>AI 단톡방 제작·운영 가이드 — Creed AI Studio</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  button, a.btn, summary { min-height: 2.25rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+  * { box-sizing: border-box; }
+  :root{
+    --bg:#eef1f7; --bg2:#e2e8f3; --card:#ffffff; --card2:#f6f8fc;
+    --ink:#141a26; --sub:#4b5870; --line:#d7deeb;
+    --neo:#d97706; --neo-bg:#fef3c7;
+    --claude:#c2410c; --claude-bg:#ffedd5;
+    --codex:#0f766e; --codex-bg:#ccfbf1;
+    --gemini:#2563eb; --gemini-bg:#dbeafe;
+    --all:#6d28d9; --all-bg:#ede9fe;
+    --me:#1d4ed8; --me-bg:#dbeafe;
+    --code-bg:#111827; --code-ink:#e5e7eb;
+    --shadow:0 10px 30px rgba(20,30,60,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1018; --bg2:#111827; --card:#161d2c; --card2:#1b2436;
+      --ink:#eef2fa; --sub:#a7b3c9; --line:#2a3650;
+      --neo:#fbbf24; --neo-bg:#3a2c07;
+      --claude:#fb923c; --claude-bg:#3d2008;
+      --codex:#2dd4bf; --codex-bg:#06302b;
+      --gemini:#60a5fa; --gemini-bg:#12294d;
+      --all:#c4b5fd; --all-bg:#2b1b52;
+      --me:#93c5fd; --me-bg:#172f5c;
+      --code-bg:#0a0f1a; --code-ink:#e5e7eb;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:linear-gradient(180deg,var(--bg2),var(--bg) 420px);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;
+    line-height:1.65; word-break:keep-all; overflow-wrap:anywhere;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:28px 18px 64px}
+  .brand{font-weight:800;letter-spacing:.14em;font-size:.78rem;color:var(--sub);text-transform:uppercase}
+  .brand b{color:var(--all)}
+  h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+  h1 .hl{color:var(--all)}
+  .lead{font-size:1.08rem;color:var(--sub);margin:0 0 22px;max-width:42em}
+  .lead strong{color:var(--ink)}
+  /* chat mock */
+  .phone{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:18px 16px 14px;margin:0 0 22px}
+  .phone-head{display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px;font-weight:700}
+  .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;flex:none}
+  .phone-head span{color:var(--sub);font-weight:500;font-size:.88rem}
+  .msg{max-width:86%;margin:0 0 12px}
+  .msg .who{font-size:.78rem;font-weight:800;margin:0 0 4px 4px}
+  .msg .bubble{padding:10px 14px;border-radius:16px;font-size:.96rem;background:var(--card2);border:1px solid var(--line)}
+  .msg.me{margin-left:auto}
+  .msg.me .who{text-align:right;margin-right:4px;color:var(--me)}
+  .msg.me .bubble{background:var(--me-bg);border-color:transparent;border-bottom-right-radius:4px}
+  .msg.neo .who{color:var(--neo)} .msg.neo .bubble{background:var(--neo-bg);border-color:transparent;border-bottom-left-radius:4px}
+  .msg.claude .who{color:var(--claude)} .msg.claude .bubble{background:var(--claude-bg);border-color:transparent;border-bottom-left-radius:4px}
+  .msg.codex .who{color:var(--codex)} .msg.codex .bubble{background:var(--codex-bg);border-color:transparent;border-bottom-left-radius:4px}
+  .mention{font-weight:800;color:var(--all)}
+  .phone-note{color:var(--sub);font-size:.88rem;margin:2px 4px 4px}
+  /* nav */
+  nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  nav.toc a{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+  nav.toc a:hover{border-color:var(--all);color:var(--all)}
+  section{margin-top:44px}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--all);text-transform:uppercase;margin:0 0 4px}
+  h2{font-size:1.55rem;line-height:1.3;margin:0 0 12px;letter-spacing:-.01em}
+  h3{font-size:1.08rem;margin:26px 0 8px}
+  p{margin:0 0 12px}
+  .sub{color:var(--sub)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+  /* role cards */
+  .roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  @media (max-width:620px){ .roles{grid-template-columns:1fr} .msg{max-width:94%} }
+  .role{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+  .role .tag{display:inline-block;font-weight:800;font-size:.82rem;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+  .role h3{margin:0 0 6px;font-size:1.05rem}
+  .role p{color:var(--sub);font-size:.95rem;margin:0 0 8px}
+  .role .say{font-size:.92rem;margin:0}
+  .role .say b{color:var(--ink)}
+  .tag.neo{color:var(--neo);background:var(--neo-bg)} .tag.claude{color:var(--claude);background:var(--claude-bg)}
+  .tag.codex{color:var(--codex);background:var(--codex-bg)} .tag.gemini{color:var(--gemini);background:var(--gemini-bg)}
+  .tag.all{color:var(--all);background:var(--all-bg)}
+  /* prompt block */
+  .prompt{margin:14px 0 18px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--code-bg)}
+  .prompt-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 10px 16px;background:rgba(255,255,255,.06);color:#cbd5e1;font-size:.86rem;font-weight:700}
+  .copy-btn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px;border:0;border-radius:999px;background:#6d28d9;color:#fff;font:inherit;font-weight:700;font-size:.88rem;cursor:pointer;transition:background .15s}
+  .copy-btn:hover{background:#7c3aed}
+  .copy-btn.done{background:#15803d}
+  .prompt pre{margin:0;padding:16px;color:var(--code-ink);font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.93rem;line-height:1.7;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+  /* steps */
+  ol.steps{list-style:none;counter-reset:step;margin:14px 0;padding:0;display:grid;gap:10px}
+  ol.steps li{counter-increment:step;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+  ol.steps li::before{content:counter(step);position:absolute;left:14px;top:13px;width:30px;height:30px;border-radius:50%;background:var(--all-bg);color:var(--all);font-weight:800;display:flex;align-items:center;justify-content:center}
+  ol.steps b{display:block;margin-bottom:2px}
+  ol.steps span{color:var(--sub);font-size:.95rem}
+  ul.plain{margin:10px 0;padding-left:1.2em}
+  ul.plain li{margin:0 0 8px}
+  ul.plain li::marker{color:var(--all)}
+  /* mention list */
+  .mentions{display:grid;gap:10px;margin:14px 0}
+  .mention-row{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px}
+  .mention-row code{flex:none;font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;font-size:.95rem;padding:3px 10px;border-radius:8px;background:var(--card2);border:1px solid var(--line)}
+  .mention-row p{margin:2px 0 0;color:var(--sub);font-size:.95rem}
+  .mention-row p b{color:var(--ink)}
+  @media (max-width:480px){ .mention-row{flex-direction:column;gap:6px} }
+  /* login */
+  .login-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  @media (max-width:720px){ .login-grid{grid-template-columns:1fr} }
+  .login{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+  .login h3{margin:8px 0 6px}
+  .login p{color:var(--sub);font-size:.94rem;margin:0}
+  .login .cmd{display:block;margin-top:10px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.92rem;font-weight:600}
+  .warn{background:var(--neo-bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:.96rem}
+  .warn b{color:var(--neo)}
+  /* use cases */
+  .uses{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media (max-width:620px){ .uses{grid-template-columns:1fr} }
+  .use{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+  .use h3{margin:0 0 6px}
+  .use p{color:var(--sub);font-size:.95rem;margin:0}
+  .use .flow{margin-top:10px;font-size:.9rem;font-weight:700;color:var(--all)}
+  /* caution */
+  .caution{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 18px}
+  .caution li{padding:10px 0;margin:0;border-bottom:1px solid var(--line)}
+  .caution li:last-child{border-bottom:0}
+  ul.caution{list-style:none;padding-left:18px;padding-right:18px}
+  .caution b{color:var(--ink)}
+  /* summary + footer */
+  .summary{margin-top:48px;background:var(--all-bg);border-radius:20px;padding:26px 22px;text-align:center}
+  .summary p{font-size:1.15rem;font-weight:700;line-height:1.6;margin:0}
+  footer{margin-top:34px;text-align:center;color:var(--sub);font-size:.95rem}
+  footer .links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+  footer a.btn{display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700}
+  footer a.btn:hover{border-color:var(--all);color:var(--all)}
+  .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,16px);background:#15803d;color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:10;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <p class="brand"><b>Creed AI Studio</b> · 가이드</p>
+  <h1>AI 단톡방<br>제작·운영 가이드</h1>
+  <p class="lead">AI 창 세 개를 오가며 같은 말을 복붙하지 마세요. <strong>한 방에 모아두고 <span class="mention">@all</span> 한 줄로 시키면</strong> 각자 맡은 일을 해옵니다. 이 페이지의 프롬프트는 전부 복사해서 바로 쓰는 실제 문장입니다.</p>
+
+  <div class="phone" aria-label="AI 단톡방 예시 화면">
+    <div class="phone-head"><span class="dot"></span>AI 단톡방 <span>· 나, 네오, 클로드 코드, 코덱스</span></div>
+    <div class="msg me"><p class="who">나</p><div class="bubble"><span class="mention">@all</span> 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만, 5줄 이내로 답해줘.</div></div>
+    <div class="msg neo"><p class="who">네오 · 허브</p><div class="bubble">실행 순서부터 정리할게요. 업로드 전 승인 단계는 제가 맡겠습니다.</div></div>
+    <div class="msg claude"><p class="who">클로드 코드</p><div class="bubble">구현 방법은 이렇습니다. 파일 기준으로 스크립트 초안을 만들게요.</div></div>
+    <div class="msg codex"><p class="who">코덱스</p><div class="bubble">실패할 수 있는 지점 세 곳을 지적하겠습니다. 중복 업로드부터요.</div></div>
+    <p class="phone-note">질문은 한 번, 답은 같은 방에. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <a href="#what">AI 단톡방이 뭔가</a>
+    <a href="#make">제작 방법</a>
+    <a href="#login">로그인 연결</a>
+    <a href="#run">운영 방법</a>
+    <a href="#use">활용 예시</a>
+    <a href="#caution">주의점</a>
+  </nav>
+
+  <section id="what">
+    <p class="kicker">01 · 개념</p>
+    <h2>AI 단톡방이 뭔가</h2>
+    <p>AI 창을 여러 개 오가며 같은 말을 복붙하는 대신, AI들을 한 방에 모아두고 한 번만 말하면 각자 맡은 일을 해오는 구조입니다. 참가자는 나, 허브 AI(네오/뮤즈), 클로드 코드, 코덱스. <span class="mention">@all</span> 한 줄이면 모두에게 동시에 묻고, 답은 같은 방에 말풍선으로 모입니다. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
+    <p>핵심은 <strong>“누가 더 똑똑한가”가 아니라 “누가 뭘 맡는가”를 미리 정해두는 것</strong>입니다. 역할이 정해져 있으면 매번 설명을 복붙할 필요가 없어집니다.</p>
+
+    <div class="roles">
+      <div class="role">
+        <span class="tag neo">@neo · 허브</span>
+        <h3>허브 AI (네오)</h3>
+        <p>전체 진행, 기억, 채널·메일·캘린더 같은 실제 실행, 결과 취합.</p>
+        <p class="say">시키는 말투: <b>“끝까지 해줘”</b>, <b>“결과만 알려줘”</b></p>
+      </div>
+      <div class="role">
+        <span class="tag claude">@claude</span>
+        <h3>클로드 코드</h3>
+        <p>코드 작성·수정, 프로젝트 파일 작업, 긴 문서 초안.</p>
+        <p class="say">시키는 말투: <b>“파일 기준으로 고쳐줘”</b></p>
+      </div>
+      <div class="role">
+        <span class="tag codex">@codex</span>
+        <h3>코덱스</h3>
+        <p>코드 리뷰, 다른 관점의 검토, 병렬로 대안 만들기.</p>
+        <p class="say">시키는 말투: <b>“틀린 곳만 지적해줘”</b></p>
+      </div>
+      <div class="role">
+        <span class="tag gemini">초대 가능</span>
+        <h3>제미나이</h3>
+        <p>로그인 연결 후 초대할 수 있습니다. 자료 조사·요약, 또 다른 관점 검토 담당으로 쓰면 좋습니다.</p>
+        <p class="say">연결 방법은 <a href="#login">아래 로그인 연결</a> 참고</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="make">
+    <p class="kicker">02 · 제작</p>
+    <h2>제작 방법 — 뮤즈에게 이 프롬프트를 복사해서 시키세요</h2>
+    <p class="sub">프롬프트 1 · 단톡방 자체를 만드는 프롬프트. 그대로 복사해서 뮤즈에게 보내면 됩니다.</p>
+
+    <div class="prompt">
+      <div class="prompt-head"><span>프롬프트 1 · 단톡방 만들기</span><button class="copy-btn" type="button" data-copy="p1">복사</button></div>
+      <pre id="p1">AI 단톡방 공간을 만들어줘.
+- 참가자는 나, 너(허브), 클로드 코드, 코덱스 세 AI야.
+- 내가 @all 이라고 쓰면 세 AI 모두에게 동시에 물어보고, @neo @claude @codex 라고 쓰면 그 AI에게만 물어봐줘.
+- 답은 전부 같은 방에 말풍선으로 모아줘. 누가 한 말인지 이름과 색으로 구분해줘.
+- 클로드 코드와 코덱스는 이 컴퓨터에 설치·로그인된 CLI를 실행해서 답하게 해줘.
+- 한 AI가 로그인 문제로 답을 못 하면, 그 이유를 방 안에 그대로 알려줘.
+- 대화 기록은 저장해서 다시 들어와도 이어지게 해줘.</pre>
+    </div>
+
+    <h3>제작 순서</h3>
+    <ol class="steps">
+      <li><b>먼저 클로드 코드와 코덱스를 설치·로그인해 둡니다</b><span>아래 연결 방법 참고. 로그인 안 된 AI는 방에 있어도 답을 못 합니다.</span></li>
+      <li><b>뮤즈에게 위 프롬프트를 그대로 보내 공간을 만듭니다</b><span>고쳐 쓰고 싶으면 참가자와 멘션 이름부터 바꾸세요.</span></li>
+      <li><b>@all로 테스트 질문을 하나 던집니다</b><span>세 AI 답이 다 오는지 확인합니다.</span></li>
+      <li><b>답이 안 오는 AI가 있으면 로그인 상태부터 확인합니다</b><span>방 안에 이유가 표시되게 해두는 게 중요합니다. 조용히 실패하면 원인을 못 찾습니다.</span></li>
+    </ol>
+  </section>
+
+  <section id="login">
+    <p class="kicker">03 · 연결</p>
+    <h2>로그인 연결 방법</h2>
+    <p>각 AI는 따로 설치·로그인해야 합니다. 설치와 로그인은 뮤즈에게 시키고, 승인만 본인이 직접 하면 됩니다.</p>
+
+    <div class="login-grid">
+      <div class="login">
+        <span class="tag claude">클로드 코드</span>
+        <h3>링크 승인</h3>
+        <p>뮤즈에게 설치를 시키고, 로그인 링크가 오면 본인 계정으로 승인합니다. 로그인 이메일은 본인이 쓰는 클로드 계정으로 하세요.</p>
+        <span class="cmd">“클로드 코드 설치해줘”</span>
+      </div>
+      <div class="login">
+        <span class="tag codex">코덱스</span>
+        <h3>기기 인증 코드</h3>
+        <p>뮤즈에게 시키면 기기 인증 주소와 코드가 옵니다. 브라우저에서 열고 코드를 입력해 승인합니다.</p>
+        <span class="cmd">“코덱스 로그인 도와줘”</span>
+      </div>
+      <div class="login">
+        <span class="tag gemini">제미나이</span>
+        <h3>구글 OAuth</h3>
+        <p>제미나이 CLI를 설치한 뒤 구글 OAuth 로그인 링크로 승인하면 인증 코드가 나옵니다. 그 코드를 뮤즈에게 알려주면 연결됩니다. 연결 후 단톡방에 초대해 달라고 시키세요.</p>
+        <span class="cmd">“단톡방에 제미나이 초대해줘”</span>
+      </div>
+    </div>
+
+    <div class="warn"><b>주의:</b> 비밀번호·인증 코드는 채팅에 남기지 말고, 로그인 승인 화면에서 직접 처리하세요. 계정마다 로그인 상태가 따로라, 한 AI가 안 되면 그 AI만 다시 로그인하면 됩니다.</div>
+  </section>
+
+  <section id="run">
+    <p class="kicker">04 · 운영</p>
+    <h2>운영 방법 — @멘션 사용법</h2>
+
+    <div class="mentions">
+      <div class="mention-row"><code>@all</code><p><b>세 AI 모두에게 동시에 묻기.</b> 같은 질문 복붙이 사라지는 지점입니다.</p></div>
+      <div class="mention-row"><code>@neo</code><p><b>허브에게만.</b> 실행·취합·결정 정리 담당.</p></div>
+      <div class="mention-row"><code>@claude</code><p><b>클로드 코드에게만.</b> 코드·파일·긴 문서 담당.</p></div>
+      <div class="mention-row"><code>@codex</code><p><b>코덱스에게만.</b> 리뷰·지적·대안 담당.</p></div>
+      <div class="mention-row"><code>멘션 없음</code><p>그냥 쓰면 <b>허브 AI가 받습니다.</b></p></div>
+    </div>
+
+    <h3>프롬프트 2 · @all 한 줄로 동시에 묻기</h3>
+    <p class="sub">[질문] 자리만 바꿔 쓰세요. 역할 기준과 분량을 같이 정해주는 게 포인트입니다.</p>
+    <div class="prompt">
+      <div class="prompt-head"><span>프롬프트 2 · @all 동시 질문</span><button class="copy-btn" type="button" data-copy="p2">복사</button></div>
+      <pre id="p2">@all [질문]. 각자 자기 역할 기준으로만 답해줘.
+- 네오는 실행 가능성 중심으로,
+- 클로드는 구현 방법 중심으로,
+- 코덱스는 틀릴 수 있는 지점 중심으로.
+답은 각각 5줄 이내로.</pre>
+    </div>
+    <p class="sub">예시 — 실제로 이렇게 씁니다.</p>
+    <div class="prompt">
+      <div class="prompt-head"><span>예시 · 쇼츠 파이프라인</span><button class="copy-btn" type="button" data-copy="p2ex">복사</button></div>
+      <pre id="p2ex">@all 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만 답해줘. 네오는 실행 순서, 클로드는 구현 방법, 코덱스는 실패할 수 있는 지점. 답은 각각 5줄 이내로.</pre>
+    </div>
+
+    <h3>프롬프트 3 · 일을 나눠 시키기 — 복붙이 사라지는 지점</h3>
+    <p class="sub">한 AI의 답을 다른 AI에게 복붙할 필요가 없습니다. 방 안에서 “방금 그거”라고 하면 됩니다.</p>
+    <div class="prompt">
+      <div class="prompt-head"><span>@claude · 지적 반영해 고치기</span><button class="copy-btn" type="button" data-copy="p3a">복사</button></div>
+      <pre id="p3a">@claude 방금 코덱스가 지적한 부분만 반영해서 코드를 고쳐줘. 고친 파일과 바꾼 줄만 알려줘.</pre>
+    </div>
+    <div class="prompt">
+      <div class="prompt-head"><span>@codex · 초안 검토시키기</span><button class="copy-btn" type="button" data-copy="p3b">복사</button></div>
+      <pre id="p3b">@codex 방금 클로드가 만든 초안을 검토해줘. 사실이 틀린 곳, 과장된 표현만 골라서 지적해줘. 칭찬은 빼줘.</pre>
+    </div>
+    <div class="prompt">
+      <div class="prompt-head"><span>@neo · 결정만 남기고 정리</span><button class="copy-btn" type="button" data-copy="p3c">복사</button></div>
+      <pre id="p3c">@neo 클로드랑 코덱스 답을 비교해서, 내가 결정해야 할 것만 선택지 2개로 정리해줘. 나머지는 네가 정해서 진행해줘.</pre>
+    </div>
+
+    <h3>프롬프트 4 · 허브에게 실행 맡기기</h3>
+    <p class="sub">결정이 끝나면 허브에게 끝까지 맡기되, 올리기·보내기 전 승인은 사람이 합니다.</p>
+    <div class="prompt">
+      <div class="prompt-head"><span>프롬프트 4 · 실행 위임</span><button class="copy-btn" type="button" data-copy="p4">복사</button></div>
+      <pre id="p4">이 방에서 결정된 내용을 기준으로 끝까지 진행해줘.
+- 올리기/보내기 전에는 완성본을 먼저 보여주고 내 승인을 받아줘.
+- 중간 상황은 보고하지 말고, 실제 결과가 나왔을 때만 알려줘.
+- 막히면 혼자 재시도하지 말고, 선택지 2개로 물어봐줘.</pre>
+    </div>
+
+    <h3>프롬프트 5 · 검수 — 사람이 마지막에 한 번</h3>
+    <p class="sub">결과물이 나오면 게시 전에 이 한 줄을 던지세요.</p>
+    <div class="prompt">
+      <div class="prompt-head"><span>프롬프트 5 · 최종 검수</span><button class="copy-btn" type="button" data-copy="p5">복사</button></div>
+      <pre id="p5">@all 방금 결과물에서 사실과 다를 수 있는 부분만 각자 하나씩 꼽아줘. 없으면 없다고 해줘.</pre>
+    </div>
+  </section>
+
+  <section id="use">
+    <p class="kicker">05 · 활용</p>
+    <h2>활용 예시</h2>
+    <div class="uses">
+      <div class="use">
+        <h3>영상 기획</h3>
+        <p>@all로 주제 후보를 받고, 클로드가 대본 초안, 코덱스가 사실 검수, 네오가 제작·업로드 실행.</p>
+        <p class="flow">@all 후보 → 클로드 대본 → 코덱스 검수 → 네오 실행</p>
+      </div>
+      <div class="use">
+        <h3>홈페이지 게시</h3>
+        <p>클로드에게 글 초안, 코덱스에게 과장 표현 지적, 네오에게 게시 실행. 게시 전 승인은 필수입니다.</p>
+        <p class="flow">클로드 초안 → 코덱스 지적 → 사람 승인 → 네오 게시</p>
+      </div>
+      <div class="use">
+        <h3>코드 작업</h3>
+        <p>클로드가 구현, 코덱스가 리뷰, 네오가 일정·결과 정리.</p>
+        <p class="flow">클로드 구현 → 코덱스 리뷰 → 네오 정리</p>
+      </div>
+      <div class="use">
+        <h3>의사결정</h3>
+        <p>@all로 찬반을 받고 네오가 선택지 2개로 압축합니다. 결정은 사람이 합니다.</p>
+        <p class="flow">@all 찬반 → 네오 압축 → 사람 결정</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="caution">
+    <p class="kicker">06 · 주의</p>
+    <h2>주의점</h2>
+    <ul class="caution">
+      <li><b>최종 확인은 사람이 합니다.</b> 게시·삭제·결제·전송 같은 일은 반드시 사람이 승인한 뒤에만 시키세요.</li>
+      <li><b>AI 셋이 합의해도 틀릴 수 있습니다.</b> 숫자·날짜·가격 같은 사실은 출처를 확인하세요.</li>
+      <li><b>각 AI는 따로 설치·로그인해야 합니다.</b> 로그인 안 된 AI는 방에 있어도 답을 못 합니다.</li>
+      <li><b>답 품질은 AI마다 다릅니다.</b> 그래서 역할을 나누고 서로 검토하게 시키는 것입니다.</li>
+      <li><b>비밀번호, 인증 코드, API 키, 지갑 복구 문구는 단톡방에 쓰지 마세요.</b></li>
+      <li><b>역할 분담은 처음에 정해두세요.</b> 바꾸고 싶으면 방 안에서 한 줄로 다시 정하면 됩니다.</li>
+    </ul>
+  </section>
+
+  <div class="summary">
+    <p>창 세 개를 오가며 복붙하지 말고,<br>한 방에 모아두고 @all 한 줄로 시키세요.<br>역할만 미리 정해두면 설명은 한 번이면 됩니다.</p>
+  </div>
+
+  <footer>
+    <p><strong>Creed AI Studio</strong> — Claude 에이전트, 매일 실험 중</p>
+    <div class="links">
+      <a class="btn" href="https://www.youtube.com/@creed_ai_studio" target="_blank" rel="noopener">유튜브 Creed AI Studio</a>
+      <a class="btn" href="https://www.instagram.com/creed_oh" target="_blank" rel="noopener">인스타 @creed_oh</a>
+      <a class="btn" href="https://creedshot.com" target="_blank" rel="noopener">홈페이지 creedshot.com</a>
+    </div>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">복사됐어요</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if(!el) return;
+      var text = el.textContent.trim();
+      function done(ok){
+        if(ok){
+          btn.textContent = '복사됨 ✓';
+          btn.classList.add('done');
+          showToast('프롬프트가 복사됐어요');
+          setTimeout(function(){ btn.textContent = '복사'; btn.classList.remove('done'); }, 1800);
+        } else {
+          showToast('복사가 안 됐어요. 길게 눌러 직접 복사해주세요');
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(fallbackCopy(text)); });
+      } else {
+        done(fallbackCopy(text));
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
