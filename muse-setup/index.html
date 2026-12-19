@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="나만의 Muse 세팅법 — 복사해서 바로 쓰는 프롬프트 모음. Creed AI Studio"/>
+<title>나만의 Muse 세팅법 — Creed AI Studio</title>
+<style>
+body{margin:0;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;background:#0c1018;color:#eef2fa;line-height:1.65}
+.wrap{max-width:880px;margin:0 auto;padding:36px 18px 64px}
+.brand{font-weight:800;letter-spacing:.14em;font-size:.78rem;color:#a7b3c9}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15}
+.lead{color:#a7b3c9;font-size:1.08rem}
+.card{background:#161d2c;border:1px solid #2a3650;border-radius:18px;padding:22px;margin:18px 0}
+.prompt{background:#0a0f1a;border:1px solid #2a3650;border-radius:12px;padding:14px;white-space:pre-wrap;word-break:keep-all}
+button{background:#6d28d9;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;margin-top:10px}
+a{color:#c4b5fd}.point{color:#a7b3c9}
+</style></head><body><main class="wrap">
+<div class="brand">CREED AI STUDIO</div>
+<h1>나만의 Muse 세팅법</h1>
+<p class="lead">실제 사용 사례 기반. 아래 프롬프트를 복사해서 뮤즈에게 그대로 보내면 됩니다.</p>
+<section class="card"><h2>1. 쇼츠 제작 자동화</h2>
+<div class="prompt" id="p1">요즘 핫한 이슈로 쇼츠 만들어서 유튜브 올려줘. 내 채널 주제에 해당되는 쇼츠로. 주제 후보 먼저 보여주고, 내가 고른 걸로 만들어. 음성은 제대로 된 걸로 검수하고, 글씨는 안전영역 안에 넣어. 올리기 전에 먼저 보여줘.</div>
+<button onclick="copyText('p1',this)">프롬프트 복사</button>
+<p class="point">포인트: 주제 후보 → 제작 → 업로드 전 검수.</p></section>
+<section class="card"><h2>2. 메일 자동 정리</h2>
+<div class="prompt" id="p2">필요 없는 메일 다 지워줘, 특히 광고. 항공권·영수증·구독 확인·업무 메일은 남겨. 처음 한 번은 지울 목록을 먼저 보여주고, 매일 아침 자동으로 해줘. 애매한 건 확인 필요로 따로 모아줘.</div>
+<button onclick="copyText('p2',this)">프롬프트 복사</button>
+<p class="point">포인트: 삭제 기준을 명확히. 중요한 메일은 보호합니다.</p></section>
+<section class="card"><h2>3. 댓글 응대 자동화</h2>
+<div class="prompt" id="p3">댓글에 「적용」 남긴 사람에게 세팅법 링크를 답글로 보내줘. 같은 사람에게는 한 번만. 답글을 실제로 달았을 때만 나한테 보고해줘.</div>
+<button onclick="copyText('p3',this)">프롬프트 복사</button>
+<p class="point">포인트: 키워드 댓글에 링크 답글 자동. 실제 결과만 보고받기.</p></section>
+<section class="card"><h2>4. 공간(Space) 만들기</h2>
+<div class="prompt" id="p4">유튜브 성과보고 공간 만들어줘. 내 채널들의 구독자·조회수를 한눈에 보고, 매일 아침 자동으로 새로고침되게 해줘.</div>
+<button onclick="copyText('p4',this)">프롬프트 복사</button>
+<p class="point">포인트: 대시보드, AI 단톡방 같은 앱을 말로 제작합니다. 단톡방 가이드는 <a href="/ai-dantogbang">여기</a>.</p></section>
+<section class="card"><h2>5. 채널 운영</h2>
+<div class="prompt" id="p5">내 유튜브 채널 설명·키워드 수정안을 현재와 비교표로 만들어줘. 내가 승인한 채널만 바꿔줘. 인스타 계정 진단이랑 릴스 24시간 성과 비교도 해줘.</div>
+<button onclick="copyText('p5',this)">프롬프트 복사</button>
+<p class="point">포인트: 수정안은 먼저 보고, 승인한 것만 적용합니다.</p></section>
+<section class="card"><h2>6. 세팅 원칙</h2><ul>
+<li>한 줄로 짧게 시키기 — 의도는 뮤즈가 읽습니다</li>
+<li>기본 규칙은 한 번 저장해두고, 그다음부터는 짧게 명령하기</li>
+<li>결과 먼저 보여달라 하기 (업로드·전송 전 검수)</li>
+<li>중간 상황 보고는 끄고 실제 결과만 받기</li>
+<li>이름·아바타를 정해서 내 비서로 만들기</li></ul></section>
+<p>유튜브 <a href="https://www.youtube.com/@creed_ai_studio">Creed AI Studio</a> · 인스타 @creed_oh · 홈페이지 <a href="https://creedshot.com">creedshot.com</a></p>
+</main><script>
+function copyText(id,btn){navigator.clipboard.writeText(document.getElementById(id).innerText).then(()=>{btn.textContent='복사 완료!';setTimeout(()=>btn.textContent='프롬프트 복사',1600);});}
+</script></body></html>
