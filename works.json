@@ -73,6 +73,68 @@
     }
    ],
    "page": "geomryeong.html"
+  },
+  {
+   "id": "black-crown",
+   "title": {
+    "ko": "검은 왕관",
+    "en": "THE BLACK CROWN"
+   },
+   "en": "THE BLACK CROWN",
+   "genre": {
+    "ko": "판타지 액션 · 슬픈 사랑",
+    "en": "Fantasy action · Tragic romance"
+   },
+   "format": {
+    "ko": "연재 드라마 기획 · 3분 × 10화",
+    "en": "Series concept · 10 × 3 min"
+   },
+   "status": {
+    "ko": "작품 설명 공개 · 영상 제작 안 함",
+    "en": "Story showcase · no video"
+   },
+   "img": "img/air_bc_chatgpt.jpg",
+   "logline": {
+    "ko": "황제가 암살된 밤, 마지막 황녀를 죽이라는 명령을 받은 서부 장교가 오히려 그녀를 구한다.",
+    "en": "On the night the emperor is assassinated, the officer ordered to kill the last princess saves her instead."
+   },
+   "notes": [
+    {
+     "ko": "눈 내리는 1920년대풍 서울, 동부 왕국과 서부 제국의 30년 휴전",
+     "en": "A snowbound 1920s-style Seoul and a 30-year truce between East and West"
+    },
+    {
+     "ko": "황위가 12일 비면 전쟁이 다시 시작됩니다",
+     "en": "If the throne stays empty for 12 days, the war returns"
+    },
+    {
+     "ko": "시놉시스·인물·10화 구성·OST는 작품 설명 페이지에서 볼 수 있습니다",
+     "en": "Synopsis, characters, episodes and OST are on the story page"
+    }
+   ],
+   "scripts": [
+    {
+     "name": {
+      "ko": "시즌1 10화 구성안",
+      "en": "Season 1 outline (10 episodes)"
+     },
+     "ver": "v1",
+     "date": "2026-12-17"
+    },
+    {
+     "name": {
+      "ko": "1화 촬영대본",
+      "en": "Episode 1 shooting script"
+     },
+     "ver": "v1.1",
+     "date": "2026-12"
+    }
+   ],
+   "page": "story-black-crown.html",
+   "pageLabel": {
+    "ko": "작품 설명 보기",
+    "en": "Read the story page"
+   }
   }
  ]
 }
