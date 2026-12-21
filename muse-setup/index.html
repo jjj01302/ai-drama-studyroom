@@ -1,49 +1,277 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="description" content="나만의 Muse 세팅법 — 복사해서 바로 쓰는 프롬프트 모음. Creed AI Studio"/>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<script>(function(){try{var q=(location.search.match(/[?&]lang=(ko|en)/)||[])[1];if(q)localStorage.setItem('creedLang',q);var l=q||localStorage.getItem('creedLang')||((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en');if(l==='en')document.documentElement.classList.add('en');document.documentElement.lang=l}catch(e){}})()</script>
+<script>window.TT={"ko":'나만의 Muse 세팅법 — Creed AI Studio',"en":'Set Up Your Own Muse — Creed AI Studio'};</script>
 <title>나만의 Muse 세팅법 — Creed AI Studio</title>
+<meta name="description" content="실제로 매일 돌리는 Muse 비서 세팅 그대로. 쇼츠 제작·메일 정리·댓글 응대·공간 만들기·채널 운영 프롬프트를 복사해서 대괄호만 바꿔 쓰세요. Creed AI Studio" />
+<link rel="canonical" href="https://creedshot.com/muse-setup/" />
+<meta property="og:site_name" content="Creed AI Studio" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="나만의 Muse 세팅법 — Creed AI Studio" />
+<meta property="og:description" content="실제로 매일 돌리는 Muse 비서 세팅 그대로. 쇼츠 제작·메일 정리·댓글 응대·공간 만들기·채널 운영 프롬프트를 복사해서 대괄호만 바꿔 쓰세요. Creed AI Studio" />
+<meta property="og:url" content="https://creedshot.com/muse-setup/" />
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
-body{margin:0;font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;background:#0c1018;color:#eef2fa;line-height:1.65}
-.wrap{max-width:880px;margin:0 auto;padding:36px 18px 64px}
-.brand{font-weight:800;letter-spacing:.14em;font-size:.78rem;color:#a7b3c9}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15}
-.lead{color:#a7b3c9;font-size:1.08rem}
-.card{background:#161d2c;border:1px solid #2a3650;border-radius:18px;padding:22px;margin:18px 0}
-.prompt{background:#0a0f1a;border:1px solid #2a3650;border-radius:12px;padding:14px;white-space:pre-wrap;word-break:keep-all}
-button{background:#6d28d9;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;margin-top:10px}
-a{color:#c4b5fd}.point{color:#a7b3c9}
-</style></head><body><main class="wrap">
-<div class="brand">CREED AI STUDIO</div>
-<h1>나만의 Muse 세팅법</h1>
-<p class="lead">실제 사용 사례 기반. 아래 프롬프트를 복사해서 뮤즈에게 그대로 보내면 됩니다.</p>
-<section class="card"><h2>1. 쇼츠 제작 자동화</h2>
-<div class="prompt" id="p1">요즘 핫한 이슈로 쇼츠 만들어서 유튜브 올려줘. 내 채널 주제에 해당되는 쇼츠로. 주제 후보 먼저 보여주고, 내가 고른 걸로 만들어. 음성은 제대로 된 걸로 검수하고, 글씨는 안전영역 안에 넣어. 올리기 전에 먼저 보여줘.</div>
-<button onclick="copyText('p1',this)">프롬프트 복사</button>
-<p class="point">포인트: 주제 후보 → 제작 → 업로드 전 검수.</p></section>
-<section class="card"><h2>2. 메일 자동 정리</h2>
-<div class="prompt" id="p2">필요 없는 메일 다 지워줘, 특히 광고. 항공권·영수증·구독 확인·업무 메일은 남겨. 처음 한 번은 지울 목록을 먼저 보여주고, 매일 아침 자동으로 해줘. 애매한 건 확인 필요로 따로 모아줘.</div>
-<button onclick="copyText('p2',this)">프롬프트 복사</button>
-<p class="point">포인트: 삭제 기준을 명확히. 중요한 메일은 보호합니다.</p></section>
-<section class="card"><h2>3. 댓글 응대 자동화</h2>
-<div class="prompt" id="p3">댓글에 「적용」 남긴 사람에게 세팅법 링크를 답글로 보내줘. 같은 사람에게는 한 번만. 답글을 실제로 달았을 때만 나한테 보고해줘.</div>
-<button onclick="copyText('p3',this)">프롬프트 복사</button>
-<p class="point">포인트: 키워드 댓글에 링크 답글 자동. 실제 결과만 보고받기.</p></section>
-<section class="card"><h2>4. 공간(Space) 만들기</h2>
-<div class="prompt" id="p4">유튜브 성과보고 공간 만들어줘. 내 채널들의 구독자·조회수를 한눈에 보고, 매일 아침 자동으로 새로고침되게 해줘.</div>
-<button onclick="copyText('p4',this)">프롬프트 복사</button>
-<p class="point">포인트: 대시보드, AI 단톡방 같은 앱을 말로 제작합니다. 단톡방 가이드는 <a href="/ai-dantogbang">여기</a>.</p></section>
-<section class="card"><h2>5. 채널 운영</h2>
-<div class="prompt" id="p5">내 유튜브 채널 설명·키워드 수정안을 현재와 비교표로 만들어줘. 내가 승인한 채널만 바꿔줘. 인스타 계정 진단이랑 릴스 24시간 성과 비교도 해줘.</div>
-<button onclick="copyText('p5',this)">프롬프트 복사</button>
-<p class="point">포인트: 수정안은 먼저 보고, 승인한 것만 적용합니다.</p></section>
-<section class="card"><h2>6. 세팅 원칙</h2><ul>
-<li>한 줄로 짧게 시키기 — 의도는 뮤즈가 읽습니다</li>
-<li>기본 규칙은 한 번 저장해두고, 그다음부터는 짧게 명령하기</li>
-<li>결과 먼저 보여달라 하기 (업로드·전송 전 검수)</li>
-<li>중간 상황 보고는 끄고 실제 결과만 받기</li>
-<li>이름·아바타를 정해서 내 비서로 만들기</li></ul></section>
-<p>유튜브 <a href="https://www.youtube.com/@creed_ai_studio">Creed AI Studio</a> · 인스타 @creed_oh · 홈페이지 <a href="https://creedshot.com">creedshot.com</a></p>
-</main><script>
-function copyText(id,btn){navigator.clipboard.writeText(document.getElementById(id).innerText).then(()=>{btn.textContent='복사 완료!';setTimeout(()=>btn.textContent='프롬프트 복사',1600);});}
-</script></body></html>
+  button, a.btn, summary { min-height: 2.25rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+  * { box-sizing: border-box; }
+  :root{
+    --bg:#eef1f7; --bg2:#e2e8f3; --card:#ffffff; --card2:#f6f8fc;
+    --ink:#141a26; --sub:#4b5870; --line:#d7deeb;
+    --neo:#d97706; --neo-bg:#fef3c7;
+    --claude:#c2410c; --claude-bg:#ffedd5;
+    --codex:#0f766e; --codex-bg:#ccfbf1;
+    --gemini:#2563eb; --gemini-bg:#dbeafe;
+    --all:#6d28d9; --all-bg:#ede9fe;
+    --me:#1d4ed8; --me-bg:#dbeafe;
+    --code-bg:#111827; --code-ink:#e5e7eb;
+    --shadow:0 10px 30px rgba(20,30,60,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1018; --bg2:#111827; --card:#161d2c; --card2:#1b2436;
+      --ink:#eef2fa; --sub:#a7b3c9; --line:#2a3650;
+      --neo:#fbbf24; --neo-bg:#3a2c07;
+      --claude:#fb923c; --claude-bg:#3d2008;
+      --codex:#2dd4bf; --codex-bg:#06302b;
+      --gemini:#60a5fa; --gemini-bg:#12294d;
+      --all:#c4b5fd; --all-bg:#2b1b52;
+      --me:#93c5fd; --me-bg:#172f5c;
+      --code-bg:#0a0f1a; --code-ink:#e5e7eb;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:linear-gradient(180deg,var(--bg2),var(--bg) 420px);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;
+    line-height:1.65; word-break:keep-all; overflow-wrap:anywhere;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:28px 18px 64px}
+  .brand{font-weight:800;letter-spacing:.14em;font-size:.78rem;color:var(--sub);text-transform:uppercase}
+  .brand b{color:var(--all)}
+  h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.15;margin:10px 0 12px;letter-spacing:-.02em}
+  h1 .hl{color:var(--all)}
+  .lead{font-size:1.08rem;color:var(--sub);margin:0 0 22px;max-width:42em}
+  .lead strong{color:var(--ink)}
+  /* chat mock */
+  .phone{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:18px 16px 14px;margin:0 0 22px}
+  .phone-head{display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:14px;font-weight:700}
+  .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;flex:none}
+  .phone-head span{color:var(--sub);font-weight:500;font-size:.88rem}
+  .msg{max-width:86%;margin:0 0 12px}
+  .msg .who{font-size:.78rem;font-weight:800;margin:0 0 4px 4px}
+  .msg .bubble{padding:10px 14px;border-radius:16px;font-size:.96rem;background:var(--card2);border:1px solid var(--line)}
+  .msg.me{margin-left:auto}
+  .msg.me .who{text-align:right;margin-right:4px;color:var(--me)}
+  .msg.me .bubble{background:var(--me-bg);border-color:transparent;border-bottom-right-radius:4px}
+  .msg.neo .who{color:var(--neo)} .msg.neo .bubble{background:var(--neo-bg);border-color:transparent;border-bottom-left-radius:4px}
+  .msg.claude .who{color:var(--claude)} .msg.claude .bubble{background:var(--claude-bg);border-color:transparent;border-bottom-left-radius:4px}
+  .msg.codex .who{color:var(--codex)} .msg.codex .bubble{background:var(--codex-bg);border-color:transparent;border-bottom-left-radius:4px}
+  .mention{font-weight:800;color:var(--all)}
+  .phone-note{color:var(--sub);font-size:.88rem;margin:2px 4px 4px}
+  /* nav */
+  nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  nav.toc a{display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem}
+  nav.toc a:hover{border-color:var(--all);color:var(--all)}
+  section{margin-top:44px}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:.12em;color:var(--all);text-transform:uppercase;margin:0 0 4px}
+  h2{font-size:1.55rem;line-height:1.3;margin:0 0 12px;letter-spacing:-.01em}
+  h3{font-size:1.08rem;margin:26px 0 8px}
+  p{margin:0 0 12px}
+  .sub{color:var(--sub)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+  /* role cards */
+  .roles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  @media (max-width:620px){ .roles{grid-template-columns:1fr} .msg{max-width:94%} }
+  .role{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+  .role .tag{display:inline-block;font-weight:800;font-size:.82rem;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+  .role h3{margin:0 0 6px;font-size:1.05rem}
+  .role p{color:var(--sub);font-size:.95rem;margin:0 0 8px}
+  .role .say{font-size:.92rem;margin:0}
+  .role .say b{color:var(--ink)}
+  .tag.neo{color:var(--neo);background:var(--neo-bg)} .tag.claude{color:var(--claude);background:var(--claude-bg)}
+  .tag.codex{color:var(--codex);background:var(--codex-bg)} .tag.gemini{color:var(--gemini);background:var(--gemini-bg)}
+  .tag.all{color:var(--all);background:var(--all-bg)}
+  /* prompt block */
+  .prompt{margin:14px 0 18px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--code-bg)}
+  .prompt-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px 10px 16px;background:rgba(255,255,255,.06);color:#cbd5e1;font-size:.86rem;font-weight:700}
+  .copy-btn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px;border:0;border-radius:999px;background:#6d28d9;color:#fff;font:inherit;font-weight:700;font-size:.88rem;cursor:pointer;transition:background .15s}
+  .copy-btn:hover{background:#7c3aed}
+  .copy-btn.done{background:#15803d}
+  .prompt pre{margin:0;padding:16px;color:var(--code-ink);font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.93rem;line-height:1.7;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+  /* steps */
+  ol.steps{list-style:none;counter-reset:step;margin:14px 0;padding:0;display:grid;gap:10px}
+  ol.steps li{counter-increment:step;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+  ol.steps li::before{content:counter(step);position:absolute;left:14px;top:13px;width:30px;height:30px;border-radius:50%;background:var(--all-bg);color:var(--all);font-weight:800;display:flex;align-items:center;justify-content:center}
+  ol.steps b{display:block;margin-bottom:2px}
+  ol.steps span{color:var(--sub);font-size:.95rem}
+  ul.plain{margin:10px 0;padding-left:1.2em}
+  ul.plain li{margin:0 0 8px}
+  ul.plain li::marker{color:var(--all)}
+  /* mention list */
+  .mentions{display:grid;gap:10px;margin:14px 0}
+  .mention-row{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px}
+  .mention-row code{flex:none;font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:800;font-size:.95rem;padding:3px 10px;border-radius:8px;background:var(--card2);border:1px solid var(--line)}
+  .mention-row p{margin:2px 0 0;color:var(--sub);font-size:.95rem}
+  .mention-row p b{color:var(--ink)}
+  @media (max-width:480px){ .mention-row{flex-direction:column;gap:6px} }
+  /* login */
+  .login-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+  @media (max-width:720px){ .login-grid{grid-template-columns:1fr} }
+  .login{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+  .login h3{margin:8px 0 6px}
+  .login p{color:var(--sub);font-size:.94rem;margin:0}
+  .login .cmd{display:block;margin-top:10px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.92rem;font-weight:600}
+  .warn{background:var(--neo-bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:.96rem}
+  .warn b{color:var(--neo)}
+  /* use cases */
+  .uses{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  @media (max-width:620px){ .uses{grid-template-columns:1fr} }
+  .use{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+  .use h3{margin:0 0 6px}
+  .use p{color:var(--sub);font-size:.95rem;margin:0}
+  .use .flow{margin-top:10px;font-size:.9rem;font-weight:700;color:var(--all)}
+  /* caution */
+  .caution{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 18px}
+  .caution li{padding:10px 0;margin:0;border-bottom:1px solid var(--line)}
+  .caution li:last-child{border-bottom:0}
+  ul.caution{list-style:none;padding-left:18px;padding-right:18px}
+  .caution b{color:var(--ink)}
+  /* summary + footer */
+  .summary{margin-top:48px;background:var(--all-bg);border-radius:20px;padding:26px 22px;text-align:center}
+  .summary p{font-size:1.15rem;font-weight:700;line-height:1.6;margin:0}
+  footer{margin-top:34px;text-align:center;color:var(--sub);font-size:.95rem}
+  footer .links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+  footer a.btn{display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700}
+  footer a.btn:hover{border-color:var(--all);color:var(--all)}
+  .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,16px);background:#15803d;color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:10;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  html.en [data-l="ko"],html:not(.en) [data-l="en"]{display:none!important}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .topbar a.home{color:var(--sub);text-decoration:none;font-weight:700;font-size:.85rem}
+  .langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+  .langsw button{border:0;background:transparent;color:var(--sub);font:inherit;font-weight:700;font-size:.85rem;padding:6px 14px;cursor:pointer;min-height:34px}
+  .langsw button.on{background:var(--all);color:#fff}
+  mark.ph{background:var(--all-bg);color:var(--all);border-radius:4px;padding:0 3px;font-weight:700}
+  .prompt pre mark.ph{background:rgba(196,181,253,.18);color:#d8ccff}
+  .point{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--all);border-radius:12px;padding:12px 16px;color:var(--sub);font-size:.96rem;margin:10px 0 0}
+  .point b{color:var(--ink)}
+
+  .hero{display:flex;align-items:center;gap:18px;margin-top:18px}
+  .hero .cat{flex:none;width:96px;height:96px}
+  @media (max-width:480px){.hero .cat{width:72px;height:72px}}
+  .hero h1{margin:4px 0 0}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+  .act{min-height:42px;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+  .act.primary{background:#6d28d9;border-color:#6d28d9;color:#fff}
+  .act.primary.done{background:#15803d;border-color:#15803d}
+  .act[aria-pressed="true"]{border-color:var(--all);color:var(--all)}
+  .act .m-all{display:none} body.one .act .m-all{display:inline} body.one .act .m-one{display:none}
+  nav.toc a b{color:var(--all)}
+  body.one section.msec{display:none} body.one section.msec.active{display:block}
+  body.one nav.toc a.active{background:var(--all);border-color:var(--all);color:#fff} body.one nav.toc a.active b{color:#fff}
+  .tbl{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+  .tbl table{border-collapse:collapse;width:100%;font-size:.96rem}
+  .tbl th,.tbl td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+  .tbl thead th{background:var(--all-bg);color:var(--all);font-size:.88rem}
+  .tbl tbody th{width:34%;font-weight:700}
+  .tbl td{color:var(--sub)}
+  .sub.more{margin-top:12px}
+  .sub.more a{color:var(--all);font-weight:700}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="topbar"><a class="home" href="https://creedshot.com/">← creedshot.com</a><div class="langsw" role="group" aria-label="Language"><button type="button" data-setlang="ko">한국어</button><button type="button" data-setlang="en">EN</button></div></div>
+
+<div class="hero"><svg class="cat" viewBox="0 0 120 120" role="img" aria-label="검은 고양이 뮤즈 — Creed AI Studio의 Muse 비서 캐릭터"><circle cx="60" cy="60" r="58" fill="var(--all-bg)"/><path d="M28 44 L34 14 L52 34 Z M92 44 L86 14 L68 34 Z" fill="#111"/><ellipse cx="60" cy="64" rx="36" ry="32" fill="#111"/><ellipse cx="46" cy="60" rx="7" ry="9" fill="#facc15"/><ellipse cx="74" cy="60" rx="7" ry="9" fill="#facc15"/><ellipse cx="46" cy="61" rx="2.2" ry="7" fill="#111"/><ellipse cx="74" cy="61" rx="2.2" ry="7" fill="#111"/><path d="M56 74 L64 74 L60 79 Z" fill="#f9a8d4"/><path d="M20 72 L40 74 M20 80 L40 78 M100 72 L80 74 M100 80 L80 78" stroke="#555" stroke-width="1.6"/></svg><div>
+<p class="brand"><b>Creed AI Studio</b> · <span data-l="ko">가이드</span><span data-l="en">Guide</span></p>
+<h1><span data-l="ko">나만의 <span class='hl'>Muse</span> 세팅법</span><span data-l="en">Set Up Your Own <span class='hl'>Muse</span></span></h1>
+</div></div>
+<p class="lead" data-l="ko">이론이 아니라 실제로 매일 돌리고 있는 세팅 그대로예요. 아래 프롬프트를 복사해서 <strong>대괄호 [ ] 부분만 내 정보로 바꾸면</strong>, 여러분 것도 됩니다.</p><p class="lead" data-l="en">This isn’t theory. It’s the exact setup we run every day. Copy the prompts below and <strong>replace only the parts in brackets [ ] with your own details</strong>, and it’s yours.</p>
+<div class="actions">
+<button class="act primary" type="button" id="copyAll"><span data-l="ko">프롬프트 전부 복사</span><span data-l="en">Copy all prompts</span></button>
+<button class="act" type="button" id="oneMode" aria-pressed="false"><span class="m-one"><span data-l="ko">하나씩 보기</span><span data-l="en">One at a time</span></span><span class="m-all"><span data-l="ko">전체 보기</span><span data-l="en">Show all</span></span></button>
+</div>
+<nav class="toc" aria-label="목차"><a href="#shorts" data-sec="shorts"><b>01</b>&nbsp;<span data-l="ko">쇼츠 제작</span><span data-l="en">Shorts</span></a><a href="#mail" data-sec="mail"><b>02</b>&nbsp;<span data-l="ko">메일 정리</span><span data-l="en">Email</span></a><a href="#comments" data-sec="comments"><b>03</b>&nbsp;<span data-l="ko">댓글 응대</span><span data-l="en">Comments</span></a><a href="#space" data-sec="space"><b>04</b>&nbsp;<span data-l="ko">공간 만들기</span><span data-l="en">Spaces</span></a><a href="#channel" data-sec="channel"><b>05</b>&nbsp;<span data-l="ko">채널 운영</span><span data-l="en">Channels</span></a><a href="#principles" data-sec="principles"><b>06</b>&nbsp;<span data-l="ko">세팅 원칙</span><span data-l="en">Principles</span></a><a href="#trouble" data-sec="trouble"><b>07</b>&nbsp;<span data-l="ko">잘 안 될 때</span><span data-l="en">Troubleshooting</span></a></nav>
+<section id="shorts" class="msec"><p class="kicker">01</p><h2><span data-l="ko">쇼츠 제작 자동화</span><span data-l="en">Automate Shorts production</span></h2><p class="sub"><span data-l="ko">주제 후보부터 받아서, 승인 후 업로드까지</span><span data-l="en">From topic ideas to upload, after your approval</span></p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">그대로 복사해서 쓰세요</span><span data-l="en">Copy and use as is</span></span><button class="copy-btn" type="button" data-copy="m1"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m1-ko" data-l="ko">최근 7일 안에 화제가 된 <mark class="ph">[채널 주제: 예) AI 도구·자동화]</mark> 이슈로 쇼츠 주제 후보 3개를 먼저 보여줘. 내가 고른 주제로 30초 이내 세로 쇼츠를 만들어줘. 첫 3초에 강한 훅을 넣고, 자막은 화면 중앙 안전영역 안에, 내 캐릭터 이미지를 전 장면에 넣어줘. 음성은 자연스러운 한국어 내레이션으로, 고유명사 발음을 확인해줘. 업로드 전에 완성본과 제목·설명·해시태그를 먼저 보여주고, 내가 승인하면 유튜브에 올려줘.</pre><pre id="m1-en" data-l="en">First show me 3 Shorts topic ideas based on issues that trended in the last 7 days about <mark class="ph">[channel topic: e.g. AI tools &amp; automation]</mark>. Make a vertical Short under 30 seconds on the topic I pick. Put a strong hook in the first 3 seconds, keep captions inside the center safe area, and include my character image in every scene. Use natural English narration and double-check how proper nouns are pronounced. Before uploading, show me the finished video plus the title, description and hashtags, and upload it to YouTube only after I approve.</pre></div><p class="point" data-l="ko"><b>포인트:</b> “핫한 이슈로 만들어줘”만 하면 채널과 안 맞는 주제가 나와요. 기간(최근 7일)·채널 주제·후보 3개를 못 박고, 주제는 내가 고르는 게 핵심이에요. 음성 기준까지 적어두면 검수가 훨씬 빨라져요.</p><p class="point" data-l="en"><b>Tip:</b> Just saying “make one about a hot issue” gets you topics that don’t fit your channel. Pin down the period (last 7 days), your channel topic and 3 candidates, and pick the topic yourself. Writing down your voice standard too makes review much faster.</p></section><section id="mail" class="msec"><p class="kicker">02</p><h2><span data-l="ko">메일 자동 정리</span><span data-l="en">Automatic email cleanup</span></h2><p class="sub"><span data-l="ko">지우지 말고 옮기기 — 복구할 수 있게</span><span data-l="en">Move, don’t delete — so you can always recover</span></p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">그대로 복사해서 쓰세요</span><span data-l="en">Copy and use as is</span></span><button class="copy-btn" type="button" data-copy="m2"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m2-ko" data-l="ko">광고·프로모션·만료된 로그인 알림 메일은 휴지통으로 옮겨줘. 완전 삭제는 하지 마. 항공권·영수증·구독 확인·업무 메일은 남기고, 판단이 애매한 건 ‘확인 필요’ 폴더로 옮겨줘. 첫 실행 때는 옮길 메일 목록을 먼저 보여주고 내 확인을 받은 뒤에 실행해줘. 그다음부터는 매일 아침 자동으로 하고, 옮긴 개수만 요약해서 알려줘.</pre><pre id="m2-en" data-l="en">Move ads, promotions and expired sign-in alerts to the trash. Never delete anything permanently. Keep flight tickets, receipts, subscription confirmations and work emails, and move anything you’re unsure about to a ‘Needs review’ folder. On the first run, show me the list of emails you’ll move and wait for my OK before doing it. After that, do it automatically every morning and just tell me how many you moved.</pre></div><p class="point" data-l="ko"><b>포인트:</b> 삭제가 아니라 휴지통 이동이라 잘못 지워도 복구돼요. 첫 실행 때 목록을 확인하면 삭제 기준이 내 취향대로 잡히고, 애매한 메일은 ‘확인 필요’ 폴더에 따로 모여요.</p><p class="point" data-l="en"><b>Tip:</b> Because it moves mail to the trash instead of deleting it, mistakes can be undone. Checking the list on the first run tunes the rules to your taste, and borderline emails collect in a separate ‘Needs review’ folder.</p></section><section id="comments" class="msec"><p class="kicker">03</p><h2><span data-l="ko">댓글 응대 자동화</span><span data-l="en">Automate comment replies</span></h2><p class="sub"><span data-l="ko">키워드 댓글에 정해진 답글을, 한 사람당 한 번만</span><span data-l="en">A set reply to keyword comments, once per person</span></p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">그대로 복사해서 쓰세요</span><span data-l="en">Copy and use as is</span></span><button class="copy-btn" type="button" data-copy="m3"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m3-ko" data-l="ko"><mark class="ph">[게시물 링크]</mark>의 댓글을 확인해서 ‘적용’이라고 쓴 사람에게만 아래 답글을 달아줘.
+답글: “세팅법 정리본이에요. 복사해서 바로 쓰실 수 있어요 → <mark class="ph">[링크]</mark>”
+같은 사람에게는 한 번만 달고, 이미 답글을 단 사람은 건너뛰어줘. 보고는 건건이 하지 말고 하루 한 번, 답글 단 인원수만 요약해서 알려줘.</pre><pre id="m3-en" data-l="en">Check the comments on <mark class="ph">[post link]</mark> and reply only to people who wrote ‘apply’, with the reply below.
+Reply: “Here’s the setup guide. You can copy it and use it right away → <mark class="ph">[link]</mark>”
+Reply only once per person, and skip anyone you’ve already replied to. Don’t report each one; once a day, just tell me how many people you replied to.</pre></div><p class="point" data-l="ko"><b>포인트:</b> 대상 게시물·답글 문구·링크를 정확히 적어줘야 엉뚱한 답글이 안 달려요. “한 사람당 한 번”과 “하루 한 번 요약”을 넣으면 중복 답글과 알림 피로가 사라져요.</p><p class="point" data-l="en"><b>Tip:</b> Spell out the exact post, reply text and link so no odd replies go out. Adding “once per person” and “one summary a day” removes duplicate replies and notification fatigue.</p></section><section id="space" class="msec"><p class="kicker">04</p><h2><span data-l="ko">공간(Space) 만들기</span><span data-l="en">Build a Space</span></h2><p class="sub"><span data-l="ko">대시보드도, AI 단톡방도 말로 제작</span><span data-l="en">Dashboards and AI group chats, built just by asking</span></p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">성과 대시보드</span><span data-l="en">Performance dashboard</span></span><button class="copy-btn" type="button" data-copy="m4a"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m4a-ko" data-l="ko">유튜브 성과보고 공간 만들어줘. 채널별 구독자 수, 최근 7일·28일 조회수, 영상별 조회수 상위 5개, 구독자 증감을 보여주고 전주 대비 변화도 표시해줘. 매일 아침 자동으로 새로고침해줘.</pre><pre id="m4a-en" data-l="en">Build a YouTube performance report space. Show subscribers per channel, views for the last 7 and 28 days, the top 5 videos by views, and subscriber gains or losses, with the change versus last week. Refresh it automatically every morning.</pre></div><div class="prompt"><div class="prompt-head"><span><span data-l="ko">AI 단톡방</span><span data-l="en">AI group chat</span></span><button class="copy-btn" type="button" data-copy="m4b"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m4b-ko" data-l="ko">AI 단톡방 만들어줘. 클로드 코드와 코덱스를 한 방에 초대하고, @all로 한 번에 물을 수 있게 해줘. 각자 자기 이름으로 답하게 해줘.</pre><pre id="m4b-en" data-l="en">Build an AI group chat. Invite Claude Code and Codex into one room, let me ask everyone at once with @all, and have each one answer under its own name.</pre></div><p class="point" data-l="ko"><b>포인트:</b> “성과 공간 만들어줘”만 하면 쓸모없는 숫자가 잔뜩 나와요. 볼 지표와 기간(7일·28일, 상위 5개)을 지정하면 매일 열어보는 대시보드가 돼요.</p><p class="point" data-l="en"><b>Tip:</b> Just asking for “a performance space” fills it with useless numbers. Name the metrics and periods (7 and 28 days, top 5) and it becomes a dashboard you actually open every day.</p><p class="sub more" data-l="ko">단톡방을 제대로 만들고 운영하는 방법은 <a href="/ai-dantogbang/">AI 단톡방 제작·운영 가이드</a>에 정리해 뒀어요.</p><p class="sub more" data-l="en">For the full build and run guide, see the <a href="/ai-dantogbang/">AI Group Chat guide</a>.</p></section><section id="channel" class="msec"><p class="kicker">05</p><h2><span data-l="ko">채널 운영</span><span data-l="en">Channel management</span></h2><p class="sub"><span data-l="ko">현재 vs 수정안 표로 비교하고, 승인한 것만 반영</span><span data-l="en">Compare current vs proposed in a table, apply only what you approve</span></p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">그대로 복사해서 쓰세요</span><span data-l="en">Copy and use as is</span></span><button class="copy-btn" type="button" data-copy="m5"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m5-ko" data-l="ko">내 유튜브 채널 <mark class="ph">[채널명들]</mark>의 현재 설명·키워드를 먼저 보여주고, 수정안을 ‘현재 | 수정안’ 표로 나란히 비교해줘. 내가 승인한 채널만 실제로 반영하고, 승인하지 않은 채널은 건드리지 마.</pre><pre id="m5-en" data-l="en">First show me the current description and keywords of my YouTube channels <mark class="ph">[channel names]</mark>, then compare your proposed changes side by side in a ‘Current | Proposed’ table. Apply changes only to the channels I approve, and leave the others untouched.</pre></div><p class="point" data-l="ko"><b>포인트:</b> 수정안만 받으면 뭐가 바뀌는지 몰라요. 현재와 나란히 비교하면 채널별로 골라 승인할 수 있어요. 인스타 계정 진단, 릴스 성과 비교(24시간 조회수·이탈률)도 같은 방식으로 맡기면 돼요.</p><p class="point" data-l="en"><b>Tip:</b> A proposal alone doesn’t show what changes. Side by side with the current version, you can approve channel by channel. Instagram account checkups and Reels comparisons (24-hour views, drop-off rate) work the same way.</p></section><section id="principles" class="msec"><p class="kicker">06</p><h2><span data-l="ko">세팅 원칙</span><span data-l="en">Setup principles</span></h2><p class="sub"><span data-l="ko">기본 규칙은 한 번 저장하고, 그다음엔 짧게</span><span data-l="en">Save the base rules once, then keep it short</span></p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">처음 한 번만 — 기본 규칙 저장</span><span data-l="en">Only once — save your base rules</span></span><button class="copy-btn" type="button" data-copy="m6"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="m6-ko" data-l="ko">아래를 내 기본 규칙으로 기억해줘.
+① 업로드·전송·삭제처럼 되돌리기 어려운 일은 실행 전에 결과를 먼저 보여주고 내 승인을 받아.
+② 중간 보고는 하지 말고, 판매·완료 같은 실제 결과만 알려줘.
+③ 쇼츠 자막은 안전영역 안에 넣고 캐릭터 이미지를 포함해줘.
+④ 애매하면 임의로 정하지 말고 후보를 보여주고 물어봐.</pre><pre id="m6-en" data-l="en">Remember the following as my base rules.
+① For anything hard to undo, like uploading, sending or deleting, show me the result first and get my approval before doing it.
+② No progress updates; only tell me real results, like a sale or a finished task.
+③ Keep Shorts captions inside the safe area and include my character image.
+④ If something is unclear, don’t decide on your own; show me options and ask.</pre></div><div class="uses"><div class="use"><h3 data-l="ko">기본 규칙은 한 번만 저장하기</h3><h3 data-l="en">Save your base rules once</h3><p data-l="ko">위 프롬프트 한 번이면, 매번 길게 설명하지 않아도 돼요.</p><p data-l="en">One run of the prompt above and you never have to explain at length again.</p></div><div class="use"><h3 data-l="ko">그다음엔 한 줄로 짧게 시키기</h3><h3 data-l="en">Then ask in one short line</h3><p data-l="ko">규칙이 저장돼 있으니 “쇼츠 올려줘” 한 줄이면 충분해요.</p><p data-l="en">With the rules saved, “post a Short” is all you need to say.</p></div><div class="use"><h3 data-l="ko">기준은 숫자로 말하기</h3><h3 data-l="en">Use numbers for standards</h3><p data-l="ko">“최근 7일”, “후보 3개”, “30초 이내”처럼요. 모호함이 사라져요.</p><p data-l="en">Like “last 7 days”, “3 candidates”, “under 30 seconds”. Ambiguity disappears.</p></div><div class="use"><h3 data-l="ko">승인 게이트 두기</h3><h3 data-l="en">Keep an approval gate</h3><p data-l="ko">업로드·삭제 전 확인 한 번이 사고를 막아요.</p><p data-l="en">One check before uploading or deleting prevents accidents.</p></div><div class="use"><h3 data-l="ko">이름·아바타 정해서 내 비서로 만들기</h3><h3 data-l="en">Give it a name and avatar</h3><p data-l="ko">저희 비서는 검은 고양이 「뮤즈」예요.</p><p data-l="en">Ours is a black cat called “Muse”.</p></div></div></section><section id="trouble" class="msec"><p class="kicker">07</p><h2><span data-l="ko">잘 안 될 때</span><span data-l="en">When it doesn’t work</span></h2><p class="sub"><span data-l="ko">자주 겪는 문제와 한 줄 해결법</span><span data-l="en">Common problems and one-line fixes</span></p><div class="tbl" data-l="ko"><table><thead><tr><th scope="col">이런 문제</th><th scope="col">이렇게 고치세요</th></tr></thead><tbody><tr><th scope="row">주제가 채널과 안 맞아요</th><td>주제 후보 3개를 먼저 받아 고르세요. 채널 주제를 대괄호에 구체적으로 적을수록 정확해져요.</td></tr><tr><th scope="row">음성 발음이 어색해요</th><td>“고유명사 발음 확인해줘”를 넣고, 업로드 전 완성본을 꼭 들어보세요.</td></tr><tr><th scope="row">중요한 메일이 사라졌어요</th><td>완전 삭제 대신 휴지통으로 옮기게 하세요. 애매한 메일은 ‘확인 필요’ 폴더로 분리하면 복구할 수 있어요.</td></tr><tr><th scope="row">같은 사람에게 답글이 중복돼요</th><td>“같은 사람에게는 한 번만, 이미 단 사람은 건너뛰어줘”를 프롬프트에 명시하세요.</td></tr><tr><th scope="row">알림이 너무 자주 와요</th><td>보고 방식을 “하루 한 번 요약만”으로 바꾸세요. 실제 결과만 받도록 기본 규칙에 저장해두면 더 좋아요.</td></tr><tr><th scope="row">수정안이 마음에 안 들어요</th><td>현재 vs 수정안 표로 받아 채널별로 승인하세요. 승인 안 한 채널은 그대로 남아요.</td></tr></tbody></table></div><div class="tbl" data-l="en"><table><thead><tr><th scope="col">Problem</th><th scope="col">How to fix it</th></tr></thead><tbody><tr><th scope="row">Topics don’t fit my channel</th><td>Get 3 topic ideas first and pick one. The more specific your channel topic in the brackets, the more accurate it gets.</td></tr><tr><th scope="row">The voice mispronounces words</th><td>Add “check how proper nouns are pronounced” and always listen to the final cut before uploading.</td></tr><tr><th scope="row">An important email disappeared</th><td>Have it move mail to the trash instead of deleting it. Sending borderline emails to a ‘Needs review’ folder keeps them recoverable.</td></tr><tr><th scope="row">The same person gets duplicate replies</th><td>State “once per person, skip anyone already replied to” in the prompt.</td></tr><tr><th scope="row">Too many notifications</th><td>Switch reporting to “one summary a day”. Even better, save “real results only” in your base rules.</td></tr><tr><th scope="row">I don’t like the proposed changes</th><td>Get a current vs proposed table and approve channel by channel. Channels you don’t approve stay as they are.</td></tr></tbody></table></div></section>
+<div class="summary"><p><span data-l="ko">기본 규칙은 한 번 저장하고,<br>그다음엔 한 줄로 짧게.<br>기준은 숫자로, 올리기 전엔 승인 한 번.</span><span data-l="en">Save your base rules once,<br>then ask in one short line.<br>Use numbers, and approve once before anything goes out.</span></p></div>
+
+<footer>
+  <p><strong>Creed AI Studio</strong> — <span data-l="ko">Claude 에이전트, 매일 실험 중</span><span data-l="en">Experimenting with Claude agents every day</span></p>
+  <div class="links">
+    <a class="btn" href="https://www.youtube.com/@creed_ai_studio" target="_blank" rel="noopener"><span data-l="ko">유튜브</span><span data-l="en">YouTube</span> Creed AI Studio</a>
+    <a class="btn" href="https://www.instagram.com/creed_oh" target="_blank" rel="noopener"><span data-l="ko">인스타</span><span data-l="en">Instagram</span> @creed_oh</a>
+    <a class="btn" href="https://creedshot.com" target="_blank" rel="noopener"><span data-l="ko">홈페이지</span><span data-l="en">Website</span> creedshot.com</a>
+  </div>
+  <p><a href="mailto:pil@creedshot.com">pil@creedshot.com</a></p>
+</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var H=document.documentElement;
+  function lang(){return H.classList.contains('en')?'en':'ko'}
+  function markLang(){document.querySelectorAll('[data-setlang]').forEach(function(b){b.classList.toggle('on',b.dataset.setlang===lang())});if(window.TT)document.title=TT[lang()]}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-setlang]');if(!b)return;var l=b.dataset.setlang;H.classList.toggle('en',l==='en');H.lang=l;try{localStorage.setItem('creedLang',l)}catch(x){}markLang()});
+  markLang();
+  var M={ko:{copy:'복사',done:'복사됨 ✓',ok:'프롬프트가 복사됐어요',all:'프롬프트 전부 복사됐어요',fail:'복사가 안 됐어요. 길게 눌러 직접 복사해주세요'},
+         en:{copy:'Copy',done:'Copied ✓',ok:'Prompt copied',all:'All prompts copied',fail:'Copy failed. Long-press to copy manually'}};
+  var toast=document.getElementById('toast'),tt=null;
+  function showToast(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},1800)}
+  function fallbackCopy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);return ok}
+  window.copyText=function(text,cb){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){cb(true)},function(){cb(fallbackCopy(text))})}else cb(fallbackCopy(text))};
+  window.creedToast=function(key){showToast(M[lang()][key])};
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.getAttribute('data-copy')+'-'+lang());if(!el)return;
+      copyText(el.textContent.trim(),function(ok){var m=M[lang()];
+        if(ok){btn.querySelector('[data-l="'+lang()+'"]').textContent=m.done;btn.classList.add('done');showToast(m.ok);
+          setTimeout(function(){btn.querySelector('[data-l="ko"]').textContent=M.ko.copy;btn.querySelector('[data-l="en"]').textContent=M.en.copy;btn.classList.remove('done')},1800)}
+        else showToast(m.fail)});
+    });
+  });
+})();
+
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section.msec'));
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  function show(id){secs.forEach(function(s){s.classList.toggle('active',s.id===id)});links.forEach(function(a){a.classList.toggle('active',a.dataset.sec===id)})}
+  var btn=document.getElementById('oneMode');
+  btn.addEventListener('click',function(){var on=document.body.classList.toggle('one');btn.setAttribute('aria-pressed',on);if(on)show((secs.find(function(s){return s.classList.contains('active')})||secs[0]).id)});
+  links.forEach(function(a){a.addEventListener('click',function(e){if(document.body.classList.contains('one')){e.preventDefault();show(a.dataset.sec)}})});
+  show(secs[0].id);
+  var all=document.getElementById('copyAll');
+  all.addEventListener('click',function(){
+    var en=document.documentElement.classList.contains('en');var parts=[];
+    secs.forEach(function(s){var pres=s.querySelectorAll('pre[data-l="'+(en?'en':'ko')+'"]');if(!pres.length)return;
+      var t=s.querySelector('h2 [data-l="'+(en?'en':'ko')+'"]').textContent;
+      parts.push('■ '+s.querySelector('.kicker').textContent+' '+t+'\n'+[].map.call(pres,function(p){return p.textContent.trim()}).join('\n\n'))});
+    copyText(parts.join('\n\n'),function(ok){creedToast(ok?'all':'fail');if(ok){all.classList.add('done');setTimeout(function(){all.classList.remove('done')},1800)}});
+  });
+})();
+</script>
+</body>
+</html>

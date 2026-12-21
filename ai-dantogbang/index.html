@@ -4,9 +4,17 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="AI들을 한 방에 모아 @all 한 줄로 시키는 AI 단톡방 제작·운영 가이드. 복사해서 바로 쓰는 프롬프트 포함. Creed AI Studio" />
-<link rel="icon" href="data:," />
+<script>(function(){try{var q=(location.search.match(/[?&]lang=(ko|en)/)||[])[1];if(q)localStorage.setItem('creedLang',q);var l=q||localStorage.getItem('creedLang')||((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en');if(l==='en')document.documentElement.classList.add('en');document.documentElement.lang=l}catch(e){}})()</script>
+<script>window.TT={"ko":'AI 단톡방 제작·운영 가이드 — Creed AI Studio',"en":'AI Group Chat Build & Run Guide — Creed AI Studio'};</script>
 <title>AI 단톡방 제작·운영 가이드 — Creed AI Studio</title>
+<meta name="description" content="AI들을 한 방에 모아 @all 한 줄로 시키는 AI 단톡방 제작·운영 가이드. 복사해서 바로 쓰는 프롬프트 포함. Creed AI Studio" />
+<link rel="canonical" href="https://creedshot.com/ai-dantogbang/" />
+<meta property="og:site_name" content="Creed AI Studio" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="AI 단톡방 제작·운영 가이드 — Creed AI Studio" />
+<meta property="og:description" content="AI들을 한 방에 모아 @all 한 줄로 시키는 AI 단톡방 제작·운영 가이드. 복사해서 바로 쓰는 프롬프트 포함. Creed AI Studio" />
+<meta property="og:url" content="https://creedshot.com/ai-dantogbang/" />
+<link rel="icon" href="/img/mark.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
   button, a.btn, summary { min-height: 2.25rem; }
@@ -146,281 +154,89 @@
   footer a.btn:hover{border-color:var(--all);color:var(--all)}
   .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,16px);background:#15803d;color:#fff;font-weight:700;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:10;box-shadow:var(--shadow)}
   .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  html.en [data-l="ko"],html:not(.en) [data-l="en"]{display:none!important}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .topbar a.home{color:var(--sub);text-decoration:none;font-weight:700;font-size:.85rem}
+  .langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+  .langsw button{border:0;background:transparent;color:var(--sub);font:inherit;font-weight:700;font-size:.85rem;padding:6px 14px;cursor:pointer;min-height:34px}
+  .langsw button.on{background:var(--all);color:#fff}
+  mark.ph{background:var(--all-bg);color:var(--all);border-radius:4px;padding:0 3px;font-weight:700}
+  .prompt pre mark.ph{background:rgba(196,181,253,.18);color:#d8ccff}
+  .point{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--all);border-radius:12px;padding:12px 16px;color:var(--sub);font-size:.96rem;margin:10px 0 0}
+  .point b{color:var(--ink)}
 </style>
 </head>
 <body>
 <main class="wrap">
+<div class="topbar"><a class="home" href="https://creedshot.com/">← creedshot.com</a><div class="langsw" role="group" aria-label="Language"><button type="button" data-setlang="ko">한국어</button><button type="button" data-setlang="en">EN</button></div></div>
 
-  <p class="brand"><b>Creed AI Studio</b> · 가이드</p>
-  <h1>AI 단톡방<br>제작·운영 가이드</h1>
-  <p class="lead">AI 창 세 개를 오가며 같은 말을 복붙하지 마세요. <strong>한 방에 모아두고 <span class="mention">@all</span> 한 줄로 시키면</strong> 각자 맡은 일을 해옵니다. 이 페이지의 프롬프트는 전부 복사해서 바로 쓰는 실제 문장입니다.</p>
-
-  <div class="phone" aria-label="AI 단톡방 예시 화면">
-    <div class="phone-head"><span class="dot"></span>AI 단톡방 <span>· 나, 뮤즈, 클로드 코드, 코덱스</span></div>
-    <div class="msg me"><p class="who">나</p><div class="bubble"><span class="mention">@all</span> 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만, 5줄 이내로 답해줘.</div></div>
-    <div class="msg neo"><p class="who">뮤즈 · 허브</p><div class="bubble">실행 순서부터 정리할게요. 업로드 전 승인 단계는 제가 맡겠습니다.</div></div>
-    <div class="msg claude"><p class="who">클로드 코드</p><div class="bubble">구현 방법은 이렇습니다. 파일 기준으로 스크립트 초안을 만들게요.</div></div>
-    <div class="msg codex"><p class="who">코덱스</p><div class="bubble">실패할 수 있는 지점 세 곳을 지적하겠습니다. 중복 업로드부터요.</div></div>
-    <p class="phone-note">질문은 한 번, 답은 같은 방에. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
-  </div>
-
-  <nav class="toc" aria-label="목차">
-    <a href="#what">AI 단톡방이 뭔가</a>
-    <a href="#make">제작 방법</a>
-    <a href="#login">로그인 연결</a>
-    <a href="#run">운영 방법</a>
-    <a href="#use">활용 예시</a>
-    <a href="#caution">주의점</a>
-  </nav>
-
-  <section id="what">
-    <p class="kicker">01 · 개념</p>
-    <h2>AI 단톡방이 뭔가</h2>
-    <p>AI 창을 여러 개 오가며 같은 말을 복붙하는 대신, AI들을 한 방에 모아두고 한 번만 말하면 각자 맡은 일을 해오는 구조입니다. 참가자는 나, 허브 AI(뮤즈), 클로드 코드, 코덱스. <span class="mention">@all</span> 한 줄이면 모두에게 동시에 묻고, 답은 같은 방에 말풍선으로 모입니다. 누가 한 말인지 이름과 색으로 구분됩니다.</p>
-    <p>핵심은 <strong>“누가 더 똑똑한가”가 아니라 “누가 뭘 맡는가”를 미리 정해두는 것</strong>입니다. 역할이 정해져 있으면 매번 설명을 복붙할 필요가 없어집니다.</p>
-
-    <div class="roles">
-      <div class="role">
-        <span class="tag neo">@muse · 허브</span>
-        <h3>허브 AI (뮤즈)</h3>
-        <p>전체 진행, 기억, 채널·메일·캘린더 같은 실제 실행, 결과 취합.</p>
-        <p class="say">시키는 말투: <b>“끝까지 해줘”</b>, <b>“결과만 알려줘”</b></p>
-      </div>
-      <div class="role">
-        <span class="tag claude">@claude</span>
-        <h3>클로드 코드</h3>
-        <p>코드 작성·수정, 프로젝트 파일 작업, 긴 문서 초안.</p>
-        <p class="say">시키는 말투: <b>“파일 기준으로 고쳐줘”</b></p>
-      </div>
-      <div class="role">
-        <span class="tag codex">@codex</span>
-        <h3>코덱스</h3>
-        <p>코드 리뷰, 다른 관점의 검토, 병렬로 대안 만들기.</p>
-        <p class="say">시키는 말투: <b>“틀린 곳만 지적해줘”</b></p>
-      </div>
-      <div class="role">
-        <span class="tag gemini">초대 가능</span>
-        <h3>제미나이</h3>
-        <p>로그인 연결 후 초대할 수 있습니다. 자료 조사·요약, 또 다른 관점 검토 담당으로 쓰면 좋습니다.</p>
-        <p class="say">연결 방법은 <a href="#login">아래 로그인 연결</a> 참고</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="make">
-    <p class="kicker">02 · 제작</p>
-    <h2>제작 방법 — 뮤즈에게 이 프롬프트를 복사해서 시키세요</h2>
-    <p class="sub">프롬프트 1 · 단톡방 자체를 만드는 프롬프트. 그대로 복사해서 뮤즈에게 보내면 됩니다.</p>
-
-    <div class="prompt">
-      <div class="prompt-head"><span>프롬프트 1 · 단톡방 만들기</span><button class="copy-btn" type="button" data-copy="p1">복사</button></div>
-      <pre id="p1">AI 단톡방 공간을 만들어줘.
+<p class="brand" style="margin-top:18px"><b>Creed AI Studio</b> · <span data-l="ko">가이드</span><span data-l="en">Guide</span></p>
+<h1><span data-l="ko">AI 단톡방<br>제작·운영 가이드</span><span data-l="en">AI Group Chat<br>Build &amp; Run Guide</span></h1>
+<p class="lead" data-l="ko">AI 창 세 개를 오가며 같은 말을 복붙하지 마세요. <strong>한 방에 모아두고 <span class="mention">@all</span> 한 줄로 시키면</strong> 각자 맡은 일을 해옵니다. 이 페이지의 프롬프트는 전부 복사해서 바로 쓰는 실제 문장입니다.</p><p class="lead" data-l="en">Stop jumping between three AI windows pasting the same message. <strong>Put them in one room and ask with one <span class="mention">@all</span> line</strong>, and each comes back with its part done. Every prompt on this page is a real sentence you can copy and use right away.</p>
+<div class="phone" aria-label="AI 단톡방 예시 화면"><div class="phone-head"><span class="dot"></span><span data-l="ko">AI 단톡방 <span>· 나, 뮤즈, 클로드 코드, 코덱스</span></span><span data-l="en">AI Group Chat <span>· Me, Muse, Claude Code, Codex</span></span></div><div class="msg me"><p class="who"><span data-l="ko">나</span><span data-l="en">Me</span></p><div class="bubble"><span data-l="ko"><span class="mention">@all</span> 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만, 5줄 이내로 답해줘.</span><span data-l="en"><span class="mention">@all</span> I want to build an automatic YouTube Shorts upload pipeline. Answer only from your own role, in 5 lines or less.</span></div></div><div class="msg neo"><p class="who"><span data-l="ko">뮤즈 · 허브</span><span data-l="en">Muse · Hub</span></p><div class="bubble"><span data-l="ko">실행 순서부터 정리할게요. 업로드 전 승인 단계는 제가 맡겠습니다.</span><span data-l="en">I’ll lay out the run order first. I’ll handle the approval step before upload.</span></div></div><div class="msg claude"><p class="who"><span data-l="ko">클로드 코드</span><span data-l="en">Claude Code</span></p><div class="bubble"><span data-l="ko">구현 방법은 이렇습니다. 파일 기준으로 스크립트 초안을 만들게요.</span><span data-l="en">Here’s how to build it. I’ll draft the script against your files.</span></div></div><div class="msg codex"><p class="who"><span data-l="ko">코덱스</span><span data-l="en">Codex</span></p><div class="bubble"><span data-l="ko">실패할 수 있는 지점 세 곳을 지적하겠습니다. 중복 업로드부터요.</span><span data-l="en">I’ll point out three places this can fail, starting with duplicate uploads.</span></div></div><p class="phone-note" data-l="ko">질문은 한 번, 답은 같은 방에. 누가 한 말인지 이름과 색으로 구분됩니다.</p><p class="phone-note" data-l="en">Ask once, get every answer in the same room. Names and colors show who said what.</p></div>
+<nav class="toc" aria-label="목차"><a href="#what"><span data-l="ko">AI 단톡방이 뭔가</span><span data-l="en">What it is</span></a><a href="#make"><span data-l="ko">제작 방법</span><span data-l="en">How to build</span></a><a href="#login"><span data-l="ko">로그인 연결</span><span data-l="en">Sign-in</span></a><a href="#run"><span data-l="ko">운영 방법</span><span data-l="en">How to run</span></a><a href="#use"><span data-l="ko">활용 예시</span><span data-l="en">Use cases</span></a><a href="#caution"><span data-l="ko">주의점</span><span data-l="en">Cautions</span></a></nav>
+<section id="what"><p class="kicker"><span data-l="ko">01 · 개념</span><span data-l="en">01 · Concept</span></p><h2><span data-l="ko">AI 단톡방이 뭔가</span><span data-l="en">What is an AI group chat?</span></h2><p data-l="ko">AI 창을 여러 개 오가며 같은 말을 복붙하는 대신, AI들을 한 방에 모아두고 한 번만 말하면 각자 맡은 일을 해오는 구조입니다. 참가자는 나, 허브 AI(뮤즈), 클로드 코드, 코덱스. <span class="mention">@all</span> 한 줄이면 모두에게 동시에 묻고, 답은 같은 방에 말풍선으로 모입니다. 누가 한 말인지 이름과 색으로 구분됩니다.</p><p data-l="en">Instead of jumping between AI windows and pasting the same message into each, you put the AIs in one room, say it once, and each comes back with its own part done. The members are you, the hub AI (Muse), Claude Code and Codex. One <span class="mention">@all</span> line asks everyone at once, and the answers gather as chat bubbles in the same room. Names and colors show who said what.</p><p data-l="ko">핵심은 <strong>“누가 더 똑똑한가”가 아니라 “누가 뭘 맡는가”를 미리 정해두는 것</strong>입니다. 역할이 정해져 있으면 매번 설명을 복붙할 필요가 없어집니다.</p><p data-l="en">The point is <strong>not “who is smarter” but deciding up front “who handles what”</strong>. Once roles are set, you never have to paste the same explanation again.</p><div class="roles"><div class="role"><span class="tag neo"><span data-l="ko">@muse · 허브</span><span data-l="en">@muse · Hub</span></span><h3><span data-l="ko">허브 AI (뮤즈)</span><span data-l="en">Hub AI (Muse)</span></h3><p data-l="ko">전체 진행, 기억, 채널·메일·캘린더 같은 실제 실행, 결과 취합.</p><p data-l="en">Runs the whole flow, remembers, does the real actions (channels, email, calendar) and gathers results.</p><p class="say"><span data-l="ko">시키는 말투: <b>“끝까지 해줘”</b>, <b>“결과만 알려줘”</b></span><span data-l="en">How to ask: <b>“See it through”</b>, <b>“Just tell me the result”</b></span></p></div><div class="role"><span class="tag claude"><span data-l="ko">@claude</span><span data-l="en">@claude</span></span><h3><span data-l="ko">클로드 코드</span><span data-l="en">Claude Code</span></h3><p data-l="ko">코드 작성·수정, 프로젝트 파일 작업, 긴 문서 초안.</p><p data-l="en">Writes and edits code, works on project files, drafts long documents.</p><p class="say"><span data-l="ko">시키는 말투: <b>“파일 기준으로 고쳐줘”</b></span><span data-l="en">How to ask: <b>“Fix it against the files”</b></span></p></div><div class="role"><span class="tag codex"><span data-l="ko">@codex</span><span data-l="en">@codex</span></span><h3><span data-l="ko">코덱스</span><span data-l="en">Codex</span></h3><p data-l="ko">코드 리뷰, 다른 관점의 검토, 병렬로 대안 만들기.</p><p data-l="en">Reviews code, checks from another angle, builds alternatives in parallel.</p><p class="say"><span data-l="ko">시키는 말투: <b>“틀린 곳만 지적해줘”</b></span><span data-l="en">How to ask: <b>“Point out only what’s wrong”</b></span></p></div><div class="role"><span class="tag gemini"><span data-l="ko">초대 가능</span><span data-l="en">Can be invited</span></span><h3><span data-l="ko">제미나이</span><span data-l="en">Gemini</span></h3><p data-l="ko">로그인 연결 후 초대할 수 있습니다. 자료 조사·요약, 또 다른 관점 검토 담당으로 쓰면 좋습니다.</p><p data-l="en">Can be invited after you sign it in. Good for research, summaries and yet another review angle.</p><p class="say"><span data-l="ko">연결 방법은 <a href="#login">아래 로그인 연결</a> 참고</span><span data-l="en">See <a href="#login">Sign-in below</a> for how to connect</span></p></div></div></section><section id="make"><p class="kicker"><span data-l="ko">02 · 제작</span><span data-l="en">02 · Build</span></p><h2><span data-l="ko">제작 방법 — 뮤즈에게 이 프롬프트를 복사해서 시키세요</span><span data-l="en">How to build it — copy this prompt and give it to Muse</span></h2><p class="sub" data-l="ko">프롬프트 1 · 단톡방 자체를 만드는 프롬프트. 그대로 복사해서 뮤즈에게 보내면 됩니다.</p><p class="sub" data-l="en">Prompt 1 · The prompt that builds the group chat itself. Copy it and send it to Muse as is.</p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">프롬프트 1 · 단톡방 만들기</span><span data-l="en">Prompt 1 · Build the group chat</span></span><button class="copy-btn" type="button" data-copy="p1"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p1-ko" data-l="ko">AI 단톡방 공간을 만들어줘.
 - 참가자는 나, 너(허브), 클로드 코드, 코덱스 세 AI야.
 - 내가 @all 이라고 쓰면 세 AI 모두에게 동시에 물어보고, @muse @claude @codex 라고 쓰면 그 AI에게만 물어봐줘.
 - 답은 전부 같은 방에 말풍선으로 모아줘. 누가 한 말인지 이름과 색으로 구분해줘.
 - 클로드 코드와 코덱스는 이 컴퓨터에 설치·로그인된 CLI를 실행해서 답하게 해줘.
 - 한 AI가 로그인 문제로 답을 못 하면, 그 이유를 방 안에 그대로 알려줘.
-- 대화 기록은 저장해서 다시 들어와도 이어지게 해줘.</pre>
-    </div>
-
-    <h3>제작 순서</h3>
-    <ol class="steps">
-      <li><b>먼저 클로드 코드와 코덱스를 설치·로그인해 둡니다</b><span>아래 연결 방법 참고. 로그인 안 된 AI는 방에 있어도 답을 못 합니다.</span></li>
-      <li><b>뮤즈에게 위 프롬프트를 그대로 보내 공간을 만듭니다</b><span>고쳐 쓰고 싶으면 참가자와 멘션 이름부터 바꾸세요.</span></li>
-      <li><b>@all로 테스트 질문을 하나 던집니다</b><span>세 AI 답이 다 오는지 확인합니다.</span></li>
-      <li><b>답이 안 오는 AI가 있으면 로그인 상태부터 확인합니다</b><span>방 안에 이유가 표시되게 해두는 게 중요합니다. 조용히 실패하면 원인을 못 찾습니다.</span></li>
-    </ol>
-  </section>
-
-  <section id="login">
-    <p class="kicker">03 · 연결</p>
-    <h2>로그인 연결 방법</h2>
-    <p>각 AI는 따로 설치·로그인해야 합니다. 설치와 로그인은 뮤즈에게 시키고, 승인만 본인이 직접 하면 됩니다.</p>
-
-    <div class="login-grid">
-      <div class="login">
-        <span class="tag claude">클로드 코드</span>
-        <h3>링크 승인</h3>
-        <p>뮤즈에게 설치를 시키고, 로그인 링크가 오면 본인 계정으로 승인합니다. 로그인 이메일은 본인이 쓰는 클로드 계정으로 하세요.</p>
-        <span class="cmd">“클로드 코드 설치해줘”</span>
-      </div>
-      <div class="login">
-        <span class="tag codex">코덱스</span>
-        <h3>기기 인증 코드</h3>
-        <p>뮤즈에게 시키면 기기 인증 주소와 코드가 옵니다. 브라우저에서 열고 코드를 입력해 승인합니다.</p>
-        <span class="cmd">“코덱스 로그인 도와줘”</span>
-      </div>
-      <div class="login">
-        <span class="tag gemini">제미나이</span>
-        <h3>구글 OAuth</h3>
-        <p>제미나이 CLI를 설치한 뒤 구글 OAuth 로그인 링크로 승인하면 인증 코드가 나옵니다. 그 코드를 뮤즈에게 알려주면 연결됩니다. 연결 후 단톡방에 초대해 달라고 시키세요.</p>
-        <span class="cmd">“단톡방에 제미나이 초대해줘”</span>
-      </div>
-    </div>
-
-    <div class="warn"><b>주의:</b> 비밀번호·인증 코드는 채팅에 남기지 말고, 로그인 승인 화면에서 직접 처리하세요. 계정마다 로그인 상태가 따로라, 한 AI가 안 되면 그 AI만 다시 로그인하면 됩니다.</div>
-  </section>
-
-  <section id="run">
-    <p class="kicker">04 · 운영</p>
-    <h2>운영 방법 — @멘션 사용법</h2>
-
-    <div class="mentions">
-      <div class="mention-row"><code>@all</code><p><b>세 AI 모두에게 동시에 묻기.</b> 같은 질문 복붙이 사라지는 지점입니다.</p></div>
-      <div class="mention-row"><code>@muse</code><p><b>허브에게만.</b> 실행·취합·결정 정리 담당.</p></div>
-      <div class="mention-row"><code>@claude</code><p><b>클로드 코드에게만.</b> 코드·파일·긴 문서 담당.</p></div>
-      <div class="mention-row"><code>@codex</code><p><b>코덱스에게만.</b> 리뷰·지적·대안 담당.</p></div>
-      <div class="mention-row"><code>멘션 없음</code><p>그냥 쓰면 <b>허브 AI가 받습니다.</b></p></div>
-    </div>
-
-    <h3>프롬프트 2 · @all 한 줄로 동시에 묻기</h3>
-    <p class="sub">[질문] 자리만 바꿔 쓰세요. 역할 기준과 분량을 같이 정해주는 게 포인트입니다.</p>
-    <div class="prompt">
-      <div class="prompt-head"><span>프롬프트 2 · @all 동시 질문</span><button class="copy-btn" type="button" data-copy="p2">복사</button></div>
-      <pre id="p2">@all [질문]. 각자 자기 역할 기준으로만 답해줘.
+- 대화 기록은 저장해서 다시 들어와도 이어지게 해줘.</pre><pre id="p1-en" data-l="en">Build me an AI group chat space.
+- The members are me and three AIs: you (the hub), Claude Code and Codex.
+- When I write @all, ask all three AIs at once; when I write @muse, @claude or @codex, ask only that AI.
+- Gather every answer in the same room as chat bubbles, and show who said what with names and colors.
+- Have Claude Code and Codex answer by running the CLIs installed and signed in on this computer.
+- If an AI can't answer because of a sign-in problem, say why right there in the room.
+- Save the chat history so the conversation continues when I come back.</pre></div><h3><span data-l="ko">제작 순서</span><span data-l="en">Steps</span></h3><ol class="steps"><li><b><span data-l="ko">먼저 클로드 코드와 코덱스를 설치·로그인해 둡니다</span><span data-l="en">First install and sign in to Claude Code and Codex</span></b><span data-l="ko">아래 연결 방법 참고. 로그인 안 된 AI는 방에 있어도 답을 못 합니다.</span><span data-l="en">See Sign-in below. An AI that isn’t signed in can’t answer, even if it’s in the room.</span></li><li><b><span data-l="ko">뮤즈에게 위 프롬프트를 그대로 보내 공간을 만듭니다</span><span data-l="en">Send the prompt above to Muse as is to build the space</span></b><span data-l="ko">고쳐 쓰고 싶으면 참가자와 멘션 이름부터 바꾸세요.</span><span data-l="en">If you want to adapt it, start by changing the members and mention names.</span></li><li><b><span data-l="ko">@all로 테스트 질문을 하나 던집니다</span><span data-l="en">Send one test question with @all</span></b><span data-l="ko">세 AI 답이 다 오는지 확인합니다.</span><span data-l="en">Check that all three AIs answer.</span></li><li><b><span data-l="ko">답이 안 오는 AI가 있으면 로그인 상태부터 확인합니다</span><span data-l="en">If an AI doesn’t answer, check its sign-in first</span></b><span data-l="ko">방 안에 이유가 표시되게 해두는 게 중요합니다. 조용히 실패하면 원인을 못 찾습니다.</span><span data-l="en">It matters that the reason shows up in the room. If it fails silently, you can’t find the cause.</span></li></ol></section><section id="login"><p class="kicker"><span data-l="ko">03 · 연결</span><span data-l="en">03 · Connect</span></p><h2><span data-l="ko">로그인 연결 방법</span><span data-l="en">How to sign in each AI</span></h2><p data-l="ko">각 AI는 따로 설치·로그인해야 합니다. 설치와 로그인은 뮤즈에게 시키고, 승인만 본인이 직접 하면 됩니다.</p><p data-l="en">Each AI has to be installed and signed in separately. Let Muse do the installing and sign-in; you only do the approval yourself.</p><div class="login-grid"><div class="login"><span class="tag claude"><span data-l="ko">링크 승인</span><span data-l="en">Link approval</span></span><h3><span data-l="ko">클로드 코드</span><span data-l="en">Claude Code</span></h3><p data-l="ko">뮤즈에게 설치를 시키고, 로그인 링크가 오면 본인 계정으로 승인합니다. 로그인 이메일은 본인이 쓰는 클로드 계정으로 하세요.</p><p data-l="en">Have Muse install it, and when the sign-in link arrives, approve it with your own account. Use the email of the Claude account you actually use.</p><span class="cmd"><span data-l="ko">“클로드 코드 설치해줘”</span><span data-l="en">“Install Claude Code”</span></span></div><div class="login"><span class="tag codex"><span data-l="ko">기기 인증 코드</span><span data-l="en">Device code</span></span><h3><span data-l="ko">코덱스</span><span data-l="en">Codex</span></h3><p data-l="ko">뮤즈에게 시키면 기기 인증 주소와 코드가 옵니다. 브라우저에서 열고 코드를 입력해 승인합니다.</p><p data-l="en">Ask Muse and you’ll get a device sign-in address and code. Open it in your browser, enter the code and approve.</p><span class="cmd"><span data-l="ko">“코덱스 로그인 도와줘”</span><span data-l="en">“Help me sign in to Codex”</span></span></div><div class="login"><span class="tag gemini"><span data-l="ko">구글 OAuth</span><span data-l="en">Google OAuth</span></span><h3><span data-l="ko">제미나이</span><span data-l="en">Gemini</span></h3><p data-l="ko">제미나이 CLI를 설치한 뒤 구글 OAuth 로그인 링크로 승인하면 인증 코드가 나옵니다. 그 코드를 뮤즈에게 알려주면 연결됩니다. 연결 후 단톡방에 초대해 달라고 시키세요.</p><p data-l="en">After installing the Gemini CLI, approve through the Google OAuth sign-in link and you get an auth code. Give that code to Muse to connect. Once connected, ask Muse to invite Gemini to the group chat.</p><span class="cmd"><span data-l="ko">“단톡방에 제미나이 초대해줘”</span><span data-l="en">“Invite Gemini to the group chat”</span></span></div></div><div class="warn" data-l="ko"><b>주의:</b> 비밀번호·인증 코드는 채팅에 남기지 말고, 로그인 승인 화면에서 직접 처리하세요. 계정마다 로그인 상태가 따로라, 한 AI가 안 되면 그 AI만 다시 로그인하면 됩니다.</div><div class="warn" data-l="en"><b>Note:</b> Don’t leave passwords or auth codes in the chat; handle them yourself on the sign-in approval screen. Each account has its own sign-in state, so if one AI stops working, just sign that one in again.</div></section><section id="run"><p class="kicker"><span data-l="ko">04 · 운영</span><span data-l="en">04 · Run</span></p><h2><span data-l="ko">운영 방법 — @멘션 사용법</span><span data-l="en">How to run it — using @mentions</span></h2><div class="mentions"><div class="mention-row"><code><span data-l="ko">@all</span><span data-l="en">@all</span></code><p data-l="ko"><b>세 AI 모두에게 동시에 묻기.</b> 같은 질문 복붙이 사라지는 지점입니다.</p><p data-l="en"><b>Ask all three AIs at once.</b> This is where copy-pasting the same question ends.</p></div><div class="mention-row"><code><span data-l="ko">@muse</span><span data-l="en">@muse</span></code><p data-l="ko"><b>허브에게만.</b> 실행·취합·결정 정리 담당.</p><p data-l="en"><b>The hub only.</b> Handles execution, gathering and summing up decisions.</p></div><div class="mention-row"><code><span data-l="ko">@claude</span><span data-l="en">@claude</span></code><p data-l="ko"><b>클로드 코드에게만.</b> 코드·파일·긴 문서 담당.</p><p data-l="en"><b>Claude Code only.</b> Handles code, files and long documents.</p></div><div class="mention-row"><code><span data-l="ko">@codex</span><span data-l="en">@codex</span></code><p data-l="ko"><b>코덱스에게만.</b> 리뷰·지적·대안 담당.</p><p data-l="en"><b>Codex only.</b> Handles review, critique and alternatives.</p></div><div class="mention-row"><code><span data-l="ko">멘션 없음</span><span data-l="en">No mention</span></code><p data-l="ko">그냥 쓰면 <b>허브 AI가 받습니다.</b></p><p data-l="en">Just type and <b>the hub AI picks it up.</b></p></div></div><h3><span data-l="ko">프롬프트 2 · @all 한 줄로 동시에 묻기</span><span data-l="en">Prompt 2 · Ask everyone at once with one @all line</span></h3><p class="sub" data-l="ko">[질문] 자리만 바꿔 쓰세요. 역할 기준과 분량을 같이 정해주는 게 포인트입니다.</p><p class="sub" data-l="en">Just replace [question]. The trick is setting each role’s angle and the length together.</p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">프롬프트 2 · @all 동시 질문</span><span data-l="en">Prompt 2 · @all question</span></span><button class="copy-btn" type="button" data-copy="p2"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p2-ko" data-l="ko">@all <mark class="ph">[질문]</mark>. 각자 자기 역할 기준으로만 답해줘.
 - 뮤즈는 실행 가능성 중심으로,
 - 클로드는 구현 방법 중심으로,
 - 코덱스는 틀릴 수 있는 지점 중심으로.
-답은 각각 5줄 이내로.</pre>
-    </div>
-    <p class="sub">예시 — 실제로 이렇게 씁니다.</p>
-    <div class="prompt">
-      <div class="prompt-head"><span>예시 · 쇼츠 파이프라인</span><button class="copy-btn" type="button" data-copy="p2ex">복사</button></div>
-      <pre id="p2ex">@all 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만 답해줘. 뮤즈는 실행 순서, 클로드는 구현 방법, 코덱스는 실패할 수 있는 지점. 답은 각각 5줄 이내로.</pre>
-    </div>
-
-    <h3>프롬프트 3 · 일을 나눠 시키기 — 복붙이 사라지는 지점</h3>
-    <p class="sub">한 AI의 답을 다른 AI에게 복붙할 필요가 없습니다. 방 안에서 “방금 그거”라고 하면 됩니다.</p>
-    <div class="prompt">
-      <div class="prompt-head"><span>@claude · 지적 반영해 고치기</span><button class="copy-btn" type="button" data-copy="p3a">복사</button></div>
-      <pre id="p3a">@claude 방금 코덱스가 지적한 부분만 반영해서 코드를 고쳐줘. 고친 파일과 바꾼 줄만 알려줘.</pre>
-    </div>
-    <div class="prompt">
-      <div class="prompt-head"><span>@codex · 초안 검토시키기</span><button class="copy-btn" type="button" data-copy="p3b">복사</button></div>
-      <pre id="p3b">@codex 방금 클로드가 만든 초안을 검토해줘. 사실이 틀린 곳, 과장된 표현만 골라서 지적해줘. 칭찬은 빼줘.</pre>
-    </div>
-    <div class="prompt">
-      <div class="prompt-head"><span>@muse · 결정만 남기고 정리</span><button class="copy-btn" type="button" data-copy="p3c">복사</button></div>
-      <pre id="p3c">@muse 클로드랑 코덱스 답을 비교해서, 내가 결정해야 할 것만 선택지 2개로 정리해줘. 나머지는 네가 정해서 진행해줘.</pre>
-    </div>
-
-    <h3>프롬프트 4 · 허브에게 실행 맡기기</h3>
-    <p class="sub">결정이 끝나면 허브에게 끝까지 맡기되, 올리기·보내기 전 승인은 사람이 합니다.</p>
-    <div class="prompt">
-      <div class="prompt-head"><span>프롬프트 4 · 실행 위임</span><button class="copy-btn" type="button" data-copy="p4">복사</button></div>
-      <pre id="p4">이 방에서 결정된 내용을 기준으로 끝까지 진행해줘.
+답은 각각 5줄 이내로.</pre><pre id="p2-en" data-l="en">@all <mark class="ph">[question]</mark>. Each of you, answer only from your own role.
+- Muse, focus on whether it can be done,
+- Claude, focus on how to build it,
+- Codex, focus on where it could go wrong.
+Keep each answer to 5 lines or less.</pre></div><p class="sub" data-l="ko">예시 — 실제로 이렇게 씁니다.</p><p class="sub" data-l="en">Example — this is how we actually use it.</p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">예시 · 쇼츠 파이프라인</span><span data-l="en">Example · Shorts pipeline</span></span><button class="copy-btn" type="button" data-copy="p2ex"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p2ex-ko" data-l="ko">@all 유튜브 쇼츠 자동 업로드 파이프라인을 만들려고 해. 각자 자기 역할 기준으로만 답해줘. 뮤즈는 실행 순서, 클로드는 구현 방법, 코덱스는 실패할 수 있는 지점. 답은 각각 5줄 이내로.</pre><pre id="p2ex-en" data-l="en">@all I want to build an automatic YouTube Shorts upload pipeline. Each of you, answer only from your own role. Muse: the run order. Claude: how to build it. Codex: where it could fail. Keep each answer to 5 lines or less.</pre></div><h3><span data-l="ko">프롬프트 3 · 일을 나눠 시키기 — 복붙이 사라지는 지점</span><span data-l="en">Prompt 3 · Split the work — where copy-paste disappears</span></h3><p class="sub" data-l="ko">한 AI의 답을 다른 AI에게 복붙할 필요가 없습니다. 방 안에서 “방금 그거”라고 하면 됩니다.</p><p class="sub" data-l="en">No need to paste one AI’s answer to another. In the room, just say “that thing just now”.</p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">@claude · 지적 반영해 고치기</span><span data-l="en">@claude · Fix what was flagged</span></span><button class="copy-btn" type="button" data-copy="p3a"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p3a-ko" data-l="ko">@claude 방금 코덱스가 지적한 부분만 반영해서 코드를 고쳐줘. 고친 파일과 바꾼 줄만 알려줘.</pre><pre id="p3a-en" data-l="en">@claude Fix the code, applying only what Codex just pointed out. Tell me only which files you changed and which lines.</pre></div><div class="prompt"><div class="prompt-head"><span><span data-l="ko">@codex · 초안 검토시키기</span><span data-l="en">@codex · Review the draft</span></span><button class="copy-btn" type="button" data-copy="p3b"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p3b-ko" data-l="ko">@codex 방금 클로드가 만든 초안을 검토해줘. 사실이 틀린 곳, 과장된 표현만 골라서 지적해줘. 칭찬은 빼줘.</pre><pre id="p3b-en" data-l="en">@codex Review the draft Claude just made. Point out only factual errors and exaggerated wording. Skip the praise.</pre></div><div class="prompt"><div class="prompt-head"><span><span data-l="ko">@muse · 결정만 남기고 정리</span><span data-l="en">@muse · Boil it down to decisions</span></span><button class="copy-btn" type="button" data-copy="p3c"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p3c-ko" data-l="ko">@muse 클로드랑 코덱스 답을 비교해서, 내가 결정해야 할 것만 선택지 2개로 정리해줘. 나머지는 네가 정해서 진행해줘.</pre><pre id="p3c-en" data-l="en">@muse Compare Claude’s and Codex’s answers and sum up only what I need to decide, as 2 options. Decide the rest yourself and go ahead.</pre></div><h3><span data-l="ko">프롬프트 4 · 허브에게 실행 맡기기</span><span data-l="en">Prompt 4 · Hand execution to the hub</span></h3><p class="sub" data-l="ko">결정이 끝나면 허브에게 끝까지 맡기되, 올리기·보내기 전 승인은 사람이 합니다.</p><p class="sub" data-l="en">Once decisions are made, let the hub see it through, but a person approves before anything is posted or sent.</p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">프롬프트 4 · 실행 위임</span><span data-l="en">Prompt 4 · Delegate execution</span></span><button class="copy-btn" type="button" data-copy="p4"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p4-ko" data-l="ko">이 방에서 결정된 내용을 기준으로 끝까지 진행해줘.
 - 올리기/보내기 전에는 완성본을 먼저 보여주고 내 승인을 받아줘.
 - 중간 상황은 보고하지 말고, 실제 결과가 나왔을 때만 알려줘.
-- 막히면 혼자 재시도하지 말고, 선택지 2개로 물어봐줘.</pre>
-    </div>
+- 막히면 혼자 재시도하지 말고, 선택지 2개로 물어봐줘.</pre><pre id="p4-en" data-l="en">Take it all the way based on what we decided in this room.
+- Before posting or sending anything, show me the finished version and get my approval.
+- Don’t report progress; tell me only when there’s a real result.
+- If you get stuck, don’t keep retrying on your own; ask me with 2 options.</pre></div><h3><span data-l="ko">프롬프트 5 · 검수 — 사람이 마지막에 한 번</span><span data-l="en">Prompt 5 · Final check — a person, once, at the end</span></h3><p class="sub" data-l="ko">결과물이 나오면 게시 전에 이 한 줄을 던지세요.</p><p class="sub" data-l="en">When the result is ready, send this one line before publishing.</p><div class="prompt"><div class="prompt-head"><span><span data-l="ko">프롬프트 5 · 최종 검수</span><span data-l="en">Prompt 5 · Final check</span></span><button class="copy-btn" type="button" data-copy="p5"><span data-l="ko">복사</span><span data-l="en">Copy</span></button></div><pre id="p5-ko" data-l="ko">@all 방금 결과물에서 사실과 다를 수 있는 부분만 각자 하나씩 꼽아줘. 없으면 없다고 해줘.</pre><pre id="p5-en" data-l="en">@all Each of you, name one thing in this result that might not be factually right. If there’s nothing, say so.</pre></div></section><section id="use"><p class="kicker"><span data-l="ko">05 · 활용</span><span data-l="en">05 · Use</span></p><h2><span data-l="ko">활용 예시</span><span data-l="en">Use cases</span></h2><div class="uses"><div class="use"><h3><span data-l="ko">영상 기획</span><span data-l="en">Video planning</span></h3><p data-l="ko">@all로 주제 후보를 받고, 클로드가 대본 초안, 코덱스가 사실 검수, 뮤즈가 제작·업로드 실행.</p><p data-l="en">Get topic ideas with @all; Claude drafts the script, Codex fact-checks, Muse produces and uploads.</p><p class="flow"><span data-l="ko">@all 후보 → 클로드 대본 → 코덱스 검수 → 뮤즈 실행</span><span data-l="en">@all ideas → Claude script → Codex check → Muse runs it</span></p></div><div class="use"><h3><span data-l="ko">홈페이지 게시</span><span data-l="en">Website posts</span></h3><p data-l="ko">클로드에게 글 초안, 코덱스에게 과장 표현 지적, 뮤즈에게 게시 실행. 게시 전 승인은 필수입니다.</p><p data-l="en">Claude drafts the post, Codex flags exaggeration, Muse publishes. Approval before publishing is a must.</p><p class="flow"><span data-l="ko">클로드 초안 → 코덱스 지적 → 사람 승인 → 뮤즈 게시</span><span data-l="en">Claude draft → Codex critique → human approval → Muse publishes</span></p></div><div class="use"><h3><span data-l="ko">코드 작업</span><span data-l="en">Coding</span></h3><p data-l="ko">클로드가 구현, 코덱스가 리뷰, 뮤즈가 일정·결과 정리.</p><p data-l="en">Claude implements, Codex reviews, Muse tracks schedule and results.</p><p class="flow"><span data-l="ko">클로드 구현 → 코덱스 리뷰 → 뮤즈 정리</span><span data-l="en">Claude builds → Codex reviews → Muse sums up</span></p></div><div class="use"><h3><span data-l="ko">의사결정</span><span data-l="en">Decisions</span></h3><p data-l="ko">@all로 찬반을 받고 뮤즈가 선택지 2개로 압축합니다. 결정은 사람이 합니다.</p><p data-l="en">Get pros and cons with @all and Muse narrows it to 2 options. A person makes the call.</p><p class="flow"><span data-l="ko">@all 찬반 → 뮤즈 압축 → 사람 결정</span><span data-l="en">@all pros/cons → Muse narrows → human decides</span></p></div></div></section><section id="caution"><p class="kicker"><span data-l="ko">06 · 주의</span><span data-l="en">06 · Cautions</span></p><h2><span data-l="ko">주의점</span><span data-l="en">Cautions</span></h2><ul class="caution"><li><span data-l="ko"><b>최종 확인은 사람이 합니다.</b> 게시·삭제·결제·전송 같은 일은 반드시 사람이 승인한 뒤에만 시키세요.</span><span data-l="en"><b>A person does the final check.</b> Only let it publish, delete, pay or send after a person has approved.</span></li><li><span data-l="ko"><b>AI 셋이 합의해도 틀릴 수 있습니다.</b> 숫자·날짜·가격 같은 사실은 출처를 확인하세요.</span><span data-l="en"><b>Three AIs can agree and still be wrong.</b> Check sources for facts like numbers, dates and prices.</span></li><li><span data-l="ko"><b>각 AI는 따로 설치·로그인해야 합니다.</b> 로그인 안 된 AI는 방에 있어도 답을 못 합니다.</span><span data-l="en"><b>Each AI must be installed and signed in separately.</b> An AI that isn’t signed in can’t answer, even if it’s in the room.</span></li><li><span data-l="ko"><b>답 품질은 AI마다 다릅니다.</b> 그래서 역할을 나누고 서로 검토하게 시키는 것입니다.</span><span data-l="en"><b>Answer quality differs by AI.</b> That’s why you split roles and have them check each other.</span></li><li><span data-l="ko"><b>비밀번호, 인증 코드, API 키, 지갑 복구 문구는 단톡방에 쓰지 마세요.</b></span><span data-l="en"><b>Never write passwords, auth codes, API keys or wallet recovery phrases in the group chat.</b></span></li><li><span data-l="ko"><b>역할 분담은 처음에 정해두세요.</b> 바꾸고 싶으면 방 안에서 한 줄로 다시 정하면 됩니다.</span><span data-l="en"><b>Set the roles at the start.</b> To change them, just reset them with one line in the room.</span></li></ul></section><div class="summary"><p><span data-l="ko">창 세 개를 오가며 복붙하지 말고,<br>한 방에 모아두고 @all 한 줄로 시키세요.<br>역할만 미리 정해두면 설명은 한 번이면 됩니다.</span><span data-l="en">Stop copy-pasting between three windows.<br>Put them in one room and ask with one @all line.<br>Set the roles up front and you only explain once.</span></p></div>
+<p class="sub" style="text-align:center;margin-top:18px"><span data-l="ko">뮤즈 기본 세팅은 <a href="/muse-setup/">나만의 Muse 세팅법</a>에서 볼 수 있어요.</span><span data-l="en">For Muse’s basic setup, see <a href="/muse-setup/">Set Up Your Own Muse</a>.</span></p>
 
-    <h3>프롬프트 5 · 검수 — 사람이 마지막에 한 번</h3>
-    <p class="sub">결과물이 나오면 게시 전에 이 한 줄을 던지세요.</p>
-    <div class="prompt">
-      <div class="prompt-head"><span>프롬프트 5 · 최종 검수</span><button class="copy-btn" type="button" data-copy="p5">복사</button></div>
-      <pre id="p5">@all 방금 결과물에서 사실과 다를 수 있는 부분만 각자 하나씩 꼽아줘. 없으면 없다고 해줘.</pre>
-    </div>
-  </section>
-
-  <section id="use">
-    <p class="kicker">05 · 활용</p>
-    <h2>활용 예시</h2>
-    <div class="uses">
-      <div class="use">
-        <h3>영상 기획</h3>
-        <p>@all로 주제 후보를 받고, 클로드가 대본 초안, 코덱스가 사실 검수, 뮤즈가 제작·업로드 실행.</p>
-        <p class="flow">@all 후보 → 클로드 대본 → 코덱스 검수 → 뮤즈 실행</p>
-      </div>
-      <div class="use">
-        <h3>홈페이지 게시</h3>
-        <p>클로드에게 글 초안, 코덱스에게 과장 표현 지적, 뮤즈에게 게시 실행. 게시 전 승인은 필수입니다.</p>
-        <p class="flow">클로드 초안 → 코덱스 지적 → 사람 승인 → 뮤즈 게시</p>
-      </div>
-      <div class="use">
-        <h3>코드 작업</h3>
-        <p>클로드가 구현, 코덱스가 리뷰, 뮤즈가 일정·결과 정리.</p>
-        <p class="flow">클로드 구현 → 코덱스 리뷰 → 뮤즈 정리</p>
-      </div>
-      <div class="use">
-        <h3>의사결정</h3>
-        <p>@all로 찬반을 받고 뮤즈가 선택지 2개로 압축합니다. 결정은 사람이 합니다.</p>
-        <p class="flow">@all 찬반 → 뮤즈 압축 → 사람 결정</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="caution">
-    <p class="kicker">06 · 주의</p>
-    <h2>주의점</h2>
-    <ul class="caution">
-      <li><b>최종 확인은 사람이 합니다.</b> 게시·삭제·결제·전송 같은 일은 반드시 사람이 승인한 뒤에만 시키세요.</li>
-      <li><b>AI 셋이 합의해도 틀릴 수 있습니다.</b> 숫자·날짜·가격 같은 사실은 출처를 확인하세요.</li>
-      <li><b>각 AI는 따로 설치·로그인해야 합니다.</b> 로그인 안 된 AI는 방에 있어도 답을 못 합니다.</li>
-      <li><b>답 품질은 AI마다 다릅니다.</b> 그래서 역할을 나누고 서로 검토하게 시키는 것입니다.</li>
-      <li><b>비밀번호, 인증 코드, API 키, 지갑 복구 문구는 단톡방에 쓰지 마세요.</b></li>
-      <li><b>역할 분담은 처음에 정해두세요.</b> 바꾸고 싶으면 방 안에서 한 줄로 다시 정하면 됩니다.</li>
-    </ul>
-  </section>
-
-  <div class="summary">
-    <p>창 세 개를 오가며 복붙하지 말고,<br>한 방에 모아두고 @all 한 줄로 시키세요.<br>역할만 미리 정해두면 설명은 한 번이면 됩니다.</p>
+<footer>
+  <p><strong>Creed AI Studio</strong> — <span data-l="ko">Claude 에이전트, 매일 실험 중</span><span data-l="en">Experimenting with Claude agents every day</span></p>
+  <div class="links">
+    <a class="btn" href="https://www.youtube.com/@creed_ai_studio" target="_blank" rel="noopener"><span data-l="ko">유튜브</span><span data-l="en">YouTube</span> Creed AI Studio</a>
+    <a class="btn" href="https://www.instagram.com/creed_oh" target="_blank" rel="noopener"><span data-l="ko">인스타</span><span data-l="en">Instagram</span> @creed_oh</a>
+    <a class="btn" href="https://creedshot.com" target="_blank" rel="noopener"><span data-l="ko">홈페이지</span><span data-l="en">Website</span> creedshot.com</a>
   </div>
-
-  <footer>
-    <p><strong>Creed AI Studio</strong> — Claude 에이전트, 매일 실험 중</p>
-    <div class="links">
-      <a class="btn" href="https://www.youtube.com/@creed_ai_studio" target="_blank" rel="noopener">유튜브 Creed AI Studio</a>
-      <a class="btn" href="https://www.instagram.com/creed_oh" target="_blank" rel="noopener">인스타 @creed_oh</a>
-      <a class="btn" href="https://creedshot.com" target="_blank" rel="noopener">홈페이지 creedshot.com</a>
-    </div>
-  </footer>
+  <p><a href="mailto:pil@creedshot.com">pil@creedshot.com</a></p>
+</footer>
 </main>
-
-<div class="toast" id="toast" role="status" aria-live="polite">복사됐어요</div>
-
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){
-  var toast = document.getElementById('toast');
-  var toastTimer = null;
-  function showToast(msg){
-    toast.textContent = msg;
-    toast.classList.add('show');
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
-  }
-  function fallbackCopy(text){
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly','');
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
-  }
+  var H=document.documentElement;
+  function lang(){return H.classList.contains('en')?'en':'ko'}
+  function markLang(){document.querySelectorAll('[data-setlang]').forEach(function(b){b.classList.toggle('on',b.dataset.setlang===lang())});if(window.TT)document.title=TT[lang()]}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-setlang]');if(!b)return;var l=b.dataset.setlang;H.classList.toggle('en',l==='en');H.lang=l;try{localStorage.setItem('creedLang',l)}catch(x){}markLang()});
+  markLang();
+  var M={ko:{copy:'복사',done:'복사됨 ✓',ok:'프롬프트가 복사됐어요',all:'프롬프트 전부 복사됐어요',fail:'복사가 안 됐어요. 길게 눌러 직접 복사해주세요'},
+         en:{copy:'Copy',done:'Copied ✓',ok:'Prompt copied',all:'All prompts copied',fail:'Copy failed. Long-press to copy manually'}};
+  var toast=document.getElementById('toast'),tt=null;
+  function showToast(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},1800)}
+  function fallbackCopy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);return ok}
+  window.copyText=function(text,cb){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){cb(true)},function(){cb(fallbackCopy(text))})}else cb(fallbackCopy(text))};
+  window.creedToast=function(key){showToast(M[lang()][key])};
   document.querySelectorAll('.copy-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var el = document.getElementById(btn.getAttribute('data-copy'));
-      if(!el) return;
-      var text = el.textContent.trim();
-      function done(ok){
-        if(ok){
-          btn.textContent = '복사됨 ✓';
-          btn.classList.add('done');
-          showToast('프롬프트가 복사됐어요');
-          setTimeout(function(){ btn.textContent = '복사'; btn.classList.remove('done'); }, 1800);
-        } else {
-          showToast('복사가 안 됐어요. 길게 눌러 직접 복사해주세요');
-        }
-      }
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(fallbackCopy(text)); });
-      } else {
-        done(fallbackCopy(text));
-      }
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.getAttribute('data-copy')+'-'+lang());if(!el)return;
+      copyText(el.textContent.trim(),function(ok){var m=M[lang()];
+        if(ok){btn.querySelector('[data-l="'+lang()+'"]').textContent=m.done;btn.classList.add('done');showToast(m.ok);
+          setTimeout(function(){btn.querySelector('[data-l="ko"]').textContent=M.ko.copy;btn.querySelector('[data-l="en"]').textContent=M.en.copy;btn.classList.remove('done')},1800)}
+        else showToast(m.fail)});
     });
   });
 })();
