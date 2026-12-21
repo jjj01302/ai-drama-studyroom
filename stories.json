@@ -1,5 +1,113 @@
 {
  "stories": [
+{
+ "id": "muse-setup-guide",
+ "track": "shorts",
+ "kind": "tool",
+ "title": {
+  "ko": "나만의 Muse 세팅법",
+  "en": "Set up your own Muse"
+ },
+ "tag": {
+  "ko": "AI 도구 가이드",
+  "en": "AI tool guide"
+ },
+ "status": {
+  "ko": "공개",
+  "en": "Published"
+ },
+ "date": "2026-12-21",
+ "summary": {
+  "ko": "매일 돌리는 Muse 비서 세팅을 복사해 쓸 수 있는 프롬프트로 정리했습니다.",
+  "en": "The Muse assistant setup we run every day, written up as prompts you can copy."
+ },
+ "chapters": [
+  {
+   "h": {
+    "ko": "무엇을 맡기나",
+    "en": "What it handles"
+   },
+   "t": {
+    "ko": "쇼츠 제작, 메일 정리, 댓글 응대, 공간(Space) 만들기, 채널 운영을 맡깁니다.",
+    "en": "Shorts production, email cleanup, comment replies, building a Space and channel management."
+   }
+  },
+  {
+   "h": {
+    "ko": "쓰는 법",
+    "en": "How to use it"
+   },
+   "t": {
+    "ko": "프롬프트를 복사해 대괄호 부분만 자기 것으로 바꿉니다. 세팅 원칙과 잘 안 될 때의 해결법도 함께 있습니다.",
+    "en": "Copy a prompt and change only the parts in brackets. Setup principles and troubleshooting are included."
+   }
+  }
+ ],
+ "lessons": [],
+ "links": [
+  {
+   "url": "muse-setup/",
+   "label": {
+    "ko": "세팅법 전체 보기",
+    "en": "Read the full setup guide"
+   }
+  }
+ ]
+},
+{
+ "id": "ai-dantogbang-guide",
+ "track": "shorts",
+ "kind": "tool",
+ "title": {
+  "ko": "AI 단톡방 제작·운영 가이드",
+  "en": "Build and run an AI group chat"
+ },
+ "tag": {
+  "ko": "AI 도구 가이드",
+  "en": "AI tool guide"
+ },
+ "status": {
+  "ko": "공개",
+  "en": "Published"
+ },
+ "date": "2026-12-21",
+ "summary": {
+  "ko": "여러 AI를 한 방에 모아 @all 한 줄로 시키는 방법을 정리했습니다.",
+  "en": "How to put several AIs in one room and brief them all with a single @all line."
+ },
+ "chapters": [
+  {
+   "h": {
+    "ko": "무엇이 담겼나",
+    "en": "What is inside"
+   },
+   "t": {
+    "ko": "AI 단톡방 만들기 프롬프트, AI별 로그인 연결, @멘션 사용법, 활용 예시를 담았습니다.",
+    "en": "The build prompt, how to sign in each AI, how to use @mentions, and use cases."
+   }
+  },
+  {
+   "h": {
+    "ko": "주의점",
+    "en": "Cautions"
+   },
+   "t": {
+    "ko": "AI가 답해도 최종 확인은 사람이 합니다.",
+    "en": "The AIs answer, but a person does the final check."
+   }
+  }
+ ],
+ "lessons": [],
+ "links": [
+  {
+   "url": "ai-dantogbang/",
+   "label": {
+    "ko": "가이드 전체 보기",
+    "en": "Read the full guide"
+   }
+  }
+ ]
+},
   {
    "id": "film-hold",
    "track": "film",
