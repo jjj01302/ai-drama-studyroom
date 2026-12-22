@@ -413,6 +413,7 @@
   },
   {
    "id": "room4",
+   "thumb": "img/air_bh_ep01_1.jpg",
    "no": 5,
    "date": "2026-12-16",
    "title": {
@@ -545,6 +546,7 @@
   },
   {
    "id": "room5",
+   "thumb": "img/air_bh_prologue_3.jpg",
    "no": 6,
    "date": "2026-12-16",
    "title": {
@@ -719,6 +721,7 @@
   },
   {
    "id": "room7",
+   "thumb": "img/air_bh_prologue_2.jpg",
    "no": 8,
    "date": "2026-12-16",
    "title": {
