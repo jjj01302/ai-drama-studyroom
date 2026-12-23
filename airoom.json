@@ -112,6 +112,40 @@
    },
    "imgs": [
     "img/spare_silk-and-steel_1.jpg"
+   ],
+   "cover": "img/spare_silk-and-steel_1.jpg",
+   "scores": [
+    {
+     "label": {
+      "ko": "비단과 강철",
+      "en": "Silk and Steel"
+     },
+     "by": {
+      "ChatGPT": 93,
+      "Gemini": 91
+     },
+     "top": true
+    },
+    {
+     "label": {
+      "ko": "검은 왕관",
+      "en": "Black Crown"
+     },
+     "by": {
+      "ChatGPT": 86,
+      "Gemini": 81
+     }
+    },
+    {
+     "label": {
+      "ko": "네온 설원",
+      "en": "Neon Snow"
+     },
+     "by": {
+      "ChatGPT": 85,
+      "Gemini": 86
+     }
+    }
    ]
   },
   {
@@ -210,7 +244,8 @@
    "imgcap": {
     "ko": "왼쪽 ChatGPT, 오른쪽 Gemini가 그린 인물 스틸",
     "en": "Character stills drawn by ChatGPT (left) and Gemini (right)"
-   }
+   },
+   "cover": "img/air_bc_chatgpt.jpg"
   },
   {
    "id": "room2",
@@ -295,7 +330,8 @@
    },
    "imgs": [
     "img/spare_the-landing_1.jpg"
-   ]
+   ],
+   "cover": "img/spare_the-landing_1.jpg"
   },
   {
    "id": "room3",
@@ -409,7 +445,8 @@
    },
    "imgs": [
     "img/spare_black-hairpin_1.jpg"
-   ]
+   ],
+   "cover": "img/spare_black-hairpin_1.jpg"
   },
   {
    "id": "room4",
@@ -541,6 +578,36 @@
    "imgs": [
     "img/spare_black-hairpin_1.jpg",
     "img/spare_black-hairpin_2.jpg"
+   ],
+   "cover": "img/air_bh_prologue_3.jpg",
+   "scores": [
+    {
+     "label": {
+      "ko": "처음",
+      "en": "Before"
+     },
+     "by": {
+      "Gemini": 94,
+      "ChatGPT": 94,
+      "Perplexity": 70,
+      "Grok": 59,
+      "Meta": 58
+     }
+    },
+    {
+     "label": {
+      "ko": "고친 뒤",
+      "en": "After"
+     },
+     "by": {
+      "Gemini": 91,
+      "ChatGPT": 91,
+      "Perplexity": 74,
+      "Grok": 72,
+      "Meta": 72
+     },
+     "top": true
+    }
    ]
   },
   {
@@ -652,7 +719,8 @@
    "imgs": [
     "img/spare_black-hairpin_1.jpg",
     "img/spare_black-hairpin_2.jpg"
-   ]
+   ],
+   "cover": "img/air_bh_prologue_2.jpg"
   },
   {
    "id": "room6",
@@ -715,7 +783,8 @@
    "imgs": [
     "img/spare_black-hairpin_2.jpg",
     "img/spare_black-hairpin_1.jpg"
-   ]
+   ],
+   "cover": "img/spare_black-hairpin_2.jpg"
   },
   {
    "id": "room7",
@@ -770,7 +839,8 @@
    },
    "imgs": [
     "img/spare_black-hairpin_1.jpg"
-   ]
+   ],
+   "cover": "img/air_bh_prologue_1.jpg"
   },
   {
    "id": "room8",
@@ -842,7 +912,8 @@
     "img/air_bh_prologue_2.jpg",
     "img/air_bh_prologue_3.jpg",
     "img/air_bh_ep01_1.jpg"
-   ]
+   ],
+   "cover": "img/air_bh_ep01_1.jpg"
   },
   {
    "id": "room9",
@@ -898,7 +969,8 @@
     "img/air_bh_cast_faces8.jpg",
     "img/air_bh_cast_9a_1.jpg",
     "img/air_bh_cast_9a_2b.jpg"
-   ]
+   ],
+   "cover": "img/air_bh_cast_faces8.jpg"
   }
  ]
 }
