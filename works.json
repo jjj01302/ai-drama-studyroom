@@ -135,6 +135,52 @@
     "ko": "작품 설명 보기",
     "en": "Read the story page"
    }
+  },
+  {
+   "id": "72-hours",
+   "title": {
+    "ko": "삭제까지 72시간",
+    "en": "72 Hours to Deletion"
+   },
+   "en": "72 HOURS TO DELETION",
+   "genre": {
+    "ko": "근미래 멜로 스릴러",
+    "en": "Near-future melodrama thriller"
+   },
+   "format": {
+    "ko": "연재 드라마 · 3분 × 10화",
+    "en": "Series · 10 × 3 min"
+   },
+   "status": {
+    "ko": "대본 공개 · 영상 제작 전",
+    "en": "Script open · not yet filmed"
+   },
+   "img": "img/h72_cover.jpg",
+   "logline": {
+    "ko": "죽은 사람의 목소리를 지우는 여자 주이경. 결혼을 앞둔 어느 밤, 지워야 할 목소리를 몰래 숨긴다. 그가 살아 있다는 것을 알면서도 신고하지 않는다. 혼자 갖고 싶어서다. 72시간 뒤, 그녀는 그 목소리를 자기 손으로 지워야 한다.",
+    "en": "Ju Yi-kyung erases the voices of the dead. Shortly before her wedding, she secretly keeps one she was meant to delete. She knows he is alive and still does not report it, because she wants him to herself. In 72 hours she must erase him with her own hand."
+   },
+   "notes": [
+    {
+     "ko": "대본 초안 1화 공개",
+     "en": "Draft script, episode 1"
+    }
+   ],
+   "scripts": [
+    {
+     "name": {
+      "ko": "대본 (1화)",
+      "en": "Script (ep. 1)"
+     },
+     "ver": "v4",
+     "date": "2026-12-28"
+    }
+   ],
+   "page": "story-72-hours.html",
+   "pageLabel": {
+    "ko": "대본 읽기",
+    "en": "Read the script"
+   }
   }
  ]
 }
