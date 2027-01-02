@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영상 — Wait Doc 웨잇닥</title>
+<meta name="description" content="엉뚱한 질문 하나로 시작하는 미스터리·과학·역사 애니메이션. 편마다 요약과 자료 출처를 확인하세요.">
+<meta name="theme-color" content="#0f2f35">
+<link rel="apple-touch-icon" href="profile.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2f35'/%3E%3Cpath d='M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z' fill='%23f2cf85'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap watch">
+ <p class="crumbs"><a href="./">Wait Doc 홈</a> › <a id="crumb" href="./#library">영상 목록</a></p>
+ <h1 id="title">찾는 영상이 없습니다</h1>
+ <p id="q"></p>
+ <article class="file" id="ep" hidden>
+  <div class="screen" id="screen"></div>
+  <div class="body">
+   <p id="state"></p>
+   <details open><summary>이 편 요약</summary><div id="summary">영상이 공개되는 날 올립니다.</div></details>
+   <details open><summary>자료 출처</summary><div id="sources">영상이 공개되는 날, 사용한 기록·논문·기사·화면 자료를 모두 올립니다.</div></details>
+  </div>
+ </article>
+ <nav class="nav2" id="nav" aria-label="이전 편과 다음 편"></nav>
+ <section id="relbox" hidden><h2>이어지는 주제</h2><ul class="rel" id="rel"></ul></section>
+</main>
+<footer>
+ <div class="btns"><a class="btn" href="./#library">영상 목록</a><a class="btn main" href="https://www.youtube.com/@WaitDoc" target="_blank" rel="noopener">유튜브 채널 @WaitDoc</a></div>
+ <p class="addr">creedshot.com/waitdoc</p>
+</footer>
+<script src="data.js"></script>
+<script src="watch.js"></script>
+</body>
+</html>
